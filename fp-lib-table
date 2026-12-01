@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "BeaupreCircuitDesign") (type "KiCad") (uri "${BCD_LIB_DIR}/footprints/BeaupreCircuitDesign.pretty") (options "") (descr ""))
+	(lib (name "Creative_Common") (type "KiCad") (uri "${BCD_LIB_DIR}/footprints/Creative_Common.pretty") (options "") (descr ""))
+	(lib (name "BCD-S3-Meatloaf") (type "KiCad") (uri "${KIPRJMOD}/BCD-S3-Meatloaf.pretty") (options "") (descr ""))
+)
