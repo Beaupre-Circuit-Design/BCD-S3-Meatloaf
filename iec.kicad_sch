@@ -1,0 +1,16 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d7e6fb15-7fce-4af9-b44b-60b7ab7b512e")
+	(paper "USLetter")
+	(title_block
+		(title "BCD-S3-Meatloaf — IEC bus interface")
+		(date "2026-11-30")
+		(rev "2.0")
+		(company "Beaupré Circuit Design")
+		(comment 1 "https://github.com/Beaupre-Circuit-Design")
+		(comment 2 "Buffered, 5V-safe IEC serial bus")
+	)
+	(lib_symbols)
+)

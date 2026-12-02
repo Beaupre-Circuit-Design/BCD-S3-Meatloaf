@@ -392,7 +392,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.1"
+      "sch_revision": "2.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -855,7 +855,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#FLG101,#FLG201-202,#PWR4-6,#PWR8,#PWR11-13,#PWR16,#PWR25,#PWR27,#PWR29-56,#PWR204,#PWR211,#PWR213,#PWR215-217,#PWR219,#PWR221,#PWR230,#PWR232,#PWR234-238,C20-21,C26,C40-45,D5,D8-13,J1,J3-6,R13-16,R20-24,R30-38,R56-76,U4-7,U10-12,U14",
     "variants": []
   },
   "sheets": [
