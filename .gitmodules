@@ -1,0 +1,3 @@
+[submodule "firmware/meatloaf"]
+	path = firmware/meatloaf
+	url = https://github.com/idolpx/meatloaf.git
