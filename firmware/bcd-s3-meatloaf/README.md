@@ -29,11 +29,21 @@ still has to be added to that tree.
        -D ENABLE_CONSOLE_TCP
    ```
 
-4. Start the board's sdkconfig from the other N16R8 (octal PSRAM) board:
+4. Start the board's sdkconfig from `foenix-s3-ml`. It has the same N16R8 flash,
+   octal PSRAM and partition settings, and its console is on UART0 (GPIO43/44) at
+   2 Mbps, which is where the CH343P is wired. Then turn off its secondary
+   USB-Serial-JTAG console, because GPIO19/20 (the native USB pins) are the RGB LED
+   and the card detect on this board:
 
    ```sh
-   cp sdkconfig.freenove-esp32-s3-wroom-1 sdkconfig.bcd-s3-meatloaf
+   cp sdkconfig.foenix-s3-ml sdkconfig.bcd-s3-meatloaf
+   sed -i -e 's/^# CONFIG_ESP_CONSOLE_SECONDARY_NONE is not set/CONFIG_ESP_CONSOLE_SECONDARY_NONE=y/' \
+          -e 's/^CONFIG_ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG=y/# CONFIG_ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG is not set/' \
+          -e '/^CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG_ENABLED=y/d' sdkconfig.bcd-s3-meatloaf
    ```
+
+   Do not start from `sdkconfig.freenove-esp32-s3-wroom-1`: it puts the console on
+   the native USB pins, so nothing would appear on the CH343P.
 
 5. Build and flash: `./build.sh -e bcd-s3-meatloaf -cb`, then upload the filesystem once.
 

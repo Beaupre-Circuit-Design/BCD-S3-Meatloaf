@@ -11661,7 +11661,7 @@
 		)
 		(uuid "a8a5d33c-5bfb-41aa-bb49-fbbbde827b4a")
 	)
-	(text "LSF0108 auto-bidirectional level shifters (data and handshake).\nRefA = 3.3V, RefB = EN biased from +5V via 200k.\nData lines: 10k pull-ups to +5VP sharpen rising edges."
+	(text "LSF0108 auto-bidirectional level shifters (data and handshake).\nRefA = 3.3V, RefB = EN biased from +5VP via 200k.\nData lines: 10k pull-ups to +5VP sharpen rising edges."
 		(exclude_from_sim no)
 		(at 178.054 100.584 0)
 		(effects
@@ -11738,7 +11738,7 @@
 		)
 		(uuid "794bf6dd-09f9-43cb-a1a5-d886ea09b811")
 	)
-	(text "ESD: 5-line TVS to GND only\nBus pull-ups (10k) from +5VP.\n+5VP = +5V through D11, so the\nbus cannot back-power the board.\nBus -> ESP32: 74LVC3G17 Schmitt buffers\n(5V-tolerant inputs, VCC 3.3V, not inverted)"
+	(text "ESD: 5-line TVS to GND only\nBus pull-ups (10k) from +5VP.\n+5VP = +5V through D12, so the\nbus cannot back-power the board.\nBus -> ESP32: 74LVC3G17 Schmitt buffers\n(5V-tolerant inputs, VCC 3.3V, not inverted)"
 		(exclude_from_sim no)
 		(at 255.524 59.944 0)
 		(effects
@@ -11749,7 +11749,7 @@
 		)
 		(uuid "8fd7c87f-8800-49fe-bdf1-9d78e7154864")
 	)
-	(text "ESP32 -> Bus: 74LVC1G06 open-drain inverters\n(firmware: IEC_SPLIT_LINES + IEC_INVERTED_LINES)\n10k pull-downs keep the bus released during boot/reset"
+	(text "ESP32 -> Bus: SN74LVC06A open-drain inverters\n(firmware: IEC_SPLIT_LINES + IEC_INVERTED_LINES)\n10k pull-downs keep the bus released during boot/reset"
 		(exclude_from_sim no)
 		(at 227.838 21.844 0)
 		(effects
@@ -11814,8 +11814,7 @@
 			(type default)
 		)
 		(fill
-			(type color)
-			(color 0 0 0 0)
+			(type none)
 		)
 		(effects
 			(font
@@ -16588,7 +16587,7 @@
 		)
 		(uuid "8e04da3a-731a-4541-a4fa-55cdf06fbead")
 	)
-	(label "IEC_DTA_IN"
+	(label "IEC_CLK_IN"
 		(at 186.69 63.5 180)
 		(effects
 			(font
@@ -16998,7 +16997,7 @@
 		)
 		(uuid "f257b89e-e952-497f-b62e-4ed109180aa5")
 	)
-	(label "IEC_CLK_IN"
+	(label "IEC_DTA_IN"
 		(at 186.69 60.96 180)
 		(effects
 			(font
