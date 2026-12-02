@@ -45,14 +45,14 @@ three changes.
 | Function | GPIO | Notes |
 |---|---|---|
 | IEC ATN in | 4 | 74LVC3G17 Schmitt buffer, not inverted |
-| IEC CLK in / out | 5 / 16 | out via 74LVC1G06, **inverted** open-drain |
+| IEC CLK in / out | 5 / 16 | out via SN74LVC06A, **inverted** open-drain |
 | IEC DATA in / out | 6 / 17 | same |
 | IEC SRQ in / out | 7 / 46 | same |
-| IEC RESET in / out | 15 / 45 | out via 74LVC1G06 |
+| IEC RESET in / out | 15 / 45 | same |
 | microSD CLK/CMD/D0-D3 | 12/11/13/14/9/10 | 4-bit SDMMC, 10k pull-ups |
 | microSD card detect | 20 | low = card present |
 | Parallel D0-D7 | 1,2,42,41,40,39,38,21 | LSF0108 to 5V |
-| Parallel PC2 / PA2 / FLAG2 | 47 / 48 / 3 | second LSF0108; pull-ups on the 5V side |
+| Parallel PC2 / PA2 / FLAG2 | 47 / 48 / 3 | second LSF0108; 10k pull-ups on the 5V side |
 | LED WiFi / Bus / RGB | 18 / 8 / 19 | WiFi and Bus active low |
 | Button A | 0 | BOOT |
 

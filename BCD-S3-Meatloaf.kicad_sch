@@ -11989,10 +11989,22 @@
 		(uuid "54da84b2-8031-42e8-a684-4fe58964ae38")
 	)
 	(junction
+		(at 148.59 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5bc7114c-2fc7-415b-aa4f-4a81882e06d4")
+	)
+	(junction
 		(at 232.41 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ed5a999-e24b-46e8-a7f3-8d36454ae957")
+	)
+	(junction
+		(at 204.47 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6162058b-7e6e-4fae-ab31-2f62470dd189")
 	)
 	(junction
 		(at 191.77 24.13)
@@ -12095,6 +12107,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e86d4dd-003f-4661-bf9f-c143712a2a3a")
+	)
+	(junction
+		(at 35.56 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa23bd66-6dbc-451c-a566-48a18dc23391")
 	)
 	(junction
 		(at 246.38 53.34)
@@ -13052,6 +13070,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 124.46) (xy 187.96 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3827bb84-d4df-4aa6-bb6a-5ce6d6292d18")
+	)
+	(wire
+		(pts
 			(xy 68.58 114.3) (xy 76.2 114.3)
 		)
 		(stroke
@@ -13802,6 +13830,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 132.08) (xy 148.59 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70da6607-c3cf-49d8-9083-cb06fee0bb86")
+	)
+	(wire
+		(pts
 			(xy 30.48 132.08) (xy 38.1 132.08)
 		)
 		(stroke
@@ -13889,6 +13927,16 @@
 			(type default)
 		)
 		(uuid "77aa5229-6da2-4188-b261-1e1c4bc2cd40")
+	)
+	(wire
+		(pts
+			(xy 132.08 124.46) (xy 132.08 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77f379fb-1879-42e4-99ee-50b5cd2d7943")
 	)
 	(wire
 		(pts
@@ -14382,7 +14430,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 140.97) (xy 180.34 140.97)
+			(xy 191.77 140.97) (xy 187.96 140.97)
 		)
 		(stroke
 			(width 0)
@@ -14429,6 +14477,16 @@
 			(type default)
 		)
 		(uuid "9bf27bbd-7ac2-4609-9f07-7d91297e9644")
+	)
+	(wire
+		(pts
+			(xy 148.59 124.46) (xy 132.08 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c6b297b-b91d-44e4-ace5-035ea8fadf9f")
 	)
 	(wire
 		(pts
@@ -14602,6 +14660,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 124.46) (xy 187.96 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9ba626e-b9ee-4157-9815-944fa0c51e55")
+	)
+	(wire
+		(pts
 			(xy 269.24 135.89) (xy 269.24 140.97)
 		)
 		(stroke
@@ -14642,7 +14710,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 140.97) (xy 125.73 140.97)
+			(xy 135.89 140.97) (xy 132.08 140.97)
 		)
 		(stroke
 			(width 0)
@@ -15282,6 +15350,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 132.08) (xy 204.47 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6566a70-8e40-4cc0-8712-e17860970bee")
+	)
+	(wire
+		(pts
 			(xy 146.05 168.91) (xy 146.05 170.18)
 		)
 		(stroke
@@ -15879,16 +15957,6 @@
 			(justify left bottom)
 		)
 		(uuid "01718ec1-d22d-495e-ba95-72a4b981be3a")
-	)
-	(label "LSF_REFB"
-		(at 125.73 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "09216bff-4b2b-44cd-b492-49e70d9300bb")
 	)
 	(label "IEC_SRQ"
 		(at 194.31 39.37 90)
@@ -16749,16 +16817,6 @@
 			(justify left bottom)
 		)
 		(uuid "c9c08185-f9a5-4f9e-83a1-df9ff73a7f3c")
-	)
-	(label "LSF2_REFB"
-		(at 180.34 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb80f61c-5c8f-4156-afc0-a091baafaf4d")
 	)
 	(label "PAR5_PC2"
 		(at 224.79 143.51 180)
@@ -19641,6 +19699,83 @@
 			(project "BCD-S3-Meatloaf"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 35.56 21.59 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "373c777a-5902-4535-a54c-4bcb0961423e")
+		(property "Reference" "#FLG05"
+			(at 35.56 23.495 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 35.56 23.622 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.127 0.127)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 35.56 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6153ff3-e623-4297-9a28-9a662e4cea2c")
+		)
+		(instances
+			(project "BCD-S3-Meatloaf"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -24067,6 +24202,83 @@
 			(project "BCD-S3-Meatloaf"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 212.09 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7b6e3b62-9547-448f-8b9e-860022576b50")
+		(property "Reference" "#FLG06"
+			(at 212.09 130.175 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 212.09 130.048 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.127 0.127)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 212.09 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 212.09 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "360c5279-d162-4914-8b15-2842405d8336")
+		)
+		(instances
+			(project "BCD-S3-Meatloaf"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -31630,6 +31842,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 156.21 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f52d71a6-adfb-4292-b953-a0219182ff4f")
+		(property "Reference" "#FLG07"
+			(at 156.21 130.175 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 156.21 130.048 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.127 0.127)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 156.21 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3b6a653-9027-4fe9-bab3-91aed024593f")
+		)
+		(instances
+			(project "BCD-S3-Meatloaf"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED_Small")
 		(at 21.59 129.54 0)
 		(mirror y)
@@ -32013,7 +32302,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 255.27 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -32037,6 +32326,39 @@
 		)
 		(property "Description" "Hex Inverter Buffers/Drivers With Open-Drain Outputs"
 			(at 255.27 52.324 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 255.27 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "SN74LVC06APWR"
+			(at 255.27 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C7807"
+			(at 255.27 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

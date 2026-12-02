@@ -6,7 +6,7 @@
 // https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf
 //
 // Standalone IEC drive: two DIN-6 sockets with buffered, 5V-safe bus lines
-// (74LVC3G17 Schmitt inputs, 74LVC1G06 open-drain inverting outputs),
+// (74LVC3G17 Schmitt inputs, SN74LVC06A open-drain inverting outputs),
 // 4-bit SDMMC microSD with card detect, LSF0108-shifted parallel cable
 // (Dolphin DOS / SpeedDOS / WiC64), CH343P USB-UART console.
 //
@@ -63,7 +63,7 @@
 /* Parallel cable (C64 user port), direct GPIO through two LSF0108 level shifters */
 #ifdef ENABLE_PARALLEL
 #define PIN_PARALLEL_PC2        GPIO_NUM_47  // Handshake: C64 => ESP (LSF0108, 10k pull-up on 5V side)
-#define PIN_PARALLEL_FLAG2      GPIO_NUM_3   // Handshake: ESP => C64 (LSF0108, 3.3k pull-up on 5V side)
+#define PIN_PARALLEL_FLAG2      GPIO_NUM_3   // Handshake: ESP => C64 (LSF0108, 10k pull-up on 5V side)
 #define PIN_PARALLEL_PA2        GPIO_NUM_48  // Direction: HIGH = C64 => ESP (LSF0108, 10k pull-up on 5V side)
 #define PIN_PARALLEL_DATA0      GPIO_NUM_1
 #define PIN_PARALLEL_DATA1      GPIO_NUM_2
@@ -76,10 +76,10 @@
 #endif
 
 /* Commodore IEC Pins */
-// CLK & DATA in/out are split: inputs through 74LVC3G17, outputs through 74LVC1G06
+// CLK & DATA in/out are split: inputs through 74LVC3G17, outputs through SN74LVC06A
 #define IEC_SPLIT_LINES
 
-// Output drivers are open-drain INVERTERS (74LVC1G06 x4): HIGH = pull line low
+// Output drivers are open-drain INVERTERS (4 gates of an SN74LVC06A): HIGH = pull line low
 #define IEC_INVERTED_LINES
 
 // SRQ and RESET are also buffered in/out
