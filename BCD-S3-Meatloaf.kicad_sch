@@ -7222,185 +7222,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "OPSCO_Optoelectronics:SK6812MINI-HS"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SK6812MINI-HS"
-				(at 0 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "OPSCO_Optoelectronics:SK6812MINI-HS"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8554724280193294336"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "SMD,3.5x3.7mm  RGB LEDs(Built-in IC) ROHS"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "OPSCO Optoelectronics"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PartNumber" "SK6812MINI-HS"
-				(at 0 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "JLCPCB" "C2922787"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SK6812MINI-HS_1_1"
-				(rectangle
-					(start -5.08 5.08)
-					(end 5.08 -5.08)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "Vdd"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name "D^{out}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "Gnd"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "D^{in}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Power_Protection:ESDA6V1-5SC6"
 			(pin_names
 				(hide yes)
@@ -11782,7 +11603,7 @@
 		)
 		(uuid "be6c5696-fba5-4799-a0bc-10b5f4ea4d0b")
 	)
-	(text "MEATLOAF GPIO MAP (ESP32-S3-WROOM-1-N16R8)\nIEC in : ATN 4, CLK 5, DATA 6, SRQ 7, RESET 15\nIEC out: CLK 16, DATA 17, SRQ 46, RESET 45 (inverted)\nmicroSD: CLK 12, CMD 11, D0 13, D1 14, D2 9, D3 10, CD 20\nParallel: D0-D7 = 1,2,42,41,40,39,38,21\n          PC2 47, PA2 48, FLAG2 3\nLEDs: WIFI 18, BUS 8, RGB 19   Button A: 0\nGPIO35-37 used by octal PSRAM (no connect)"
+	(text "MEATLOAF GPIO MAP (ESP32-S3-WROOM-1-N16R8)\nIEC in : ATN 4, CLK 5, DATA 6, SRQ 7, RESET 15\nIEC out: ATN 19, CLK 16, DATA 17, SRQ 46, RESET 45 (inverted)\nmicroSD: CLK 12, CMD 11, D0 13, D1 14, D2 9, D3 10, CD 20\nParallel: D0-D7 = 1,2,42,41,40,39,38,21\n          PC2 47, PA2 48, FLAG2 3\nLEDs: WIFI 18, BUS 8   Button A: 0\nGPIO35-37 used by octal PSRAM (no connect)"
 		(exclude_from_sim no)
 		(at 13.716 186.944 0)
 		(effects
@@ -12060,12 +11881,6 @@
 		(uuid "819fa494-5867-4440-94d2-b429204cacac")
 	)
 	(junction
-		(at 246.38 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8474ab44-8467-483d-abd2-d98a98444eab")
-	)
-	(junction
 		(at 45.72 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12150,12 +11965,6 @@
 		(uuid "bd188e98-e763-452d-9899-d398fe76d0aa")
 	)
 	(junction
-		(at 93.98 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf43790d-66cb-4312-afce-e306508ec0b8")
-	)
-	(junction
 		(at 207.01 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12184,12 +11993,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c9f6a2a4-3987-4547-90d3-ea0d7eb5e167")
-	)
-	(junction
-		(at 111.76 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc86fa50-c118-44c0-8d27-f7c1bd863307")
 	)
 	(junction
 		(at 85.09 67.31)
@@ -12330,16 +12133,8 @@
 		(uuid "a1b178d8-d45c-469b-839a-32afea737441")
 	)
 	(no_connect
-		(at 262.89 41.91)
-		(uuid "aa801510-7367-4130-982a-980a871176ad")
-	)
-	(no_connect
 		(at 212.09 151.13)
 		(uuid "b60165c8-fdf3-4e2c-9d8b-6cc693b5f4d7")
-	)
-	(no_connect
-		(at 110.49 114.3)
-		(uuid "b8609379-358a-4cfb-8a71-574e46cc767a")
 	)
 	(no_connect
 		(at 80.01 38.1)
@@ -12496,16 +12291,6 @@
 			(type default)
 		)
 		(uuid "0bba1254-a4e8-4e03-9283-73092eb67f0c")
-	)
-	(wire
-		(pts
-			(xy 105.41 124.46) (xy 111.76 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c5d8191-b8a1-4050-a0a4-933bad45c8e5")
 	)
 	(wire
 		(pts
@@ -12769,16 +12554,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 119.38) (xy 113.03 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "217c0244-0f55-4abd-8715-28387d707ced")
-	)
-	(wire
-		(pts
 			(xy 44.45 45.72) (xy 45.72 45.72)
 		)
 		(stroke
@@ -12806,16 +12581,6 @@
 			(type default)
 		)
 		(uuid "24a3d83f-7c55-456a-86ce-a4fb1dede6f9")
-	)
-	(wire
-		(pts
-			(xy 92.71 119.38) (xy 93.98 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "279d949a-6cd3-40f2-8fa3-786359954f18")
 	)
 	(wire
 		(pts
@@ -13079,7 +12844,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 114.3) (xy 76.2 114.3)
+			(xy 68.58 114.3) (xy 81.28 114.3)
 		)
 		(stroke
 			(width 0)
@@ -13359,16 +13124,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 114.3) (xy 95.25 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c647c8c-2c2b-486e-bc99-231428a047f3")
-	)
-	(wire
-		(pts
 			(xy 227.33 132.08) (xy 232.41 132.08)
 		)
 		(stroke
@@ -13406,16 +13161,6 @@
 			(type default)
 		)
 		(uuid "4ea77c64-4a92-4491-96c2-8b9a657e9968")
-	)
-	(wire
-		(pts
-			(xy 246.38 41.91) (xy 247.65 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ec71969-e2a5-41d3-a5e0-d5268b27e3cf")
 	)
 	(wire
 		(pts
@@ -13679,16 +13424,6 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 41.91) (xy 246.38 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61276af8-32f7-489d-bc87-40d7c152cbae")
-	)
-	(wire
-		(pts
 			(xy 124.46 50.8) (xy 124.46 49.53)
 		)
 		(stroke
@@ -13816,16 +13551,6 @@
 			(type default)
 		)
 		(uuid "706bb0dd-fe19-440a-ae06-4587f7570952")
-	)
-	(wire
-		(pts
-			(xy 93.98 119.38) (xy 93.98 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70cca08d-9a3d-4ed6-8f1f-a97cd284bf6e")
 	)
 	(wire
 		(pts
@@ -14029,16 +13754,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 119.38) (xy 111.76 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81e355d6-2f18-4f4f-8f44-fe289d978ca4")
-	)
-	(wire
-		(pts
 			(xy 25.4 149.86) (xy 38.1 149.86)
 		)
 		(stroke
@@ -14096,16 +13811,6 @@
 			(type default)
 		)
 		(uuid "85d042df-edcb-4af4-b784-a766e61f6c2e")
-	)
-	(wire
-		(pts
-			(xy 111.76 124.46) (xy 111.76 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86980d0a-0cb0-47c1-b4e0-795540e8f547")
 	)
 	(wire
 		(pts
@@ -14296,16 +14001,6 @@
 			(type default)
 		)
 		(uuid "93af5aaf-b456-46a8-aca0-e4809875e490")
-	)
-	(wire
-		(pts
-			(xy 100.33 124.46) (xy 93.98 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93b7c8d1-98b9-405a-93c3-90d27da6450c")
 	)
 	(wire
 		(pts
@@ -15886,16 +15581,6 @@
 			(type default)
 		)
 		(uuid "faa896d3-0be7-4ea6-9ae7-1cebc510761e")
-	)
-	(wire
-		(pts
-			(xy 93.98 119.38) (xy 95.25 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fad8ce13-4e6b-49e7-af55-9ee900e577be")
 	)
 	(wire
 		(pts
@@ -20191,124 +19876,6 @@
 			(project "BCD-S3-Meatloaf"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OPSCO_Optoelectronics:SK6812MINI-HS")
-		(at 102.87 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3c485da9-3783-43af-bee2-24343f1c82b9")
-		(property "Reference" "D6"
-			(at 98.806 110.744 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6812MINI-HS"
-			(at 102.87 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" "BCD-S3-Meatloaf:SK6812MINI-HS"
-			(at 102.87 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2412101523_OPSCO-Optoelectronics-SK6812MINI-HS_C2922787.pdf"
-			(at 102.87 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "SMD,3.5x3.7mm  RGB LEDs(Built-in IC) ROHS"
-			(at 102.87 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "OPSCO Optoelectronics"
-			(at 102.87 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "SK6812MINI-HS"
-			(at 102.87 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C2922787"
-			(at 102.87 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "7c57ce5d-861a-4407-a227-44a4949f3cd8")
-		)
-		(pin "1"
-			(uuid "f1d3f8a5-2334-47be-a5d7-cfda52c070fb")
-		)
-		(pin "2"
-			(uuid "42fc9874-0bbc-48b0-9d18-f9dd79f46796")
-		)
-		(pin "3"
-			(uuid "163b35e8-9ad1-4fa7-b0e0-427b9f45e146")
-		)
-		(instances
-			(project "BCD-S3-Meatloaf"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -26103,120 +25670,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 102.87 124.46 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "94a2ecad-608c-4d10-9f65-e45877ab0b3a")
-		(property "Reference" "C10"
-			(at 104.14 124.206 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 102.87 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.508 0.508)
-				)
-			)
-		)
-		(property "Footprint" "BCD-S3-Meatloaf:C_0402_1005Metric"
-			(at 102.87 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05B104KO5NNNC_C1525.pdf"
-			(at 102.87 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "16V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 102.87 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 102.87 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "CL05B104KO5NNNC"
-			(at 102.87 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C1525"
-			(at 102.87 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fbb4d877-3a62-44ba-8434-44cf3f8a4d4b")
-		)
-		(pin "2"
-			(uuid "3754c988-672e-48d9-8c90-28d5a1d6971f")
-		)
-		(instances
-			(project "BCD-S3-Meatloaf"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 156.21 63.5 90)
 		(unit 1)
@@ -26537,83 +25990,6 @@
 			(project "BCD-S3-Meatloaf"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 113.03 119.38 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "964a4293-afa8-48e7-89c4-5897ed86be68")
-		(property "Reference" "#PWR018"
-			(at 119.38 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 116.332 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 113.03 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 113.03 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bd22fa52-770b-45e3-9157-c6cb1e7eeec4")
-		)
-		(instances
-			(project "BCD-S3-Meatloaf"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -30785,119 +30161,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 78.74 114.3 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d828d948-b8a8-41d3-be1d-8d0dc984ac33")
-		(property "Reference" "R12"
-			(at 76.708 114.046 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "510Ω"
-			(at 78.74 114.3 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-			)
-		)
-		(property "Footprint" "BCD-S3-Meatloaf:R_0402_1005Metric"
-			(at 78.74 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF5100TCE_C25123.pdf"
-			(at 78.74 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 510Ω 0402 Chip Resistor - Surface Mount ROHS"
-			(at 78.74 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 78.74 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "0402WGF5100TCE"
-			(at 78.74 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C25123"
-			(at 78.74 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ad7710d0-52f7-49a5-9620-019be3c0d967")
-		)
-		(pin "1"
-			(uuid "b9011a0a-0708-4204-bd61-854d8814acb4")
-		)
-		(instances
-			(project "BCD-S3-Meatloaf"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 83.82 67.31 0)
 		(mirror y)
@@ -32532,8 +31795,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 92.71 119.38 90)
+		(lib_id "Device:R_Small")
+		(at 83.82 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32541,20 +31804,20 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fcb8b316-db49-4b89-bd5d-964be5a44003")
-		(property "Reference" "#PWR017"
-			(at 96.52 119.38 0)
-			(hide yes)
+		(uuid "cbf6c3c2-ec97-4aa4-a9d0-4b6fdff966b6")
+		(property "Reference" "R39"
+			(at 85.852 114.554 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.635 0.635)
 				)
+				(justify right bottom)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 89.408 119.38 0)
+		(property "Value" "10kΩ"
+			(at 83.82 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32563,8 +31826,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 92.71 119.38 0)
+		(property "Footprint" "BCD-S3-Meatloaf:R_0402_1005Metric"
+			(at 83.82 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32574,8 +31837,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 92.71 119.38 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0402WGF1002TCE_C25744.pdf"
+			(at 83.82 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32585,8 +31848,41 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 92.71 119.38 0)
+		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 10kΩ 0402 Chip Resistor - Surface Mount ROHS"
+			(at 83.82 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 83.82 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "0402WGF1002TCE"
+			(at 83.82 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C25744"
+			(at 83.82 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32597,16 +31893,156 @@
 			)
 		)
 		(pin "1"
-			(uuid "cd5853a5-59bb-44d9-b321-d8e04e9212e3")
+			(uuid "bd372441-de39-466d-aa2a-9f6b3291e82a")
+		)
+		(pin "2"
+			(uuid "0e91e543-e604-472f-a214-8901a027e6f5")
 		)
 		(instances
 			(project "BCD-S3-Meatloaf"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR017")
+					(reference "R39")
 					(unit 1)
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 87.63 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "134fbf19-0732-4d5d-a1df-a5f4b4d75628")
+		(property "Reference" "#PWR231"
+			(at 93.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.932 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 87.63 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80c65339-4972-4306-8460-38b3d619624b")
+		)
+		(instances
+			(project "BCD-S3-Meatloaf"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR231")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 87.63 114.3) (xy 86.36 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8f40a51-279b-4ec8-8014-74fb4c586dd2")
+	)
+	(label "IEC_ATN_OUT"
+		(at 69.85 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3595c480-8289-4525-b29a-88b95ba86938")
+	)
+	(wire
+		(pts
+			(xy 234.95 41.91) (xy 247.65 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e560f976-6a06-40df-929a-9453cba7042a")
+	)
+	(label "IEC_ATN_OUT"
+		(at 234.95 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8834c49-6e61-4144-abb9-7db07b0a2960")
+	)
+	(wire
+		(pts
+			(xy 262.89 41.91) (xy 271.78 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6d23225-70cc-477e-a075-13fafd63d5da")
+	)
+	(label "IEC_ATN"
+		(at 271.78 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f3f8d8ec-0135-487a-8acc-9e7363ac0615")
 	)
 	(sheet_instances
 		(path "/"

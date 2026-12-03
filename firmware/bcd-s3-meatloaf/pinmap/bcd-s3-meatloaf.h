@@ -54,7 +54,7 @@
 #define PIN_LED_WIFI            GPIO_NUM_18  // led.cpp
 #define PIN_LED_BUS             GPIO_NUM_8
 #define PIN_LED_BT              GPIO_NUM_NC
-#define PIN_LED_RGB             GPIO_NUM_19  // single SK6812MINI
+#define PIN_LED_RGB             GPIO_NUM_NC  // no RGB LED: GPIO19 is the IEC ATN output
 
 /* Audio Output */
 #define PIN_DAC1                GPIO_NUM_NC
@@ -79,15 +79,19 @@
 // CLK & DATA in/out are split: inputs through 74LVC3G17, outputs through SN74LVC06A
 #define IEC_SPLIT_LINES
 
-// Output drivers are open-drain INVERTERS (4 gates of an SN74LVC06A): HIGH = pull line low
+// Output drivers are open-drain INVERTERS (5 gates of an SN74LVC06A): HIGH = pull line low
 #define IEC_INVERTED_LINES
 
-// SRQ and RESET are also buffered in/out
+// ATN, SRQ and RESET are also buffered in/out. The ATN output lets Meatloaf act
+// as bus controller (IECHost), e.g. "iec scan" to find real drives on the bus.
+#define IEC_SPLIT_ATN
 #define IEC_SPLIT_SRQ
 #define IEC_SPLIT_RESET
 #define IEC_HAS_RESET
                                                 //  WIRING  DIN6
-#define PIN_IEC_ATN             GPIO_NUM_4      //  ATN     3   (input only)
+#define PIN_IEC_ATN_IN          GPIO_NUM_4      //  ATN     3
+#define PIN_IEC_ATN_OUT         GPIO_NUM_19     //
+#define PIN_IEC_ATN             PIN_IEC_ATN_IN
 #define PIN_IEC_CLK_IN          GPIO_NUM_5      //  CLK     4
 #define PIN_IEC_CLK_OUT         GPIO_NUM_16     //
 #define PIN_IEC_DATA_IN         GPIO_NUM_6      //  DATA    5
