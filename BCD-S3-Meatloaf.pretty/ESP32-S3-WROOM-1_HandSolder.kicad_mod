@@ -8,14 +8,13 @@
 	(property "Reference" "REF**"
 		(at -0.25 0 0)
 		(unlocked yes)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "9538e4ed-27e6-4c37-b989-9859dc0d49e8")
 		(effects
 			(font
 				(size 0.4 0.4)
 				(thickness 0.1)
 			)
-			(justify mirror)
 		)
 	)
 	(property "Value" "ESP32-S3-WROOM-1"
@@ -77,7 +76,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "b547e70a-6261-4b8c-9fac-180fc82a851f")
 	)
 	(fp_line
@@ -87,7 +86,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "d0adeb2d-d186-4452-91d4-cf580b3c00d8")
 	)
 	(fp_line
@@ -97,7 +96,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "483e34f1-47be-4c13-a403-0d468fa05660")
 	)
 	(fp_line
@@ -107,7 +106,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "2d9a0438-47ca-4f02-bdf2-351957836638")
 	)
 	(fp_circle

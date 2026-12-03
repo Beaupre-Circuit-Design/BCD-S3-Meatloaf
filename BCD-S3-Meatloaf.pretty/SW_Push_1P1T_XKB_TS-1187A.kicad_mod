@@ -1,43 +1,29 @@
 (footprint "SW_Push_1P1T_XKB_TS-1187A"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 	(tags "SPST Tactile Switch")
 	(property "Reference" "REF**"
-		(at 0 0 0)
-		(layer "B.SilkS")
+		(at 0 -3.75 0)
+		(layer "F.SilkS")
 		(uuid "0fc88032-8838-49cb-b728-e0b2251840d2")
 		(effects
 			(font
-				(size 0.4 0.4)
-				(thickness 0.1)
+				(size 1 1)
+				(thickness 0.15)
 			)
-			(justify mirror)
 		)
 	)
 	(property "Value" "SW_Push_1P1T_XKB_TS-1187A"
-		(at 0 2.921 0)
+		(at 0 3.75 0)
 		(layer "F.Fab")
 		(uuid "098ec8e4-6659-4ce6-b4c3-ae561d210993")
 		(effects
 			(font
-				(size 0.127 0.127)
-				(thickness 0.03175)
-			)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "9fb4ec74-bc0d-43d4-b9ef-86a1b02ead6c")
-		(effects
-			(font
-				(size 0.127 0.127)
-				(thickness 0.03175)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -49,8 +35,8 @@
 		(uuid "d5ab142f-4d77-4d41-aee8-c936c330a9ba")
 		(effects
 			(font
-				(size 0.127 0.127)
-				(thickness 0.03175)
+				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -62,12 +48,13 @@
 		(uuid "03ae8778-da12-4fca-8e8d-35cbd6b74e6e")
 		(effects
 			(font
-				(size 0.127 0.127)
-				(thickness 0.03175)
+				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2.75 -1)
 		(end -2.75 1)
@@ -75,7 +62,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "941ff02d-374c-492c-b70e-ea94e5596660")
 	)
 	(fp_line
@@ -85,7 +72,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "b64561e2-5283-4320-ad2f-22d8d155cd2d")
 	)
 	(fp_line
@@ -95,7 +82,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "e1617325-1227-4e2f-8e74-ec6ac3cc3802")
 	)
 	(fp_line
@@ -105,7 +92,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "e285da31-e958-4dfe-99c0-3b1a54db8474")
 	)
 	(fp_line
@@ -115,7 +102,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "1cc622c8-5edd-424b-a80a-cbd632bf99a9")
 	)
 	(fp_line
@@ -125,7 +112,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "ebcc5964-41c5-4aa8-954a-f8c7f6a325b4")
 	)
 	(fp_line
@@ -135,7 +122,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "5b6164bf-5fe5-4953-b766-377eb7c94d4b")
 	)
 	(fp_line
@@ -145,20 +132,8 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "B.SilkS")
+		(layer "F.SilkS")
 		(uuid "6060628a-c37c-4953-90a4-b75480eeecd2")
-	)
-	(fp_poly
-		(pts
-			(xy -3 -2.394) (xy -3.24 -2.64) (xy -2.76 -2.64) (xy -3 -2.394)
-		)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(fill solid)
-		(layer "B.SilkS")
-		(uuid "ff1630f2-230d-4242-8324-055704762418")
 	)
 	(fp_line
 		(start -3.75 -2.8)
@@ -367,7 +342,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.Fab")
 		(uuid "d09fe098-c854-4f1a-b216-9e4782c5f368")
 	)
@@ -379,7 +354,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.Fab")
 		(uuid "6f05189b-050e-4df1-8cce-c345e106f690")
 	)
@@ -391,7 +366,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.Fab")
 		(uuid "8ea09fd2-29cd-4b39-95d0-f6b8cccaf50e")
 	)
@@ -403,7 +378,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.Fab")
 		(uuid "f0572845-8e71-4b9a-a23c-9946e1f5ae0f")
 	)
@@ -415,7 +390,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.Fab")
 		(uuid "ed4771a9-6196-4694-ad9c-6d04b1154a7b")
 	)
@@ -428,7 +403,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.Fab")
 		(uuid "46819414-db13-4f18-a0be-9ad4fd5f1f26")
 	)
@@ -443,35 +418,47 @@
 			(width 0.1)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.Fab")
 		(uuid "bc77dbbd-56d3-4c6c-aa13-ea19fc3167c2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -3.75 0)
+		(layer "F.Fab")
+		(uuid "c6cead17-e57a-4afe-84eb-9de8c8bcf151")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
 	)
 	(pad "1" smd rect
 		(at -3 -1.875)
 		(size 1 0.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "2fdf9f96-3bc8-4370-a497-47cf413d8eb6")
 	)
 	(pad "1" smd rect
 		(at 3 -1.875)
 		(size 1 0.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "ef152499-9140-4e95-9a81-89d58a4473ba")
 	)
 	(pad "2" smd rect
 		(at -3 1.875)
 		(size 1 0.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c0f8e203-3d85-4d5e-bbf8-0a1cf32bcf1b")
 	)
 	(pad "2" smd rect
 		(at 3 1.875)
 		(size 1 0.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "0320eeb2-6a91-4d2d-9032-8bc9cc0cb72d")
 	)
-	(model "C:/Users/eddy/OneDrive - Beaupré/Documents/KiCad/8.0/3dmodels/ts-1187a-b-a-b.stp"
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/BCD-S3-Meatloaf.3dshapes/ts-1187a-b-a-b.stp"
 		(offset
 			(xyz 0 0 0)
 		)
