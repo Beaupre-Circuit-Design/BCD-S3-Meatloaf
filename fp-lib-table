@@ -3,5 +3,5 @@
 	(lib (name "BeaupreCircuitDesign") (type "KiCad") (uri "${BCD_LIB_DIR}/footprints/BeaupreCircuitDesign.pretty") (options "") (descr ""))
 	(lib (name "Creative_Common") (type "KiCad") (uri "${BCD_LIB_DIR}/footprints/Creative_Common.pretty") (options "") (descr ""))
 	(lib (name "BCD-S3-Meatloaf") (type "KiCad") (uri "${KIPRJMOD}/BCD-S3-Meatloaf.pretty") (options "") (descr ""))
-	(lib (name "DIN_45322") (type "KiCad") (uri "${BCD_LIB_DIR}/projects/BCD-S3-Meatloaf/DIN_45322.pretty") (options "") (descr ""))
+	(lib (name "DIN_45322") (type "KiCad") (uri "${KIPRJMOD}/DIN_45322.pretty") (options "") (descr ""))
 )
