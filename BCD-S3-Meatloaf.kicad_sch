@@ -23355,7 +23355,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 77.47 25.4 0)
+		(at 74.93 30.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23365,7 +23365,7 @@
 		(dnp no)
 		(uuid "8abf6e76-75db-4a46-a6ad-393f5756e554")
 		(property "Reference" "R11"
-			(at 78.74 25.4 90)
+			(at 74.93 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23375,7 +23375,7 @@
 			)
 		)
 		(property "Value" "510Ω"
-			(at 77.47 25.4 90)
+			(at 74.93 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23385,7 +23385,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 77.47 25.4 0)
+			(at 74.93 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23396,7 +23396,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311900_UNI-ROYAL-Uniroyal-Elec-0402WGF5100TCE_C25123.pdf"
-			(at 77.47 25.4 0)
+			(at 74.93 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23407,7 +23407,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/℃ ±1% 510Ω 0402 Chip Resistor - Surface Mount ROHS"
-			(at 77.47 25.4 0)
+			(at 74.93 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23418,7 +23418,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 77.47 25.4 0)
+			(at 74.93 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23429,7 +23429,7 @@
 			)
 		)
 		(property "PartNumber" "0402WGF5100TCE"
-			(at 77.47 25.4 0)
+			(at 74.93 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23440,7 +23440,7 @@
 			)
 		)
 		(property "JLCPCB" "C25123"
-			(at 77.47 25.4 0)
+			(at 74.93 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26605,7 +26605,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED_Small")
-		(at 74.93 30.48 0)
+		(at 77.47 25.4 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26615,7 +26615,7 @@
 		(dnp no)
 		(uuid "b5982834-4145-4be1-8f82-32366a87ca77")
 		(property "Reference" "D7"
-			(at 75.184 32.258 0)
+			(at 79.248 25.146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26625,7 +26625,7 @@
 			)
 		)
 		(property "Value" "PWR"
-			(at 72.898 29.718 0)
+			(at 76.708 27.432 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26635,7 +26635,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 74.93 30.48 90)
+			(at 77.47 25.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26646,7 +26646,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
-			(at 74.93 30.48 90)
+			(at 77.47 25.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26657,7 +26657,7 @@
 			)
 		)
 		(property "Description" "Red 0603 LED Indication - Discrete ROHS"
-			(at 74.93 30.48 0)
+			(at 77.47 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26668,7 +26668,7 @@
 			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 74.93 30.48 0)
+			(at 77.47 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26679,7 +26679,7 @@
 			)
 		)
 		(property "PartNumber" "KT-0603R"
-			(at 74.93 30.48 0)
+			(at 77.47 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26690,7 +26690,7 @@
 			)
 		)
 		(property "JLCPCB" "C2286"
-			(at 74.93 30.48 0)
+			(at 77.47 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28646,7 +28646,7 @@
 		(pin "B4"
 			(uuid "7d4a3c39-a74b-4c27-a44b-400fbfdb56e8")
 		)
-		(pin "S1"
+		(pin "SH"
 			(uuid "550b11b8-61b5-4a3f-a981-751a30b41813")
 		)
 		(pin "A4"
