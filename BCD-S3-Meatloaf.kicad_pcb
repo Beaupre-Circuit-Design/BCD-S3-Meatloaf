@@ -4299,7 +4299,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "23f375ae-b040-4bfd-8f02-142418e8043b")
-		(at 153.55 118.4)
+		(at 153.55 116.4)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R15"
@@ -4483,7 +4483,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "2a91ef51-cf5d-4a97-b87c-eba2e1a108a1")
-		(at 153.55 121.6)
+		(at 153.55 119.6)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D9"
@@ -6040,7 +6040,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "32f81c98-8b34-49c0-bc26-a9e8588fba18")
-		(at 146.65 121.6)
+		(at 146.65 119.6)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D5"
@@ -8515,7 +8515,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "4a833df2-849d-4a46-9bc7-a519bf129a90")
-		(at 146.65 118.4)
+		(at 146.65 116.4)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R14"
@@ -18483,7 +18483,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8740eb99-b95b-42ec-916a-c4843a9c7f97")
-		(at 157 118.4)
+		(at 157 116.4)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R16"
@@ -21388,7 +21388,7 @@
 		(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 		(tags "SPST Tactile Switch")
 		(property "Reference" "SW1"
-			(at 0 -3.848515 0)
+			(at 0 -5.55 0)
 			(layer "F.SilkS")
 			(uuid "17dd14a6-bee2-4b84-881a-035e05c14063")
 			(effects
@@ -23200,7 +23200,7 @@
 		(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 		(tags "SPST Tactile Switch")
 		(property "Reference" "SW2"
-			(at 0 -3.848515 0)
+			(at 0 -5.55 0)
 			(layer "F.SilkS")
 			(uuid "2800690b-f3df-4bda-b210-39a6ddcdac08")
 			(effects
@@ -25956,7 +25956,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "b7511624-1bb7-4681-99cb-25d346096189")
-		(at 150.1 118.4)
+		(at 150.1 116.4)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R13"
@@ -26802,7 +26802,7 @@
 		(descr "Through hole IDC box header, 2x06, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0")
 		(tags "Through hole vertical IDC box header THT 2x06 2.54mm double row")
 		(property "Reference" "J6"
-			(at 1.3 -6.9 90)
+			(at -3.3 -6.9 90)
 			(layer "F.SilkS")
 			(uuid "011ee58e-656a-4e9f-b3fb-09eb48549715")
 			(effects
@@ -29283,7 +29283,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e1200873-b995-469f-8a1c-b61dac0cbbb9")
-		(at 143.2 121.6)
+		(at 143.2 119.6)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D7"
@@ -30197,7 +30197,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e4b37647-a929-40d9-b888-66167ee8cff9")
-		(at 157 121.6)
+		(at 157 119.6)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D10"
@@ -31630,7 +31630,7 @@
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e82b7c56-52c4-4be2-8764-8378fa232fdb")
-		(at 150.1 121.6)
+		(at 150.1 119.6)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D8"
@@ -34095,7 +34095,7 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "f7fe7b75-d47a-4de2-bc2b-f49f3a06a808")
-		(at 143.2 118.4)
+		(at 143.2 116.4)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R11"
@@ -35659,6 +35659,149 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "6ad9c93b-7ede-4689-9dd9-0ab8a0418298")
+	)
+	(gr_text "PWR"
+		(at 143.2 122.45 0)
+		(layer "F.SilkS")
+		(uuid "2790d03c-225f-4ef7-9edf-e3b3e10cf676")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "TX"
+		(at 146.65 122.45 0)
+		(layer "F.SilkS")
+		(uuid "362f756a-e414-4e8f-8ef2-308d3c877067")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "RX"
+		(at 150.1 122.45 0)
+		(layer "F.SilkS")
+		(uuid "51266c7d-c48c-487d-a93f-0daac1850f31")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "WiFi"
+		(at 153.55 122.45 0)
+		(layer "F.SilkS")
+		(uuid "eba7ddda-b7c7-44f4-a877-53440631d7de")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "BUS"
+		(at 157 122.45 0)
+		(layer "F.SilkS")
+		(uuid "0e6f2734-04f5-47c3-be2a-31a583b3f8f2")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "USB 5V"
+		(at 103.6 70 0)
+		(layer "F.SilkS")
+		(uuid "4e995342-5d6f-485a-ba9c-a9845fbb3bb2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "microSD"
+		(at 113 116.1 0)
+		(layer "F.SilkS")
+		(uuid "ea0d8131-f483-46d4-8cfd-f7decd9c90d0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "RESET"
+		(at 137 116.55 0)
+		(layer "F.SilkS")
+		(uuid "d86dbde5-9fb9-40ec-bd16-2ff730d0442f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "BOOT"
+		(at 163 116.55 0)
+		(layer "F.SilkS")
+		(uuid "805c33b8-ccb2-4fcb-a951-5d9f529b8cf5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "BCD-S3-Meatloaf Rev 2.0"
+		(at 179.7 116.6 0)
+		(layer "F.SilkS")
+		(uuid "1f2e7be0-ab5a-4553-b194-ca8b8949fd67")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "USER PORT"
+		(at 119.5 65 90)
+		(layer "F.SilkS")
+		(uuid "eb34c3df-ba14-4965-b9b1-d7ab6d877f77")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "IEC"
+		(at 146 72 90)
+		(layer "F.SilkS")
+		(uuid "8da15f49-ac9e-4ab5-9acd-8327f7d6e743")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.153)
+			)
+		)
+	)
+	(gr_text "IEC"
+		(at 169.85 72 90)
+		(layer "F.SilkS")
+		(uuid "e4729d68-cf81-4ec9-a286-ab53feb8b63e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.153)
+			)
+		)
 	)
 	(embedded_fonts no)
 )
