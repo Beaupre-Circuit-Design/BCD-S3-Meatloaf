@@ -162,7 +162,7 @@
 		(at 122.1429 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R60"
+		(property "Reference" "R4"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "b2c518e5-f6ca-4c82-b1fa-b637513347db")
@@ -349,7 +349,7 @@
 		(at 157.5 85.348)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R36"
+		(property "Reference" "R39"
 			(at 0 0.6 0)
 			(layer "F.SilkS")
 			(uuid "70f50b62-258a-405d-bd80-84b1d98d757c")
@@ -536,7 +536,7 @@
 		(at 165 85.348)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R35"
+		(property "Reference" "R42"
 			(at 0 0.6 0)
 			(layer "F.SilkS")
 			(uuid "3e40a599-46a0-4ae8-8e44-760caa052f38")
@@ -723,7 +723,7 @@
 		(at 102.6375 69.4 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C6"
+		(property "Reference" "C1"
 			(at 1.6 0 0)
 			(layer "F.SilkS")
 			(uuid "aede8fa3-8af3-4bc6-a5bc-6dcc80c90fe0")
@@ -910,22 +910,22 @@
 		(at 157.5 83.174 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q6"
-			(at 0.9 -0.3 0)
+		(property "Reference" "Q15"
+			(at 0.9 -1.25 0)
 			(layer "F.SilkS")
-			(uuid "705e7335-12f9-473d-9630-0cfc44ca379b")
+			(uuid "7c79a5a3-3ca1-428d-b06f-2169be1faf2e")
 			(effects
 				(font
 					(size 0.62 0.62)
 					(thickness 0.153)
 				)
-				(justify right bottom)
+				(justify bottom)
 			)
 		)
 		(property "Value" "BSS138W"
 			(at 0.05 0 0)
 			(layer "F.Fab")
-			(uuid "d6e2df7a-fc3c-4b8a-b637-60d8a32dae7c")
+			(uuid "016b722d-a481-43da-832c-de23ef92ff2a")
 			(effects
 				(font
 					(size 0.2 0.25)
@@ -939,7 +939,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bc2f7bfe-8797-427c-873f-4ea1d8ef010b")
+			(uuid "49cbeae6-f149-4251-9104-b8ee9fd16ea5")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -951,7 +951,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5ac5568b-60e8-48a3-86f4-b94e0b76b38c")
+			(uuid "bdf7a486-72f8-44bd-b5cf-ac912189de67")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -1302,7 +1302,7 @@
 		(at 116.7858 82.258)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
-		(property "Reference" "Q2"
+		(property "Reference" "Q13"
 			(at 0 -1.8 0)
 			(layer "F.SilkS")
 			(uuid "6e5853ae-854c-46bc-a6d0-b58d35ba9b5e")
@@ -1673,7 +1673,7 @@
 			(size 1.475 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(Q2-B)")
+			(net "Net-(Q13-B)")
 			(pinfunction "B_1")
 			(pintype "input")
 			(uuid "04c3c906-6fec-4dd1-b5a1-099a2c279e7c")
@@ -1717,7 +1717,7 @@
 		(at 116.1325 74.774)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C2"
+		(property "Reference" "C3"
 			(at 1 0 90)
 			(layer "F.SilkS")
 			(uuid "874dc6dd-ea7e-4e9e-ad7e-ef6250aa842c")
@@ -1872,7 +1872,7 @@
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-V^{3})")
+			(net "Net-(U4-V^{3})")
 			(pintype "passive")
 			(uuid "90664f97-ccf8-48bd-87cd-2b50f0ce6d2e")
 		)
@@ -1904,7 +1904,7 @@
 		(at 150 83.174 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q4"
+		(property "Reference" "Q14"
 			(at 0.9 -0.3 0)
 			(layer "F.SilkS")
 			(uuid "37de7690-7a98-4f63-9b10-5250d6d791a3")
@@ -2296,7 +2296,7 @@
 		(at 142.5429 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q17"
+		(property "Reference" "Q10"
 			(at -1.935 0 0)
 			(layer "F.SilkS")
 			(uuid "06a6459e-0ccb-45b6-a0c3-1c7fdff4d44c")
@@ -2687,7 +2687,7 @@
 		(at 157.4989 67.75 180)
 		(descr "DIN 45322 / IEC 60130-9 6-pin 240deg female DIN receptacle, right angle, universal footprint accepting Switchcraft 61PC6F (ground pins 5.0 mm apart) and Lumberg 0105 06 type (ground pins 10.0 mm apart) via slotted ground pads")
 		(tags "DIN DIN-6 DIN45322 IEC CBM serial 61PC6F Switchcraft Lumberg 0105 universal")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 10.1524 -12.5734 0)
 			(layer "F.SilkS")
 			(uuid "7db82317-ceda-40b3-bcaf-7a7e34351a98")
@@ -3072,7 +3072,7 @@
 		(at 118.924 107.475 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R71"
+		(property "Reference" "R47"
 			(at -0.9 0 0)
 			(layer "F.SilkS")
 			(uuid "28a05ea3-6590-4622-a620-aea8744abb2b")
@@ -3259,8 +3259,8 @@
 		(at 165 83.174 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q5"
-			(at 0.9 -0.3 0)
+		(property "Reference" "Q18"
+			(at 0.9 -1.25 0)
 			(layer "F.SilkS")
 			(uuid "2e7f6f36-2a1a-4803-91b6-6ff5accbb94f")
 			(effects
@@ -3268,7 +3268,7 @@
 					(size 0.62 0.62)
 					(thickness 0.153)
 				)
-				(justify right bottom)
+				(justify bottom)
 			)
 		)
 		(property "Value" "BSS138W"
@@ -3651,7 +3651,7 @@
 		(at 188.028 81.29)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R34"
+		(property "Reference" "R22"
 			(at -0.8 0 0)
 			(layer "F.SilkS")
 			(uuid "f349a569-1ad7-44f9-8d24-0207cab20873")
@@ -3838,7 +3838,7 @@
 		(at 122.1429 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q9"
+		(property "Reference" "Q2"
 			(at -1.935 0 0)
 			(layer "F.SilkS")
 			(uuid "b2e25bc9-4b2d-4e15-ae7b-d5c483e3a483")
@@ -4229,7 +4229,7 @@
 		(at 155.01 118.3025 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R15"
+		(property "Reference" "R53"
 			(at 1 0 0)
 			(layer "F.SilkS")
 			(uuid "fbee7958-8380-465c-979c-5c579cd888ed")
@@ -4384,7 +4384,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D9-K)")
+			(net "Net-(D5-K)")
 			(pintype "passive")
 			(uuid "7dc2eaa7-a45e-4908-a631-144804e955ee")
 		)
@@ -4416,7 +4416,7 @@
 		(at 153.34 119.6 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D9"
+		(property "Reference" "D5"
 			(at -1.6 0 0)
 			(layer "F.SilkS")
 			(uuid "700ea4b6-d0d6-44e8-8d7d-96b8b351cee5")
@@ -4622,7 +4622,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D9-K)")
+			(net "Net-(D5-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "ca3ea08a-b475-45c2-a4b0-1319e0c906eb")
@@ -4656,7 +4656,7 @@
 		(at 179.376048 81.29)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R33"
+		(property "Reference" "R21"
 			(at -0.9 0 180)
 			(layer "F.SilkS")
 			(uuid "a46ca7ea-2729-4606-8cfa-f58d839d729e")
@@ -4820,7 +4820,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U7-1A)")
+			(net "Net-(U5-1A)")
 			(pintype "passive")
 			(uuid "2ece0687-65f0-4861-8856-e4dabbb7f2eb")
 		)
@@ -4843,7 +4843,7 @@
 		(at 118.924 109.675 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R74"
+		(property "Reference" "R49"
 			(at -0.9 0 0)
 			(layer "F.SilkS")
 			(uuid "77f7fd17-4e38-4926-8eee-60c7cc92e357")
@@ -5030,7 +5030,7 @@
 		(at 115.36 71.35 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R1"
+		(property "Reference" "R2"
 			(at 1.756215 0 0)
 			(layer "F.SilkS")
 			(uuid "f6f8d72a-d504-4a59-ba16-9f9c26fd1df8")
@@ -5696,7 +5696,7 @@
 		(at 118.924 108.575 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R75"
+		(property "Reference" "R48"
 			(at -0.9 0 0)
 			(layer "F.SilkS")
 			(uuid "9319c33a-e67f-42f8-b6a7-a9f8120b1bd8")
@@ -5883,7 +5883,7 @@
 		(at 146.65 119.6 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D5"
+		(property "Reference" "D3"
 			(at -1.6 0 0)
 			(layer "F.SilkS")
 			(uuid "5f0aad6e-1fa6-4778-942a-7aa26ab9ef2b")
@@ -6089,7 +6089,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D5-K)")
+			(net "Net-(D3-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "1d888344-5fc1-4067-88ba-8d00a1e64eeb")
@@ -6123,7 +6123,7 @@
 		(at 178.3273 104.72 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R9"
+		(property "Reference" "R46"
 			(at 0.9 0 0)
 			(layer "F.SilkS")
 			(uuid "9449d710-14c2-4b40-91d6-226053f131ee")
@@ -6310,7 +6310,7 @@
 		(at 178.3573 103.29 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C4"
+		(property "Reference" "C14"
 			(at 0.9 0 0)
 			(layer "F.SilkS")
 			(uuid "5ecaff21-33ca-4806-afa4-4a8ca201859e")
@@ -6497,7 +6497,7 @@
 		(at 142.5429 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R69"
+		(property "Reference" "R12"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "e6317762-e02c-4210-8be0-2894ceb37a06")
@@ -6684,7 +6684,7 @@
 		(at 160 85.348)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R39"
+		(property "Reference" "R40"
 			(at 0 0.6 0)
 			(layer "F.SilkS")
 			(uuid "9b5bd460-fda5-411b-a270-2920c741950f")
@@ -6871,7 +6871,7 @@
 		(at 140.6429 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R85"
+		(property "Reference" "R34"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "b7f3b3c5-651a-4c70-8542-9df190887307")
@@ -7058,7 +7058,7 @@
 		(at 190.979 80.165)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R32"
+		(property "Reference" "R14"
 			(at -0.8 0 0)
 			(layer "F.SilkS")
 			(uuid "2478fe28-83a2-4a1a-8d73-f4f6b9275926")
@@ -7245,7 +7245,7 @@
 		(at 196.22 81.1512 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R10"
+		(property "Reference" "R20"
 			(at 0 0.5 90)
 			(layer "F.SilkS")
 			(uuid "324179f5-691d-41e7-aea8-6b524b3a2aee")
@@ -7432,8 +7432,8 @@
 		(at 162.5 83.174 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q3"
-			(at 0.9 -0.3 0)
+		(property "Reference" "Q17"
+			(at 0.9 -1.25 0)
 			(layer "F.SilkS")
 			(uuid "3594bc2e-abb8-40af-8275-2a6f4646be47")
 			(effects
@@ -7441,7 +7441,7 @@
 					(size 0.62 0.62)
 					(thickness 0.153)
 				)
-				(justify right bottom)
+				(justify bottom)
 			)
 		)
 		(property "Value" "BSS138W"
@@ -7824,7 +7824,7 @@
 		(at 169.8489 73.09)
 		(descr "SOT, 6 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=170, JEDEC MO-203, variant AB, https://www.jedec.org/document_search?search_api_views_fulltext=MO-203)")
 		(tags "SOT TO_SOT_SMD SC-88 SOT-363 SC-70-6 US6 UMT6 S-Mini6 TSSOP6")
-		(property "Reference" "U4"
+		(property "Reference" "U2"
 			(at 0 1.3 0)
 			(layer "F.SilkS")
 			(uuid "d02c258b-7410-463f-af29-35f53a3b9ca2")
@@ -8213,7 +8213,7 @@
 		(at 119.095 72.295 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C10"
+		(property "Reference" "C2"
 			(at 2 0 0)
 			(layer "F.SilkS")
 			(uuid "a1111dd5-3ca7-403f-9b18-d666121e4ec7")
@@ -8403,7 +8403,7 @@
 		(at 145.7429 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R87"
+		(property "Reference" "R36"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "4768632b-59c8-4a21-b2f5-244ccc93ca15")
@@ -8590,7 +8590,7 @@
 		(at 148.325 118.3025 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R14"
+		(property "Reference" "R51"
 			(at 1 0 0)
 			(layer "F.SilkS")
 			(uuid "82ed27e3-0ae1-4cdc-86e1-8d011e6a77eb")
@@ -8745,7 +8745,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D5-K)")
+			(net "Net-(D3-K)")
 			(pintype "passive")
 			(uuid "a06c0d56-9061-4132-a62d-645e2c3286dd")
 		)
@@ -8777,7 +8777,7 @@
 		(at 129.792899 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q12"
+		(property "Reference" "Q5"
 			(at -1.935 -0.000001 0)
 			(layer "F.SilkS")
 			(uuid "fdae8aa7-9e17-49aa-96f3-011b8a5c98f0")
@@ -9168,7 +9168,7 @@
 		(at 145.0929 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R70"
+		(property "Reference" "R13"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "3bcc11b9-605a-49b5-af4c-5b9228f16d13")
@@ -9355,7 +9355,7 @@
 		(at 134.8929 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q14"
+		(property "Reference" "Q7"
 			(at -1.935 0 0)
 			(layer "F.SilkS")
 			(uuid "ee6bbac9-e6d8-40d6-9ede-2de8614416e5")
@@ -9746,7 +9746,7 @@
 		(at 196.22 83.5212 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C5"
+		(property "Reference" "C13"
 			(at 0 -0.5 90)
 			(layer "F.SilkS")
 			(uuid "276ff5f1-a50f-4792-91f6-daaaf945a726")
@@ -9933,7 +9933,7 @@
 		(at 124.6929 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q10"
+		(property "Reference" "Q3"
 			(at -1.935 0 0)
 			(layer "F.SilkS")
 			(uuid "3103d319-18c4-4c2c-bf04-058ff4c7e896")
@@ -10324,7 +10324,7 @@
 		(at 145.0929 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q18"
+		(property "Reference" "Q11"
 			(at -1.935 0 0)
 			(layer "F.SilkS")
 			(uuid "015ec172-0223-4943-a67e-4f77fd107692")
@@ -10715,7 +10715,7 @@
 		(at 108.92 106.9 -90)
 		(descr "Micro SD, SMD, right-angle, push-pull (https://www.hirose.com/product/en/download_file/key_name/DM3AT-SF-PEJM5/category/Drawing%20(2D)/doc_file_id/44099/?file_category_id=6&item_id=06090031000&is_series=)")
 		(tags "Micro SD")
-		(property "Reference" "J5"
+		(property "Reference" "J4"
 			(at -8.868515 0.03 0)
 			(layer "F.SilkS")
 			(uuid "8da857e2-50e6-467f-96ff-cd8c7680cccb")
@@ -11568,7 +11568,7 @@
 		(at 150.51 81)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R23"
+		(property "Reference" "R15"
 			(at 0 -0.6 0)
 			(layer "F.SilkS")
 			(uuid "3bed89b9-5e86-433a-8308-9badbe73d3db")
@@ -11755,7 +11755,7 @@
 		(at 165.51 81)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R22"
+		(property "Reference" "R19"
 			(at 0 -0.6 0)
 			(layer "F.SilkS")
 			(uuid "7065011e-5abb-45db-bef2-2c235d4e9a03")
@@ -12128,7 +12128,7 @@
 		(at 138.0929 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R84"
+		(property "Reference" "R33"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "79a21b9a-4a51-4449-9d8c-9c2a1e3444cd")
@@ -12315,7 +12315,7 @@
 		(at 120.2429 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R77"
+		(property "Reference" "R26"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "c88580ad-d797-4553-a539-2e4fbbeaaffa")
@@ -12502,7 +12502,7 @@
 		(at 119.5929 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q8"
+		(property "Reference" "Q1"
 			(at -1.935 0 0)
 			(layer "F.SilkS")
 			(uuid "b3eef52a-78b7-43ca-ad65-ae13460fcabe")
@@ -12893,7 +12893,7 @@
 		(at 110.380658 71.35 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R2"
+		(property "Reference" "R1"
 			(at 1.756215 0 0)
 			(layer "F.SilkS")
 			(uuid "6d0c93af-febe-4bd4-9838-e47011d93b06")
@@ -13210,7 +13210,7 @@
 		(at 188.028 82.29)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R31"
+		(property "Reference" "R25"
 			(at -0.8 0 0)
 			(layer "F.SilkS")
 			(uuid "581f3864-29af-458d-bdee-0367359ac861")
@@ -17492,7 +17492,7 @@
 		(at 127.2429 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q11"
+		(property "Reference" "Q4"
 			(at -1.935 0 0)
 			(layer "F.SilkS")
 			(uuid "0c5b2c5e-a14d-40ec-88de-91dba2569316")
@@ -17883,7 +17883,7 @@
 		(at 120.684 105.275 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C40"
+		(property "Reference" "C16"
 			(at 0 0.9 90)
 			(layer "F.SilkS")
 			(uuid "421ca81c-b90d-4764-b31e-6170c12f5060")
@@ -18070,7 +18070,7 @@
 		(at 103.5125 82.478 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C7"
+		(property "Reference" "C11"
 			(at 1.6 0 0)
 			(layer "F.SilkS")
 			(uuid "54a310b7-d2cd-4fb1-9723-1a8b9eb3328f")
@@ -18257,7 +18257,7 @@
 		(at 117.0975 72.02 90)
 		(descr "SOD-323")
 		(tags "SOD-323")
-		(property "Reference" "D12"
+		(property "Reference" "D1"
 			(at 2 0 0)
 			(layer "F.SilkS")
 			(uuid "ec6d1db0-1f36-4afd-9089-2aae1e7d0666")
@@ -18577,7 +18577,7 @@
 		(at 113.56 83.208 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R7"
+		(property "Reference" "R37"
 			(at 0.0782 -0.889 0)
 			(layer "F.SilkS")
 			(uuid "3bfb9806-59c3-4a35-ab90-0d900a61a8e5")
@@ -18741,7 +18741,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(Q1-B)")
+			(net "Net-(Q12-B)")
 			(pintype "passive")
 			(uuid "3bf558bb-30c5-4993-a7af-7e886f4fd9bd")
 		)
@@ -18764,7 +18764,7 @@
 		(at 158.35 118.3025 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R16"
+		(property "Reference" "R54"
 			(at 1 0 0)
 			(layer "F.SilkS")
 			(uuid "5ab62434-758c-4f9f-8a54-41bd7643b64f")
@@ -18919,7 +18919,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D10-K)")
+			(net "Net-(D6-K)")
 			(pintype "passive")
 			(uuid "1d68ef23-3537-4f3d-92bf-9820d6a39f6d")
 		)
@@ -18951,7 +18951,7 @@
 		(at 127.8929 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R80"
+		(property "Reference" "R29"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "24d50932-2fed-4b90-bc3b-8da994919032")
@@ -19138,7 +19138,7 @@
 		(at 183.757048 80.165)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C20"
+		(property "Reference" "C7"
 			(at -0.8 0 0)
 			(layer "F.SilkS")
 			(uuid "e0decde8-8454-4e35-9f2a-3847137af2b6")
@@ -19325,7 +19325,7 @@
 		(at 118.924 100.875 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R76"
+		(property "Reference" "R43"
 			(at -0.9 0 0)
 			(layer "F.SilkS")
 			(uuid "97f65320-2177-48c6-904b-0d577ddf5869")
@@ -19512,7 +19512,7 @@
 		(at 118.454 105.275 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C41"
+		(property "Reference" "C15"
 			(at 0 0.6 270)
 			(layer "F.SilkS")
 			(uuid "7285d01e-bdcf-40e3-b14f-7ab12faeb7ad")
@@ -19699,7 +19699,7 @@
 		(at 139.9929 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R68"
+		(property "Reference" "R11"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "57b0f5a8-a4ed-4c71-a78d-03c51a9493e4")
@@ -19886,7 +19886,7 @@
 		(at 143.1929 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R86"
+		(property "Reference" "R35"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "41ea9782-d04d-4371-8cc2-d541a72e3174")
@@ -20073,7 +20073,7 @@
 		(at 132.3429 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R64"
+		(property "Reference" "R8"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "50bf6935-2031-4ee2-94e8-830131b3125e")
@@ -20260,7 +20260,7 @@
 		(at 158.01 81)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R24"
+		(property "Reference" "R16"
 			(at 0 -0.6 0)
 			(layer "F.SilkS")
 			(uuid "14660fcb-c3cc-4325-898b-87e59fdef7ce")
@@ -20447,7 +20447,7 @@
 		(at 112.8725 72.47 90)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
-		(property "Reference" "U14"
+		(property "Reference" "U1"
 			(at -2.0114 -2.61 180)
 			(layer "F.SilkS")
 			(uuid "b77d00f0-0ebb-4121-967f-889344444eff")
@@ -20840,7 +20840,7 @@
 		(at 134.8929 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R65"
+		(property "Reference" "R9"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "95955c9a-2777-4db1-ac6f-3a95ba834360")
@@ -21027,7 +21027,7 @@
 		(at 113.56 81.308 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R8"
+		(property "Reference" "R23"
 			(at 0 0.889 0)
 			(layer "F.SilkS")
 			(uuid "fb2c3da8-1727-4bc5-a142-7eaa8cf551dd")
@@ -21182,7 +21182,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(Q2-B)")
+			(net "Net-(Q13-B)")
 			(pintype "passive")
 			(uuid "a41bd5a2-22cc-4901-93be-f79c0fb0c2ff")
 		)
@@ -21214,7 +21214,7 @@
 		(at 132.3429 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q13"
+		(property "Reference" "Q6"
 			(at -1.935 0 0)
 			(layer "F.SilkS")
 			(uuid "042f1eef-1172-4cfb-8fb8-5e2e48ef3a9b")
@@ -21605,7 +21605,7 @@
 		(at 163 118.28 180)
 		(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 		(tags "SPST Tactile Switch")
-		(property "Reference" "SW1"
+		(property "Reference" "SW2"
 			(at 0 2.9 0)
 			(layer "F.SilkS")
 			(uuid "4c080920-c481-474d-bdad-207d0a03a659")
@@ -22139,7 +22139,7 @@
 		(at 110.3342 82.258 180)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
-		(property "Reference" "Q1"
+		(property "Reference" "Q12"
 			(at 0 1.8 0)
 			(layer "F.SilkS")
 			(uuid "07147c0f-be52-48dd-9b5c-ed2372727d4e")
@@ -22510,7 +22510,7 @@
 			(size 1.475 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(Q1-B)")
+			(net "Net-(Q12-B)")
 			(pinfunction "B_1")
 			(pintype "input")
 			(uuid "8f862887-3f02-43a7-836c-51cff60a26cc")
@@ -22554,7 +22554,7 @@
 		(at 130.4429 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R81"
+		(property "Reference" "R30"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "82ce7484-8261-496d-9fb0-768bab319182")
@@ -23433,7 +23433,7 @@
 		(at 137 118.28 180)
 		(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 		(tags "SPST Tactile Switch")
-		(property "Reference" "SW2"
+		(property "Reference" "SW1"
 			(at 0 2.9 0)
 			(layer "F.SilkS")
 			(uuid "8616feb9-648a-479b-8f05-45e4d911dfd5")
@@ -23967,7 +23967,7 @@
 		(at 119.5929 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R59"
+		(property "Reference" "R3"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "4e6cac9e-05cf-4805-bb67-24653327a7e4")
@@ -24154,7 +24154,7 @@
 		(at 193.369 80.165 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C21"
+		(property "Reference" "C8"
 			(at -0.2563 0.8957 0)
 			(layer "F.SilkS")
 			(uuid "94c5a7ab-3f9d-47d9-85d3-401c09325ba3")
@@ -25849,7 +25849,7 @@
 		(at 197.49 79.8662 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C11"
+		(property "Reference" "C6"
 			(at 0 0.9 90)
 			(layer "F.SilkS")
 			(uuid "129f1420-eaa1-4e96-a375-6500f909a44e")
@@ -26036,7 +26036,7 @@
 		(at 182.1989 67.75 180)
 		(descr "DIN 45322 / IEC 60130-9 6-pin 240deg female DIN receptacle, right angle, universal footprint accepting Switchcraft 61PC6F (ground pins 5.0 mm apart) and Lumberg 0105 06 type (ground pins 10.0 mm apart) via slotted ground pads")
 		(tags "DIN DIN-6 DIN45322 IEC CBM serial 61PC6F Switchcraft Lumberg 0105 universal")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 11.586 -11.2653 0)
 			(layer "F.SilkS")
 			(uuid "b9603142-077c-4fd5-a57f-cc86c1c2f99c")
@@ -26421,7 +26421,7 @@
 		(at 151.67 118.3025 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R13"
+		(property "Reference" "R52"
 			(at 1 0 0)
 			(layer "F.SilkS")
 			(uuid "06d06ade-6e08-4e8b-9d22-f434b5d81f0d")
@@ -26576,7 +26576,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D8-K)")
+			(net "Net-(D4-K)")
 			(pintype "passive")
 			(uuid "43e346e4-1635-4b32-b2b6-fefc0b7275d0")
 		)
@@ -26608,7 +26608,7 @@
 		(at 160.51 81)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R20"
+		(property "Reference" "R17"
 			(at 0 -0.6 0)
 			(layer "F.SilkS")
 			(uuid "36ffb51b-e5f7-4869-9765-d56bc6ff37c1")
@@ -26795,7 +26795,7 @@
 		(at 129.7929 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R63"
+		(property "Reference" "R7"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "5b0cf814-a4dd-4081-9c58-5b8c231f4ff6")
@@ -26982,7 +26982,7 @@
 		(at 118.924 101.975 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R73"
+		(property "Reference" "R44"
 			(at -0.9 0 0)
 			(layer "F.SilkS")
 			(uuid "929ffd90-f1d5-486d-8c95-832f202d561d")
@@ -27169,7 +27169,7 @@
 		(at 126.4 66.22 90)
 		(descr "Through hole IDC box header, 2x06, 2.54mm pitch, DIN 41651 / IEC 60603-13, double rows, https://docs.google.com/spreadsheets/d/16SsEcesNF15N3Lb4niX7dcUr-NY5_MFPQhobNuNppn4/edit#gid=0")
 		(tags "Through hole vertical IDC box header THT 2x06 2.54mm double row")
-		(property "Reference" "J6"
+		(property "Reference" "J1"
 			(at -4.3366 6.35 180)
 			(layer "F.SilkS")
 			(uuid "2babfc84-ff2d-4fcf-8fdf-f6b61f9f8c33")
@@ -27805,7 +27805,7 @@
 		(at 137.4429 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q15"
+		(property "Reference" "Q8"
 			(at -1.935 0 0)
 			(layer "F.SilkS")
 			(uuid "5cbe5c15-b07d-45e7-9812-27fd407bb1ad")
@@ -28196,7 +28196,7 @@
 		(at 127.2429 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R62"
+		(property "Reference" "R6"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "c50909fe-9e82-4e32-9a60-a74ee1e1c737")
@@ -28756,7 +28756,7 @@
 		(at 163.01 81)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R21"
+		(property "Reference" "R18"
 			(at 0 -0.6 0)
 			(layer "F.SilkS")
 			(uuid "2e672f58-ed36-4d6d-8a19-79ba33ac20e7")
@@ -28943,7 +28943,7 @@
 		(at 124.6929 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R61"
+		(property "Reference" "R5"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "f726be98-95d8-4a8b-8b54-81c23ddfa837")
@@ -29130,7 +29130,7 @@
 		(at 182.837048 82.04)
 		(descr "VSSOP, 8 Pin (https://www.jedec.org/standards-documents/docs/mo-187-f)")
 		(tags "VSSOP SO JEDEC-MO-187-CA Texas_DCU0008A")
-		(property "Reference" "U7"
+		(property "Reference" "U5"
 			(at -1.1 1.4 0)
 			(layer "F.SilkS")
 			(uuid "66e54d13-3951-46f3-8376-b69431ae624c")
@@ -29409,7 +29409,7 @@
 			(size 1.25 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U7-1A)")
+			(net "Net-(U5-1A)")
 			(pinfunction "1A_1")
 			(pintype "input")
 			(uuid "6a4d7f0d-de09-4768-ab1e-df3fc07055a6")
@@ -29419,7 +29419,7 @@
 			(size 1.25 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U7-3Y-Pad2)")
+			(net "unconnected-(U5-3Y-Pad2)")
 			(pinfunction "3Y_2")
 			(pintype "output+no_connect")
 			(uuid "adc0e90e-039a-47c3-a856-0e570f18013a")
@@ -29429,7 +29429,7 @@
 			(size 1.25 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U7-2A)")
+			(net "Net-(U5-2A)")
 			(pinfunction "2A_3")
 			(pintype "input")
 			(uuid "6710f717-e652-4d1a-bc30-3cc4099ca0b8")
@@ -29503,7 +29503,7 @@
 		(at 104.9375 75.939 -90)
 		(descr "module CMS SOT223 4 pins")
 		(tags "CMS SOT")
-		(property "Reference" "U2"
+		(property "Reference" "U3"
 			(at -3.15 -4.2201 90)
 			(layer "F.SilkS")
 			(uuid "ccc860c9-ac38-4be9-8408-26082a35f5d9")
@@ -29813,7 +29813,7 @@
 		(at 143.32 119.6 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D7"
+		(property "Reference" "D2"
 			(at -1.6 0 0)
 			(layer "F.SilkS")
 			(uuid "181415e3-f190-45ec-a92e-eaaf4895c2f3")
@@ -30019,7 +30019,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D7-K)")
+			(net "Net-(D2-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "7a583284-4d10-492a-8998-d5adee0850aa")
@@ -30047,59 +30047,59 @@
 			)
 		)
 	)
-	(footprint "BeaupreCircuitDesign:Open_Source_Hardware_2.5mm"
+	(footprint "BeaupreCircuitDesign:Skull_2.5mm"
 		(layer "F.Cu")
 		(uuid "e248cbf0-a801-4293-b29d-e9ff4396887d")
 		(at 178.778077 118.171666)
-		(property "Reference" "G4"
-			(at 0 0 180)
+		(property "Reference" "G3"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d8702611-c449-4029-b576-070cacb3a8ef")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.25 0.25)
+					(thickness 0.3)
 				)
 			)
 		)
-		(property "Value" "OpenSource_Hardware"
-			(at 0 0 180)
+		(property "Value" "Skull"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "94e2dea6-3c09-4030-9fc1-39bf64b8aaf1")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.25 0.25)
+					(thickness 0.0625)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bf799af8-4c60-4096-b4a0-96221be339c3")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f7c87371-8a50-44f0-878e-4d7cc9fddf77")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
-		(path "/9c3cdcdd-e1a8-4dae-b8c0-9672132422da")
+		(path "/77832a5b-bea5-4cea-a5ad-f44b4970f519")
 		(sheetname "/")
 		(sheetfile "BCD-S3-Meatloaf.kicad_sch")
 		(units
@@ -30112,124 +30112,168 @@
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
-				(xy 0.030796 -1.247246) (xy 0.067381 -1.247059) (xy 0.101414 -1.246731) (xy 0.131488 -1.246262)
-				(xy 0.156197 -1.245652) (xy 0.174135 -1.244901) (xy 0.183897 -1.24401) (xy 0.18515 -1.243647) (xy 0.187184 -1.241565)
-				(xy 0.189319 -1.237344) (xy 0.191741 -1.230121) (xy 0.19463 -1.219033) (xy 0.198172 -1.203218) (xy 0.202549 -1.181811)
-				(xy 0.207944 -1.153951) (xy 0.214541 -1.118775) (xy 0.222522 -1.075419) (xy 0.232071 -1.023021)
-				(xy 0.232575 -1.020243) (xy 0.241638 -0.971515) (xy 0.249372 -0.932489) (xy 0.255844 -0.902861)
-				(xy 0.261123 -0.882327) (xy 0.265278 -0.870586) (xy 0.266993 -0.867879) (xy 0.274345 -0.863268)
-				(xy 0.289564 -0.855748) (xy 0.311065 -0.845967) (xy 0.337259 -0.834571) (xy 0.36656 -0.822208) (xy 0.397381 -0.809524)
-				(xy 0.428135 -0.797167) (xy 0.457234 -0.785785) (xy 0.483093 -0.776023) (xy 0.504123 -0.768529)
-				(xy 0.518738 -0.763951) (xy 0.524643 -0.76282) (xy 0.535079 -0.765721) (xy 0.550509 -0.773247) (xy 0.567906 -0.783886)
-				(xy 0.570729 -0.785818) (xy 0.588119 -0.797853) (xy 0.61085 -0.813497) (xy 0.635909 -0.830681) (xy 0.659117 -0.84654)
-				(xy 0.685448 -0.864516) (xy 0.7163 -0.885608) (xy 0.747868 -0.907212) (xy 0.776345 -0.926727) (xy 0.776862 -0.927082)
-				(xy 0.799087 -0.942061) (xy 0.818635 -0.954739) (xy 0.833888 -0.964105) (xy 0.843227 -0.969147)
-				(xy 0.845083 -0.969736) (xy 0.849996 -0.966277) (xy 0.860971 -0.95655) (xy 0.87703 -0.941532) (xy 0.897198 -0.922198)
-				(xy 0.920496 -0.899526) (xy 0.945948 -0.874491) (xy 0.972575 -0.848069) (xy 0.9994 -0.821236) (xy 1.025446 -0.794969)
-				(xy 1.049736 -0.770244) (xy 1.071292 -0.748037) (xy 1.089137 -0.729324) (xy 1.102294 -0.715081)
-				(xy 1.109785 -0.706285) (xy 1.111155 -0.703989) (xy 1.10839 -0.69867) (xy 1.100527 -0.68602) (xy 1.088211 -0.667016)
-				(xy 1.072088 -0.642636) (xy 1.052804 -0.613857) (xy 1.031006 -0.581657) (xy 1.009373 -0.549978)
-				(xy 0.985733 -0.515366) (xy 0.963918 -0.483168) (xy 0.944591 -0.454383) (xy 0.928415 -0.430009)
-				(xy 0.916054 -0.411046) (xy 0.908172 -0.398494) (xy 0.905455 -0.393499) (xy 0.906832 -0.386935)
-				(xy 0.911781 -0.372375) (xy 0.919813 -0.351074) (xy 0.930439 -0.324286) (xy 0.94317 -0.293266) (xy 0.957518 -0.259268)
-				(xy 0.96005 -0.25336) (xy 0.976575 -0.214932) (xy 0.989688 -0.184745) (xy 0.999959 -0.161755) (xy 1.007957 -0.144919)
-				(xy 1.014253 -0.133193) (xy 1.019416 -0.125535) (xy 1.024014 -0.120901) (xy 1.028619 -0.118248)
-				(xy 1.033799 -0.116532) (xy 1.034926 -0.116218) (xy 1.04432 -0.114079) (xy 1.062281 -0.110422) (xy 1.087432 -0.105509)
-				(xy 1.118397 -0.099606) (xy 1.153799 -0.092976) (xy 1.192264 -0.085882) (xy 1.209644 -0.082711)
-				(xy 1.248629 -0.075468) (xy 1.284795 -0.068455) (xy 1.316838 -0.061949) (xy 1.343453 -0.056224)
-				(xy 1.363334 -0.051558) (xy 1.375176 -0.048225) (xy 1.37758 -0.047207) (xy 1.388944 -0.040173) (xy 1.388866 0.140273)
-				(xy 1.388748 0.182132) (xy 1.388445 0.220874) (xy 1.387982 0.25532) (xy 1.387383 0.28429) (xy 1.386671 0.306603)
-				(xy 1.385872 0.321081) (xy 1.385078 0.326467) (xy 1.379012 0.329429) (xy 1.364886 0.333635) (xy 1.344595 0.338597)
-				(xy 1.320031 0.343826) (xy 1.310658 0.345651) (xy 1.282956 0.350923) (xy 1.256793 0.355916) (xy 1.234767 0.360132)
-				(xy 1.219479 0.363075) (xy 1.21722 0.363513) (xy 1.198958 0.36699) (xy 1.176954 0.371075) (xy 1.164187 0.3734)
-				(xy 1.118575 0.381861) (xy 1.082586 0.38908) (xy 1.055834 0.395146) (xy 1.03793 0.40015) (xy 1.028485 0.404181)
-				(xy 1.027357 0.40509) (xy 1.023848 0.411417) (xy 1.017309 0.425699) (xy 1.008331 0.446467) (xy 0.997504 0.472249)
-				(xy 0.98542 0.501573) (xy 0.97267 0.532968) (xy 0.959844 0.564964) (xy 0.947532 0.596088) (xy 0.936326 0.62487)
-				(xy 0.926817 0.649839) (xy 0.919595 0.669522) (xy 0.915251 0.68245) (xy 0.914236 0.686801) (xy 0.917018 0.69298)
-				(xy 0.924795 0.706175) (xy 0.936762 0.725131) (xy 0.952118 0.748593) (xy 0.970059 0.775304) (xy 0.982138 0.792961)
-				(xy 1.003517 0.824003) (xy 1.025012 0.855223) (xy 1.045283 0.884673) (xy 1.062989 0.910407) (xy 1.07679 0.930477)
-				(xy 1.080568 0.935976) (xy 1.093137 0.954807) (xy 1.103201 0.970903) (xy 1.109553 0.982269) (xy 1.111155 0.986519)
-				(xy 1.107697 0.991347) (xy 1.097853 1.002447) (xy 1.08242 1.018988) (xy 1.062193 1.040136) (xy 1.037967 1.065062)
-				(xy 1.010539 1.092932) (xy 0.980705 1.122914) (xy 0.980122 1.123497) (xy 0.945929 1.157617) (xy 0.918105 1.185207)
-				(xy 0.895913 1.206913) (xy 0.878619 1.223384) (xy 0.865483 1.235269) (xy 0.855772 1.243215) (xy 0.848747 1.24787)
-				(xy 0.843673 1.249884) (xy 0.839813 1.249903) (xy 0.83744 1.249078) (xy 0.830453 1.244922) (xy 0.816307 1.23576)
-				(xy 0.796136 1.222351) (xy 0.771072 1.205457) (xy 0.742249 1.185839) (xy 0.7108 1.164258) (xy 0.699522 1.156479)
-				(xy 0.667298 1.134357) (xy 0.637165 1.113933) (xy 0.610285 1.095973) (xy 0.587817 1.081243) (xy 0.570922 1.070508)
-				(xy 0.560759 1.064534) (xy 0.559059 1.06373) (xy 0.553867 1.061857) (xy 0.548873 1.061056) (xy 0.542774 1.061865)
-				(xy 0.534266 1.064822) (xy 0.522048 1.070465) (xy 0.504815 1.079332) (xy 0.481265 1.091962) (xy 0.451341 1.108215)
-				(xy 0.43365 1.117042) (xy 0.418741 1.123041) (xy 0.409227 1.125201) (xy 0.407935 1.125) (xy 0.404232 1.119787)
-				(xy 0.397265 1.106377) (xy 0.387565 1.085932) (xy 0.375665 1.059616) (xy 0.362096 1.028591) (xy 0.347392 0.994021)
-				(xy 0.341135 0.979035) (xy 0.308187 0.899627) (xy 0.278041 0.826825) (xy 0.250813 0.760915) (xy 0.226622 0.702187)
-				(xy 0.205586 0.650927) (xy 0.187822 0.607425) (xy 0.173448 0.571968) (xy 0.162582 0.544843) (xy 0.155342 0.52634)
-				(xy 0.151845 0.516745) (xy 0.151521 0.515455) (xy 0.155397 0.510786) (xy 0.165808 0.501949) (xy 0.180921 0.490438)
-				(xy 0.190664 0.483448) (xy 0.234698 0.450669) (xy 0.270649 0.419556) (xy 0.300002 0.388529) (xy 0.32424 0.356008)
-				(xy 0.344845 0.320412) (xy 0.346213 0.317718) (xy 0.363758 0.278783) (xy 0.37569 0.241564) (xy 0.382744 0.202738)
-				(xy 0.385658 0.158983) (xy 0.385826 0.138894) (xy 0.385491 0.110612) (xy 0.384491 0.089303) (xy 0.382362 0.07184)
-				(xy 0.378642 0.055099) (xy 0.372869 0.035951) (xy 0.368755 0.023572) (xy 0.344285 -0.034072) (xy 0.312181 -0.085891)
-				(xy 0.273284 -0.131343) (xy 0.22843 -0.169887) (xy 0.178458 -0.200979) (xy 0.124208 -0.224078) (xy 0.066518 -0.238642)
-				(xy 0.006227 -0.244127) (xy -0.041669 -0.241798) (xy -0.103135 -0.230192) (xy -0.160598 -0.20961)
-				(xy -0.213351 -0.180625) (xy -0.260689 -0.14381) (xy -0.301906 -0.099737) (xy -0.336296 -0.048978)
-				(xy -0.363154 0.007894) (xy -0.368803 0.023572) (xy -0.375727 0.044711) (xy -0.380444 0.061831)
-				(xy -0.383381 0.07789) (xy -0.384963 0.09585) (xy -0.385617 0.11867) (xy -0.385756 0.14142) (xy -0.384597 0.184569)
-				(xy -0.380412 0.22122) (xy -0.372449 0.25472) (xy -0.359953 0.288412) (xy -0.345859 0.318403) (xy -0.331208 0.345188)
-				(xy -0.314996 0.369656) (xy -0.296045 0.393007) (xy -0.273172 0.416436) (xy -0.245199 0.441143)
-				(xy -0.210944 0.468324) (xy -0.169229 0.499178) (xy -0.164009 0.502937) (xy -0.149406 0.513431)
-				(xy -0.16535 0.553444) (xy -0.16889 0.562287) (xy -0.173081 0.572658) (xy -0.178181 0.585187) (xy -0.184451 0.600505)
-				(xy -0.192151 0.61924) (xy -0.201542 0.642023) (xy -0.212884 0.669483) (xy -0.226436 0.702251) (xy -0.242459 0.740955)
-				(xy -0.261214 0.786227) (xy -0.28296 0.838696) (xy -0.307958 0.898991) (xy -0.336468 0.967742) (xy -0.348476 0.996698)
-				(xy -0.362535 1.030059) (xy -0.375704 1.060293) (xy -0.387402 1.086151) (xy -0.397053 1.106385)
-				(xy -0.404079 1.119746) (xy -0.407897 1.124985) (xy -0.415548 1.124026) (xy -0.429289 1.118956)
-				(xy -0.446502 1.110787) (xy -0.451341 1.108215) (xy -0.48222 1.091446) (xy -0.505525 1.078958) (xy -0.522558 1.070213)
-				(xy -0.534624 1.064674) (xy -0.543024 1.061803) (xy -0.549062 1.06106) (xy -0.554041 1.061908) (xy -0.55906 1.063729)
-				(xy -0.56717 1.068112) (xy -0.58219 1.077399) (xy -0.602757 1.090701) (xy -0.627508 1.107127) (xy -0.655077 1.125789)
-				(xy -0.671744 1.137233) (xy -0.713521 1.166056) (xy -0.747775 1.18965) (xy -0.775288 1.208535) (xy -0.796843 1.223232)
-				(xy -0.813224 1.234259) (xy -0.825212 1.242137) (xy -0.833591 1.247386) (xy -0.839143 1.250527)
-				(xy -0.842651 1.252078) (xy -0.844897 1.25256) (xy -0.845355 1.252575) (xy -0.850128 1.249118) (xy -0.861173 1.239279)
-				(xy -0.877657 1.223858) (xy -0.898746 1.203651) (xy -0.923607 1.179459) (xy -0.951407 1.152078)
-				(xy -0.981136 1.122484) (xy -1.010881 1.092565) (xy -1.038232 1.064749) (xy -1.062392 1.03987) (xy -1.082563 1.018765)
-				(xy -1.097945 1.002268) (xy -1.107742 0.991214) (xy -1.111156 0.986447) (xy -1.108439 0.980049)
-				(xy -1.101092 0.967398) (xy -1.090322 0.950485) (xy -1.080569 0.935976) (xy -1.068516 0.918441)
-				(xy -1.052071 0.894536) (xy -1.032575 0.866208) (xy -1.011369 0.835405) (xy -0.989793 0.804073)
-				(xy -0.982139 0.792961) (xy -0.962998 0.764864) (xy -0.945944 0.739239) (xy -0.931779 0.717339)
-				(xy -0.921307 0.700421) (xy -0.915332 0.689741) (xy -0.914237 0.686801) (xy -0.916072 0.679819)
-				(xy -0.921221 0.664992) (xy -0.929096 0.643792) (xy -0.939103 0.617689) (xy -0.950654 0.588156)
-				(xy -0.963156 0.556664) (xy -0.976019 0.524683) (xy -0.988653 0.493684) (xy -1.000467 0.46514) (xy -1.010869 0.440522)
-				(xy -1.019269 0.4213) (xy -1.025077 0.408945) (xy -1.027358 0.40509) (xy -1.029544 0.40327) (xy -1.033016 0.401427)
-				(xy -1.03856 0.399398) (xy -1.046962 0.397018) (xy -1.059006 0.394123) (xy -1.075479 0.390547) (xy -1.097164 0.386127)
-				(xy -1.124848 0.380699) (xy -1.159316 0.374096) (xy -1.201353 0.366156) (xy -1.251744 0.356714)
-				(xy -1.311275 0.345605) (xy -1.311989 0.345472) (xy -1.340471 0.340017) (xy -1.360515 0.335706)
-				(xy -1.373651 0.332044) (xy -1.381409 0.328535) (xy -1.385319 0.324684) (xy -1.386633 0.321331)
-				(xy -1.387203 0.313897) (xy -1.387651 0.2976) (xy -1.387967 0.273677) (xy -1.388145 0.243365) (xy -1.388176 0.207902)
-				(xy -1.388053 0.168524) (xy -1.387828 0.13391) (xy -1.386419 -0.042798) (xy -1.373792 -0.048737)
-				(xy -1.365813 -0.051088) (xy -1.349205 -0.054929) (xy -1.325285 -0.05999) (xy -1.29537 -0.066005)
-				(xy -1.26078 -0.072704) (xy -1.22283 -0.079821) (xy -1.204594 -0.083163) (xy -1.16537 -0.090365)
-				(xy -1.128738 -0.097213) (xy -1.096046 -0.103447) (xy -1.068646 -0.108804) (xy -1.047885 -0.113024)
-				(xy -1.035115 -0.115843) (xy -1.032345 -0.116582) (xy -1.027555 -0.118511) (xy -1.023045 -0.121776)
-				(xy -1.018266 -0.127421) (xy -1.012665 -0.136488) (xy -1.005692 -0.150022) (xy -0.996795 -0.169065)
-				(xy -0.985422 -0.19466) (xy -0.971022 -0.227852) (xy -0.959995 -0.25349) (xy -0.945429 -0.287859)
-				(xy -0.9324 -0.31947) (xy -0.921397 -0.347067) (xy -0.912908 -0.369392) (xy -0.907422 -0.385189)
-				(xy -0.905429 -0.3932) (xy -0.905469 -0.393684) (xy -0.908752 -0.399659) (xy -0.917108 -0.412925)
-				(xy -0.929864 -0.432466) (xy -0.946347 -0.457268) (xy -0.965881 -0.486313) (xy -0.987794 -0.518588)
-				(xy -1.006813 -0.546384) (xy -1.030203 -0.58056) (xy -1.051819 -0.612346) (xy -1.070975 -0.640723)
-				(xy -1.086991 -0.664669) (xy -1.099182 -0.683165) (xy -1.106865 -0.695191) (xy -1.109312 -0.699479)
-				(xy -1.108434 -0.703656) (xy -1.103463 -0.711318) (xy -1.093904 -0.723005) (xy -1.079264 -0.739259)
-				(xy -1.059046 -0.760621) (xy -1.032758 -0.787631) (xy -0.999904 -0.82083) (xy -0.981867 -0.838913)
-				(xy -0.951876 -0.868761) (xy -0.923982 -0.896217) (xy -0.899017 -0.920484) (xy -0.877814 -0.940765)
-				(xy -0.861205 -0.956266) (xy -0.850024 -0.966188) (xy -0.845103 -0.969735) (xy -0.845084 -0.969736)
-				(xy -0.838984 -0.967005) (xy -0.826232 -0.959488) (xy -0.808445 -0.948197) (xy -0.787241 -0.934143)
-				(xy -0.776863 -0.927082) (xy -0.748488 -0.907636) (xy -0.716945 -0.886048) (xy -0.68604 -0.86492)
-				(xy -0.65958 -0.846856) (xy -0.659117 -0.84654) (xy -0.634637 -0.82981) (xy -0.609623 -0.812654)
-				(xy -0.58709 -0.797142) (xy -0.57073 -0.785818) (xy -0.553364 -0.774846) (xy -0.537457 -0.766709)
-				(xy -0.526037 -0.762922) (xy -0.524756 -0.76282) (xy -0.516194 -0.764688) (xy -0.49999 -0.769968)
-				(xy -0.477731 -0.778013) (xy -0.451002 -0.788178) (xy -0.42139 -0.799817) (xy -0.390479 -0.812285)
-				(xy -0.359856 -0.824936) (xy -0.331107 -0.837124) (xy -0.305817 -0.848203) (xy -0.285572 -0.857528)
-				(xy -0.271958 -0.864454) (xy -0.266958 -0.867781) (xy -0.26235 -0.876914) (xy -0.256902 -0.895373)
-				(xy -0.250802 -0.922431) (xy -0.245171 -0.952058) (xy -0.239504 -0.983597) (xy -0.233515 -1.016396)
-				(xy -0.22785 -1.046956) (xy -0.223153 -1.071776) (xy -0.222376 -1.0758) (xy -0.217307 -1.102002)
-				(xy -0.211273 -1.13332) (xy -0.205201 -1.16495) (xy -0.201963 -1.181865) (xy -0.197125 -1.205033)
-				(xy -0.192289 -1.224481) (xy -0.188035 -1.238088) (xy -0.185083 -1.243659) (xy -0.178687 -1.244602)
-				(xy -0.163597 -1.245404) (xy -0.141219 -1.246064) (xy -0.112957 -1.246583) (xy -0.080219 -1.24696)
-				(xy -0.044411 -1.247197) (xy -0.006937 -1.247292)
+				(xy 0.033103 -1.24618) (xy 0.090444 -1.244) (xy 0.141746 -1.239757) (xy 0.179063 -1.234269) (xy 0.294659 -1.205479)
+				(xy 0.403109 -1.16524) (xy 0.504598 -1.113452) (xy 0.599311 -1.050018) (xy 0.687433 -0.974842) (xy 0.706213 -0.956458)
+				(xy 0.771397 -0.885753) (xy 0.827211 -0.813161) (xy 0.874737 -0.736621) (xy 0.915057 -0.654072)
+				(xy 0.949253 -0.563453) (xy 0.978408 -0.462703) (xy 0.989324 -0.417252) (xy 0.993553 -0.39867) (xy 1.196009 -0.39867)
+				(xy 1.196009 -0.745613) (xy 1.480336 -0.745613) (xy 1.483368 -0.714873) (xy 1.496606 -0.685725)
+				(xy 1.520503 -0.660673) (xy 1.528736 -0.655002) (xy 1.556208 -0.64497) (xy 1.587988 -0.64433) (xy 1.618966 -0.65278)
+				(xy 1.633832 -0.661208) (xy 1.655491 -0.684282) (xy 1.668815 -0.714341) (xy 1.672085 -0.746587)
+				(xy 1.669648 -0.761177) (xy 1.655376 -0.79157) (xy 1.632349 -0.815491) (xy 1.603638 -0.830865) (xy 1.572316 -0.835621)
+				(xy 1.561192 -0.834372) (xy 1.527937 -0.822323) (xy 1.503074 -0.801844) (xy 1.487055 -0.775439)
+				(xy 1.480336 -0.745613) (xy 1.196009 -0.745613) (xy 1.196009 -0.770311) (xy 1.412056 -0.770311)
+				(xy 1.422491 -0.795287) (xy 1.446557 -0.837611) (xy 1.478575 -0.869169) (xy 1.517897 -0.889524)
+				(xy 1.563871 -0.898238) (xy 1.575873 -0.898548) (xy 1.623553 -0.892457) (xy 1.664389 -0.875319)
+				(xy 1.697205 -0.848307) (xy 1.720827 -0.812595) (xy 1.73408 -0.769355) (xy 1.736579 -0.738069) (xy 1.73035 -0.692112)
+				(xy 1.712576 -0.651448) (xy 1.684623 -0.617828) (xy 1.647859 -0.593002) (xy 1.613861 -0.580851)
+				(xy 1.56765 -0.576161) (xy 1.524184 -0.584088) (xy 1.485124 -0.603776) (xy 1.452134 -0.634371) (xy 1.426873 -0.675018)
+				(xy 1.425698 -0.677625) (xy 1.411406 -0.709946) (xy 1.339183 -0.708032) (xy 1.266959 -0.706119)
+				(xy 1.263367 -0.331099) (xy 1.001978 -0.331099) (xy 0.9978 -0.291126) (xy 0.993713 -0.263395) (xy 0.987836 -0.236254)
+				(xy 0.984114 -0.223555) (xy 0.974605 -0.195956) (xy 1.729189 -0.195956) (xy 1.742625 -0.224674)
+				(xy 1.755229 -0.249193) (xy 1.76817 -0.266844) (xy 1.785974 -0.283175) (xy 1.797798 -0.292343) (xy 1.835641 -0.312683)
+				(xy 1.878841 -0.321813) (xy 1.924408 -0.31915) (xy 1.929806 -0.31803) (xy 1.953666 -0.311102) (xy 1.973404 -0.300672)
+				(xy 1.994181 -0.283712) (xy 2.003671 -0.274681) (xy 2.033706 -0.237187) (xy 2.050762 -0.196417)
+				(xy 2.054684 -0.153203) (xy 2.045316 -0.108378) (xy 2.03817 -0.090945) (xy 2.013275 -0.051793) (xy 1.980286 -0.023383)
+				(xy 1.939698 -0.006018) (xy 1.892001 -0.000002) (xy 1.89095 0) (xy 1.843801 -0.005927) (xy 1.803329 -0.023341)
+				(xy 1.770387 -0.051693) (xy 1.745831 -0.090433) (xy 1.744001 -0.09455) (xy 1.729446 -0.128385) (xy 1.067451 -0.128385)
+				(xy 1.071003 0.347991) (xy 1.379035 0.351625) (xy 1.389543 0.326158) (xy 1.413363 0.283978) (xy 1.445099 0.251528)
+				(xy 1.483049 0.229668) (xy 1.52551 0.219259) (xy 1.570779 0.22116) (xy 1.588958 0.225462) (xy 1.632421 0.24443)
+				(xy 1.666238 0.272584) (xy 1.689718 0.308986) (xy 1.702168 0.352697) (xy 1.70406 0.381366) (xy 1.697674 0.428666)
+				(xy 1.679415 0.46971) (xy 1.64976 0.503722) (xy 1.613619 0.527734) (xy 1.579388 0.538684) (xy 1.5397 0.541196)
+				(xy 1.499508 0.535454) (xy 1.464857 0.522242) (xy 1.43564 0.501145) (xy 1.410408 0.473416) (xy 1.392782 0.44341)
+				(xy 1.388244 0.430114) (xy 1.383744 0.412184) (xy 1.000053 0.412184) (xy 1.000053 0.373965) (xy 1.447854 0.373965)
+				(xy 1.450374 0.403932) (xy 1.462193 0.431934) (xy 1.48362 0.455362) (xy 1.503175 0.467053) (xy 1.528327 0.476658)
+				(xy 1.548692 0.478532) (xy 1.570413 0.472582) (xy 1.585383 0.465835) (xy 1.611508 0.446653) (xy 1.630419 0.419828)
+				(xy 1.639937 0.389313) (xy 1.639737 0.367199) (xy 1.628149 0.334621) (xy 1.606644 0.308796) (xy 1.577908 0.291606)
+				(xy 1.544631 0.284933) (xy 1.52458 0.286572) (xy 1.492996 0.298334) (xy 1.469474 0.318558) (xy 1.454324 0.344638)
+				(xy 1.447854 0.373965) (xy 1.000053 0.373965) (xy 1.000053 -0.128385) (xy 0.946119 -0.128385) (xy 0.913077 -0.062503)
+				(xy 0.881735 0.005066) (xy 0.858195 0.066918) (xy 0.843046 0.121406) (xy 0.838814 0.145278) (xy 0.833285 0.185821)
+				(xy 0.805275 0.128385) (xy 0.792399 0.102871) (xy 0.784426 0.089328) (xy 0.781017 0.087275) (xy 0.781523 0.0946)
+				(xy 0.790893 0.132116) (xy 0.805876 0.174973) (xy 0.82513 0.220579) (xy 0.847314 0.266346) (xy 0.871087 0.30968)
+				(xy 0.895107 0.347994) (xy 0.918034 0.378694) (xy 0.938525 0.399192) (xy 0.939667 0.400054) (xy 0.956789 0.415402)
+				(xy 0.962507 0.430161) (xy 0.95786 0.448803) (xy 0.953262 0.458487) (xy 0.946308 0.471059) (xy 0.933404 0.493381)
+				(xy 0.915627 0.523659) (xy 0.89405 0.5601) (xy 0.869748 0.600908) (xy 0.843798 0.64429) (xy 0.817274 0.688451)
+				(xy 0.79125 0.731597) (xy 0.766802 0.771932) (xy 0.745006 0.807664) (xy 0.726936 0.836997) (xy 0.716358 0.853903)
+				(xy 0.686983 0.90033) (xy 0.639115 0.897113) (xy 0.595099 0.892809) (xy 0.559006 0.885451) (xy 0.527192 0.873449)
+				(xy 0.496012 0.855217) (xy 0.461823 0.829166) (xy 0.439557 0.810181) (xy 0.414165 0.788157) (xy 0.392556 0.769754)
+				(xy 0.376675 0.756604) (xy 0.368469 0.750339) (xy 0.367833 0.75004) (xy 0.366487 0.756188) (xy 0.365896 0.772223)
+				(xy 0.366134 0.792272) (xy 0.367384 0.834504) (xy 0.369906 0.79788) (xy 0.372427 0.761256) (xy 0.42947 0.818002)
+				(xy 0.486512 0.874748) (xy 0.486512 1.028839) (xy 0.486247 1.089312) (xy 0.484944 1.137634) (xy 0.481842 1.175166)
+				(xy 0.476181 1.203267) (xy 0.4672 1.2233) (xy 0.454137 1.236623) (xy 0.436233 1.244598) (xy 0.412726 1.248586)
+				(xy 0.382856 1.249946) (xy 0.362798 1.250067) (xy 0.299227 1.250067) (xy 0.290941 1.167292) (xy 0.287619 1.135473)
+				(xy 0.284594 1.108984) (xy 0.282186 1.090475) (xy 0.280718 1.082597) (xy 0.280663 1.082516) (xy 0.278495 1.087177)
+				(xy 0.27566 1.1034) (xy 0.272408 1.129263) (xy 0.268985 1.162844) (xy 0.266262 1.19432) (xy 0.261782 1.250067)
+				(xy 0.123132 1.250067) (xy 0.119317 1.228106) (xy 0.11694 1.210838) (xy 0.114121 1.185121) (xy 0.111402 1.155981)
+				(xy 0.110947 1.150532) (xy 0.108309 1.125542) (xy 0.10523 1.107178) (xy 0.102245 1.098351) (xy 0.101303 1.098064)
+				(xy 0.098523 1.105781) (xy 0.09543 1.123719) (xy 0.092538 1.148614) (xy 0.091501 1.160434) (xy 0.08879 1.196637)
+				(xy 0.086008 1.221567) (xy 0.081027 1.237309) (xy 0.071721 1.245946) (xy 0.055961 1.249562) (xy 0.03162 1.250242)
+				(xy 0 1.250067) (xy -0.034062 1.250247) (xy -0.057596 1.249399) (xy -0.072728 1.245439) (xy -0.081586 1.236282)
+				(xy -0.086298 1.219845) (xy -0.088992 1.194042) (xy -0.091501 1.160434) (xy -0.094154 1.133582)
+				(xy -0.097224 1.112305) (xy -0.100199 1.099869) (xy -0.101304 1.098064) (xy -0.104125 1.102778)
+				(xy -0.107232 1.118069) (xy -0.110089 1.141026) (xy -0.110947 1.150532) (xy -0.113586 1.179754)
+				(xy -0.116428 1.206498) (xy -0.118929 1.225737) (xy -0.119317 1.228106) (xy -0.123132 1.250067)
+				(xy -0.261783 1.250067) (xy -0.266262 1.19432) (xy -0.269642 1.155904) (xy -0.273052 1.123652) (xy -0.276244 1.099487)
+				(xy -0.278969 1.08533) (xy -0.280663 1.082516) (xy -0.28206 1.089613) (xy -0.284416 1.107513) (xy -0.287411 1.133565)
+				(xy -0.290724 1.165118) (xy -0.290942 1.167292) (xy -0.299227 1.250067) (xy -0.364152 1.250041)
+				(xy -0.39763 1.249442) (xy -0.421022 1.247336) (xy -0.437718 1.243215) (xy -0.450155 1.237163) (xy -0.460992 1.229456)
+				(xy -0.469457 1.22001) (xy -0.475836 1.207168) (xy -0.480417 1.189273) (xy -0.483487 1.164668) (xy -0.485335 1.131697)
+				(xy -0.486247 1.088701) (xy -0.486511 1.034024) (xy -0.486513 1.027613) (xy -0.486513 0.911768)
+				(xy -0.146259 0.911768) (xy -0.145719 0.912211) (xy -0.138295 0.909516) (xy -0.121375 0.90223) (xy -0.097674 0.891547)
+				(xy -0.07661 0.881804) (xy -0.048601 0.869203) (xy -0.024268 0.85915) (xy -0.006721 0.852878) (xy 0 0.851397)
+				(xy 0.010639 0.854147) (xy 0.030351 0.861582) (xy 0.056055 0.872476) (xy 0.077452 0.882198) (xy 0.104385 0.89453)
+				(xy 0.126351 0.904108) (xy 0.140776 0.90984) (xy 0.145164 0.910915) (xy 0.142792 0.904444) (xy 0.134743 0.888411)
+				(xy 0.122198 0.864897) (xy 0.106337 0.835985) (xy 0.088342 0.803756) (xy 0.069393 0.770294) (xy 0.050672 0.73768)
+				(xy 0.033359 0.707997) (xy 0.018634 0.683327) (xy 0.007679 0.665752) (xy 0.001675 0.657354) (xy 0.001136 0.656945)
+				(xy -0.004006 0.66188) (xy -0.014401 0.676887) (xy -0.028904 0.700133) (xy -0.046369 0.729786) (xy -0.064292 0.761555)
+				(xy -0.084286 0.797587) (xy -0.102934 0.831002) (xy -0.118883 0.859386) (xy -0.130776 0.880326)
+				(xy -0.136552 0.89025) (xy -0.14402 0.904209) (xy -0.146259 0.911768) (xy -0.486513 0.911768) (xy -0.486513 0.874748)
+				(xy -0.42947 0.818002) (xy -0.372428 0.761256) (xy -0.367384 0.834504) (xy -0.366134 0.792272) (xy -0.365916 0.770397)
+				(xy -0.366584 0.755135) (xy -0.367833 0.75004) (xy -0.373716 0.75424) (xy -0.387782 0.765751) (xy -0.408086 0.782942)
+				(xy -0.432678 0.804178) (xy -0.439557 0.810181) (xy -0.477099 0.841406) (xy -0.50955 0.863906) (xy -0.540555 0.87927)
+				(xy -0.573759 0.889085) (xy -0.612806 0.894938) (xy -0.639115 0.897113) (xy -0.686983 0.90033) (xy -0.716359 0.853903)
+				(xy -0.73088 0.83063) (xy -0.749943 0.799596) (xy -0.772475 0.762594) (xy -0.797399 0.72142) (xy -0.823641 0.677867)
+				(xy -0.850126 0.633729) (xy -0.875778 0.590802) (xy -0.899523 0.550879) (xy -0.920285 0.515755)
+				(xy -0.93699 0.487224) (xy -0.948562 0.467081) (xy -0.953262 0.458487) (xy -0.961814 0.436997) (xy -0.960423 0.421203)
+				(xy -0.948049 0.406633) (xy -0.939667 0.400054) (xy -0.919368 0.380263) (xy -0.896551 0.350111)
+				(xy -0.87256 0.312188) (xy -0.848733 0.269086) (xy -0.826414 0.223394) (xy -0.812955 0.191811) (xy -0.687333 0.191811)
+				(xy -0.687285 0.199601) (xy -0.68425 0.218322) (xy -0.678744 0.245852) (xy -0.671282 0.280072) (xy -0.662379 0.318859)
+				(xy -0.652551 0.360092) (xy -0.642311 0.401649) (xy -0.632176 0.44141) (xy -0.62266 0.477252) (xy -0.614278 0.507056)
+				(xy -0.607547 0.528698) (xy -0.60298 0.540059) (xy -0.602647 0.540569) (xy -0.587415 0.555287) (xy -0.56511 0.569939)
+				(xy -0.540947 0.581668) (xy -0.520142 0.587618) (xy -0.516304 0.587869) (xy -0.506504 0.585669)
+				(xy -0.485649 0.579434) (xy -0.455402 0.569714) (xy -0.41742 0.557057) (xy -0.373365 0.542012) (xy -0.324895 0.525129)
+				(xy -0.299819 0.516274) (xy -0.250263 0.498606) (xy -0.204804 0.482226) (xy -0.165009 0.467714)
+				(xy -0.132447 0.455647) (xy -0.108684 0.446603) (xy -0.095288 0.441162) (xy -0.09294 0.439948) (xy -0.092988 0.439915)
+				(xy 0.092911 0.439915) (xy 0.09294 0.439953) (xy 0.101151 0.443987) (xy 0.120283 0.451663) (xy 0.148447 0.462317)
+				(xy 0.183752 0.475288) (xy 0.224309 0.489913) (xy 0.268229 0.50553) (xy 0.313621 0.521477) (xy 0.358596 0.537092)
+				(xy 0.401264 0.551712) (xy 0.439736 0.564675) (xy 0.472121 0.575319) (xy 0.49653 0.582982) (xy 0.511074 0.587001)
+				(xy 0.513798 0.587443) (xy 0.530043 0.584648) (xy 0.551255 0.57709) (xy 0.560702 0.572666) (xy 0.58122 0.559991)
+				(xy 0.598108 0.545839) (xy 0.602646 0.540569) (xy 0.606956 0.530413) (xy 0.613484 0.509752) (xy 0.621716 0.480707)
+				(xy 0.631137 0.4454) (xy 0.641231 0.405951) (xy 0.651484 0.364483) (xy 0.66138 0.323116) (xy 0.670405 0.283972)
+				(xy 0.678043 0.249173) (xy 0.683778 0.220839) (xy 0.687097 0.201092) (xy 0.687484 0.192053) (xy 0.687333 0.191811)
+				(xy 0.680602 0.193634) (xy 0.662627 0.200178) (xy 0.634633 0.210953) (xy 0.597847 0.225474) (xy 0.553495 0.243251)
+				(xy 0.502801 0.263796) (xy 0.446993 0.286622) (xy 0.387296 0.31124) (xy 0.385915 0.311812) (xy 0.326409 0.336591)
+				(xy 0.271069 0.359903) (xy 0.22108 0.381229) (xy 0.177629 0.40005) (xy 0.1419 0.415848) (xy 0.115081 0.428104)
+				(xy 0.098356 0.436299) (xy 0.092911 0.439915) (xy -0.092988 0.439915) (xy -0.097962 0.436505) (xy -0.114307 0.428464)
+				(xy -0.140788 0.416345) (xy -0.17622 0.400665) (xy -0.219418 0.381943) (xy -0.269195 0.360697) (xy -0.324365 0.337448)
+				(xy -0.383743 0.312712) (xy -0.385915 0.311812) (xy -0.445686 0.287159) (xy -0.501595 0.264288)
+				(xy -0.552417 0.243686) (xy -0.596926 0.225841) (xy -0.633896 0.211241) (xy -0.662102 0.200376)
+				(xy -0.680316 0.193731) (xy -0.687314 0.191797) (xy -0.687333 0.191811) (xy -0.812955 0.191811)
+				(xy -0.806943 0.177703) (xy -0.791661 0.134604) (xy -0.781909 0.096688) (xy -0.781523 0.0946) (xy -0.781195 0.086933)
+				(xy -0.785131 0.09033) (xy -0.79367 0.105274) (xy -0.805276 0.128385) (xy -0.833285 0.185821) (xy -0.838815 0.145278)
+				(xy -0.849567 0.095071) (xy -0.869003 0.036679) (xy -0.896534 -0.02825) (xy -0.913077 -0.062503)
+				(xy -0.94612 -0.128385) (xy -1.000053 -0.128385) (xy -1.000053 0.412184) (xy -1.383744 0.412184)
+				(xy -1.388244 0.430114) (xy -1.401183 0.459709) (xy -1.423385 0.48902) (xy -1.451228 0.513692) (xy -1.464857 0.522242)
+				(xy -1.500837 0.535784) (xy -1.541094 0.541248) (xy -1.580677 0.53845) (xy -1.613619 0.527734) (xy -1.653146 0.500731)
+				(xy -1.681709 0.465998) (xy -1.698829 0.42431) (xy -1.70406 0.381366) (xy -1.702375 0.367199) (xy -1.639737 0.367199)
+				(xy -1.638352 0.397769) (xy -1.626056 0.427644) (xy -1.605039 0.452814) (xy -1.58589 0.465699) (xy -1.562215 0.475953)
+				(xy -1.543434 0.478932) (xy -1.523215 0.47489) (xy -1.506887 0.468851) (xy -1.478256 0.450948) (xy -1.458662 0.425589)
+				(xy -1.448587 0.395699) (xy -1.44851 0.364203) (xy -1.458913 0.334026) (xy -1.480274 0.308094) (xy -1.480459 0.307939)
+				(xy -1.510138 0.290784) (xy -1.542045 0.285209) (xy -1.57348 0.290211) (xy -1.601744 0.304785) (xy -1.624138 0.327926)
+				(xy -1.637964 0.358632) (xy -1.639737 0.367199) (xy -1.702375 0.367199) (xy -1.698404 0.333803)
+				(xy -1.681311 0.292999) (xy -1.653474 0.259893) (xy -1.615586 0.235422) (xy -1.588959 0.225462)
+				(xy -1.543052 0.21849) (xy -1.499285 0.224166) (xy -1.45936 0.24163) (xy -1.42498 0.270023) (xy -1.397848 0.308484)
+				(xy -1.389543 0.326158) (xy -1.379035 0.351625) (xy -1.071003 0.347991) (xy -1.069227 0.109803)
+				(xy -1.067452 -0.128385) (xy -1.729446 -0.128385) (xy -1.744002 -0.09455) (xy -1.767733 -0.054871)
+				(xy -1.799929 -0.025529) (xy -1.839736 -0.007072) (xy -1.8863 -0.000052) (xy -1.89095 0) (xy -1.938788 -0.005779)
+				(xy -1.979528 -0.022914) (xy -2.012677 -0.051101) (xy -2.037743 -0.090034) (xy -2.03817 -0.090945)
+				(xy -2.052673 -0.136168) (xy -2.053442 -0.165475) (xy -1.986592 -0.165475) (xy -1.981118 -0.128162)
+				(xy -1.965456 -0.097798) (xy -1.940752 -0.076099) (xy -1.921437 -0.067762) (xy -1.903045 -0.062854)
+				(xy -1.889377 -0.062029) (xy -1.873046 -0.065268) (xy -1.864462 -0.067599) (xy -1.83464 -0.082634)
+				(xy -1.811919 -0.108624) (xy -1.801104 -0.131997) (xy -1.796032 -0.16557) (xy -1.7962 -0.166217)
+				(xy 1.796668 -0.166217) (xy 1.80018 -0.132771) (xy 1.816343 -0.100954) (xy 1.825162 -0.090432) (xy 1.850288 -0.072865)
+				(xy 1.881284 -0.064659) (xy 1.913884 -0.066239) (xy 1.943823 -0.078028) (xy 1.944683 -0.078574)
+				(xy 1.967253 -0.100711) (xy 1.981793 -0.131228) (xy 1.986567 -0.164122) (xy 1.985325 -0.184571)
+				(xy 1.979906 -0.20009) (xy 1.96783 -0.216368) (xy 1.960048 -0.224936) (xy 1.944415 -0.240804) (xy 1.931791 -0.24931)
+				(xy 1.916749 -0.252743) (xy 1.893865 -0.253391) (xy 1.89259 -0.253392) (xy 1.868814 -0.252699) (xy 1.853145 -0.249286)
+				(xy 1.840195 -0.241147) (xy 1.827453 -0.22917) (xy 1.805771 -0.199085) (xy 1.796668 -0.166217) (xy -1.7962 -0.166217)
+				(xy -1.804332 -0.19754) (xy -1.825925 -0.22762) (xy -1.827453 -0.22917) (xy -1.842289 -0.242835)
+				(xy -1.85531 -0.250091) (xy -1.871905 -0.252939) (xy -1.89259 -0.253392) (xy -1.915945 -0.252813)
+				(xy -1.931218 -0.249551) (xy -1.943835 -0.241317) (xy -1.959221 -0.225822) (xy -1.960049 -0.224936)
+				(xy -1.975824 -0.2064) (xy -1.983796 -0.191041) (xy -1.986455 -0.17328) (xy -1.986592 -0.165475)
+				(xy -2.053442 -0.165475) (xy -2.053826 -0.180098) (xy -2.041786 -0.221902) (xy -2.016707 -0.26075)
+				(xy -2.003672 -0.274681) (xy -1.981094 -0.295005) (xy -1.961565 -0.30762) (xy -1.939925 -0.315553)
+				(xy -1.929807 -0.31803) (xy -1.884157 -0.322124) (xy -1.840522 -0.314356) (xy -1.801891 -0.29531)
+				(xy -1.797798 -0.292343) (xy -1.775976 -0.274639) (xy -1.761226 -0.258326) (xy -1.749022 -0.237854)
+				(xy -1.742625 -0.224674) (xy -1.72919 -0.195956) (xy -0.974606 -0.195956) (xy -0.984114 -0.223555)
+				(xy -0.990282 -0.246455) (xy -0.995643 -0.274795) (xy -0.997801 -0.291126) (xy -1.001979 -0.331099)
+				(xy -1.263367 -0.331099) (xy -1.266959 -0.706119) (xy -1.339183 -0.708032) (xy -1.411407 -0.709946)
+				(xy -1.425699 -0.677625) (xy -1.449279 -0.638082) (xy -1.479271 -0.608615) (xy -1.51385 -0.588869)
+				(xy -1.551191 -0.578489) (xy -1.589468 -0.577121) (xy -1.626856 -0.58441) (xy -1.66153 -0.6) (xy -1.691665 -0.623537)
+				(xy -1.715434 -0.654666) (xy -1.731014 -0.693032) (xy -1.736579 -0.738069) (xy -1.736288 -0.74039)
+				(xy -1.672834 -0.74039) (xy -1.66556 -0.70757) (xy -1.660983 -0.697521) (xy -1.640036 -0.668771)
+				(xy -1.612688 -0.650041) (xy -1.581584 -0.642174) (xy -1.549374 -0.646013) (xy -1.528736 -0.655404)
+				(xy -1.502582 -0.678144) (xy -1.486336 -0.706588) (xy -1.48018 -0.737858) (xy -1.484297 -0.769078)
+				(xy -1.498868 -0.797371) (xy -1.51856 -0.816238) (xy -1.551346 -0.832072) (xy -1.584927 -0.835002)
+				(xy -1.617088 -0.825288) (xy -1.645616 -0.80319) (xy -1.647499 -0.801096) (xy -1.666857 -0.771228)
+				(xy -1.672834 -0.74039) (xy -1.736288 -0.74039) (xy -1.730625 -0.785537) (xy -1.713546 -0.826231)
+				(xy -1.686516 -0.858981) (xy -1.650711 -0.882612) (xy -1.607304 -0.895952) (xy -1.575873 -0.898548)
+				(xy -1.528393 -0.892705) (xy -1.487409 -0.875116) (xy -1.453571 -0.846217) (xy -1.427529 -0.806448)
+				(xy -1.422492 -0.795287) (xy -1.412056 -0.770311) (xy -1.19601 -0.770311) (xy -1.19601 -0.39867)
+				(xy -0.993554 -0.39867) (xy -0.989324 -0.417252) (xy -0.96195 -0.522831) (xy -0.929985 -0.61742)
+				(xy -0.892348 -0.70308) (xy -0.847955 -0.781873) (xy -0.795726 -0.855859) (xy -0.734577 -0.9271)
+				(xy -0.706213 -0.956458) (xy -0.619536 -1.034268) (xy -0.526309 -1.100313) (xy -0.426348 -1.15469)
+				(xy -0.319467 -1.197498) (xy -0.205482 -1.228833) (xy -0.179064 -1.234269) (xy -0.136359 -1.240341)
+				(xy -0.084177 -1.244351) (xy -0.026397 -1.246297)
 			)
 			(stroke
 				(width 0)
@@ -30240,8 +30284,8 @@
 			(uuid "c7ea6a90-51a1-4934-80e6-c86882f2132a")
 		)
 		(fp_rect
-			(start -1.45 -1.3)
-			(end 1.45 1.3)
+			(start -2.1 -1.3)
+			(end 2.1 1.3)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -30258,7 +30302,7 @@
 		(at 162.5 85.348)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R37"
+		(property "Reference" "R41"
 			(at 0 0.6 0)
 			(layer "F.SilkS")
 			(uuid "a2cf02eb-d6e7-4553-9e2c-29bba58ecb10")
@@ -30445,7 +30489,7 @@
 		(at 137.4429 76.0328 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R66"
+		(property "Reference" "R10"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "2e531980-76c5-483d-a275-fc556d81247c")
@@ -30632,7 +30676,7 @@
 		(at 156.68 119.6 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D10"
+		(property "Reference" "D6"
 			(at -1.6 0 0)
 			(layer "F.SilkS")
 			(uuid "3d954134-37b6-4374-a199-2eb1312cc66e")
@@ -30838,7 +30882,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D10-K)")
+			(net "Net-(D6-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "2531a253-0947-42c2-b856-9c44757c6031")
@@ -30872,7 +30916,7 @@
 		(at 139.9929 79.3328 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q16"
+		(property "Reference" "Q9"
 			(at -1.935 0 0)
 			(layer "F.SilkS")
 			(uuid "7af22145-bdd9-4ee8-b67f-91ec75a8fcdd")
@@ -31263,7 +31307,7 @@
 		(at 110.2621 75.6955 180)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C3"
+		(property "Reference" "C4"
 			(at 1.3 0 90)
 			(layer "F.SilkS")
 			(uuid "01623a40-7a38-4323-b69e-2b62ab6adbf5")
@@ -31449,7 +31493,7 @@
 		(at 113.3725 77.158 180)
 		(descr "QFN, 16 Pin (https://www.st.com/resource/en/datasheet/tsv521.pdf)")
 		(tags "QFN NoLead")
-		(property "Reference" "U3"
+		(property "Reference" "U4"
 			(at -3.1765 -0.75 0)
 			(layer "F.SilkS")
 			(uuid "162945e2-88ef-43eb-9663-ff2894f8340f")
@@ -31942,7 +31986,7 @@
 			(size 0.25 0.825)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-V^{3})")
+			(net "Net-(U4-V^{3})")
 			(pinfunction "V^{3}_6")
 			(pintype "power_out")
 			(uuid "39095d03-2382-4b8f-9a07-0cb43e9142d2")
@@ -31982,7 +32026,7 @@
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-~{ACT}-Pad10)")
+			(net "unconnected-(U4-~{ACT}-Pad10)")
 			(pinfunction "~{ACT}_10")
 			(pintype "output+no_connect")
 			(uuid "268104b3-3731-4cab-b67e-bd3d359d0f5e")
@@ -31992,7 +32036,7 @@
 			(size 0.825 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-~{DCD}-Pad11)")
+			(net "unconnected-(U4-~{DCD}-Pad11)")
 			(pinfunction "~{DCD}_11")
 			(pintype "input+no_connect")
 			(uuid "efe3bd46-7e39-4f6d-8e2c-241f0296d11d")
@@ -32022,7 +32066,7 @@
 			(size 0.25 0.825)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-~{DSR}-Pad14)")
+			(net "unconnected-(U4-~{DSR}-Pad14)")
 			(pinfunction "~{DSR}_14")
 			(pintype "input+no_connect")
 			(uuid "0cdc1bfc-2d6e-4bfc-afab-2ee6bae793db")
@@ -32032,7 +32076,7 @@
 			(size 0.25 0.825)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-~{CTS}-Pad15)")
+			(net "unconnected-(U4-~{CTS}-Pad15)")
 			(pinfunction "~{CTS}_15")
 			(pintype "input+no_connect")
 			(uuid "c562662a-4a99-480c-8d1e-12bafa96ad06")
@@ -32042,7 +32086,7 @@
 			(size 0.25 0.825)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U3-~{RI}-Pad16)")
+			(net "unconnected-(U4-~{RI}-Pad16)")
 			(pinfunction "~{RI}_16")
 			(pintype "input+no_connect")
 			(uuid "354180ba-1531-478d-ac7d-6eab321b25e5")
@@ -32077,7 +32121,7 @@
 		(at 150 119.6 -90)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
-		(property "Reference" "D8"
+		(property "Reference" "D4"
 			(at -1.6 0 0)
 			(layer "F.SilkS")
 			(uuid "368285d7-9159-4b50-a473-46a6420083f4")
@@ -32283,7 +32327,7 @@
 			(size 0.875 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D8-K)")
+			(net "Net-(D4-K)")
 			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "b1cf6432-b9f0-43e7-859c-60c171b5270b")
@@ -32317,7 +32361,7 @@
 		(at 122.7929 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R78"
+		(property "Reference" "R27"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "dfc0546e-050b-44d0-8b1f-a3f7caebf052")
@@ -32691,7 +32735,7 @@
 		(at 197.49 82.358 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C22"
+		(property "Reference" "C10"
 			(at 0 0.6 90)
 			(layer "F.SilkS")
 			(uuid "760e6e61-e0fe-40a0-ac1e-8d4943c74c92")
@@ -32882,7 +32926,7 @@
 		(at 106.3625 82.478 -90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C8"
+		(property "Reference" "C12"
 			(at 1.6 0 0)
 			(layer "F.SilkS")
 			(uuid "2ff031a4-4c19-4055-a42d-519c3ce2c576")
@@ -33069,7 +33113,7 @@
 		(at 116.4829 78.823)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
-		(property "Reference" "C1"
+		(property "Reference" "C5"
 			(at 1.5 0 90)
 			(layer "F.SilkS")
 			(uuid "53aa1922-e051-4628-9c47-d0d1a246d08e")
@@ -33386,7 +33430,7 @@
 		(at 193.5 95 -90)
 		(descr "2.4 GHz Wi-Fi and Bluetooth module  https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 		(tags "2.4 GHz Wi-Fi and Bluetooth module")
-		(property "Reference" "U1"
+		(property "Reference" "U7"
 			(at -10.9875 -5.26 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -34288,7 +34332,7 @@
 			(roundrect_rratio 0)
 			(chamfer_ratio 0.2)
 			(chamfer top_left bottom_left)
-			(net "unconnected-(U1-IO35-Pad28)_1")
+			(net "unconnected-(U7-IO35-Pad28)_1")
 			(pinfunction "IO35_28")
 			(pintype "bidirectional+no_connect")
 			(uuid "914166a0-952d-4315-aae8-e0f109b981d2")
@@ -34299,7 +34343,7 @@
 			(drill 0.3)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(U1-IO35-Pad28)")
+			(net "unconnected-(U7-IO35-Pad28)")
 			(pinfunction "IO35_28")
 			(pintype "bidirectional+no_connect")
 			(zone_connect 2)
@@ -34312,7 +34356,7 @@
 			(roundrect_rratio 0)
 			(chamfer_ratio 0.2)
 			(chamfer top_left bottom_left)
-			(net "unconnected-(U1-IO36-Pad29)_1")
+			(net "unconnected-(U7-IO36-Pad29)_1")
 			(pinfunction "IO36_29")
 			(pintype "bidirectional+no_connect")
 			(uuid "fecea6be-9a67-4af4-a526-f74a29bef513")
@@ -34323,7 +34367,7 @@
 			(drill 0.3)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(U1-IO36-Pad29)")
+			(net "unconnected-(U7-IO36-Pad29)")
 			(pinfunction "IO36_29")
 			(pintype "bidirectional+no_connect")
 			(zone_connect 2)
@@ -34336,7 +34380,7 @@
 			(roundrect_rratio 0)
 			(chamfer_ratio 0.2)
 			(chamfer top_left bottom_left)
-			(net "unconnected-(U1-IO37-Pad30)_1")
+			(net "unconnected-(U7-IO37-Pad30)_1")
 			(pinfunction "IO37_30")
 			(pintype "bidirectional+no_connect")
 			(uuid "c95c2409-b348-4f94-bac6-9f749e16c001")
@@ -34347,7 +34391,7 @@
 			(drill 0.3)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(U1-IO37-Pad30)")
+			(net "unconnected-(U7-IO37-Pad30)")
 			(pinfunction "IO37_30")
 			(pintype "bidirectional+no_connect")
 			(zone_connect 2)
@@ -34627,59 +34671,59 @@
 			)
 		)
 	)
-	(footprint "BeaupreCircuitDesign:Skull_2.5mm"
+	(footprint "BeaupreCircuitDesign:Open_Source_Hardware_2.5mm"
 		(layer "F.Cu")
 		(uuid "f728f592-e592-4f6d-939d-53ca2a69aa3f")
 		(at 183.300313 118.171666)
-		(property "Reference" "G3"
-			(at 0 0 180)
+		(property "Reference" "G4"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ab4f7826-b859-4b4b-b25c-ae2007073474")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.25 0.25)
+					(thickness 0.3)
 				)
 			)
 		)
-		(property "Value" "Skull"
-			(at 0 0 180)
+		(property "Value" "OpenSource_Hardware"
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b4af1a99-067a-43a4-a4ae-8c18e62786b5")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 0.25 0.25)
+					(thickness 0.0625)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3c74254b-5a02-496a-baa5-f00f1b384aee")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Description" ""
-			(at 0 0 180)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f6c859c2-a687-4cea-9003-ee90dd512659")
 			(effects
 				(font
-					(size 0.5 0.5)
-					(thickness 0.08)
+					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
-		(path "/77832a5b-bea5-4cea-a5ad-f44b4970f519")
+		(path "/9c3cdcdd-e1a8-4dae-b8c0-9672132422da")
 		(sheetname "/")
 		(sheetfile "BCD-S3-Meatloaf.kicad_sch")
 		(units
@@ -34692,168 +34736,124 @@
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
 			(pts
-				(xy 0.033103 -1.24618) (xy 0.090444 -1.244) (xy 0.141746 -1.239757) (xy 0.179063 -1.234269) (xy 0.294659 -1.205479)
-				(xy 0.403109 -1.16524) (xy 0.504598 -1.113452) (xy 0.599311 -1.050018) (xy 0.687433 -0.974842) (xy 0.706213 -0.956458)
-				(xy 0.771397 -0.885753) (xy 0.827211 -0.813161) (xy 0.874737 -0.736621) (xy 0.915057 -0.654072)
-				(xy 0.949253 -0.563453) (xy 0.978408 -0.462703) (xy 0.989324 -0.417252) (xy 0.993553 -0.39867) (xy 1.196009 -0.39867)
-				(xy 1.196009 -0.745613) (xy 1.480336 -0.745613) (xy 1.483368 -0.714873) (xy 1.496606 -0.685725)
-				(xy 1.520503 -0.660673) (xy 1.528736 -0.655002) (xy 1.556208 -0.64497) (xy 1.587988 -0.64433) (xy 1.618966 -0.65278)
-				(xy 1.633832 -0.661208) (xy 1.655491 -0.684282) (xy 1.668815 -0.714341) (xy 1.672085 -0.746587)
-				(xy 1.669648 -0.761177) (xy 1.655376 -0.79157) (xy 1.632349 -0.815491) (xy 1.603638 -0.830865) (xy 1.572316 -0.835621)
-				(xy 1.561192 -0.834372) (xy 1.527937 -0.822323) (xy 1.503074 -0.801844) (xy 1.487055 -0.775439)
-				(xy 1.480336 -0.745613) (xy 1.196009 -0.745613) (xy 1.196009 -0.770311) (xy 1.412056 -0.770311)
-				(xy 1.422491 -0.795287) (xy 1.446557 -0.837611) (xy 1.478575 -0.869169) (xy 1.517897 -0.889524)
-				(xy 1.563871 -0.898238) (xy 1.575873 -0.898548) (xy 1.623553 -0.892457) (xy 1.664389 -0.875319)
-				(xy 1.697205 -0.848307) (xy 1.720827 -0.812595) (xy 1.73408 -0.769355) (xy 1.736579 -0.738069) (xy 1.73035 -0.692112)
-				(xy 1.712576 -0.651448) (xy 1.684623 -0.617828) (xy 1.647859 -0.593002) (xy 1.613861 -0.580851)
-				(xy 1.56765 -0.576161) (xy 1.524184 -0.584088) (xy 1.485124 -0.603776) (xy 1.452134 -0.634371) (xy 1.426873 -0.675018)
-				(xy 1.425698 -0.677625) (xy 1.411406 -0.709946) (xy 1.339183 -0.708032) (xy 1.266959 -0.706119)
-				(xy 1.263367 -0.331099) (xy 1.001978 -0.331099) (xy 0.9978 -0.291126) (xy 0.993713 -0.263395) (xy 0.987836 -0.236254)
-				(xy 0.984114 -0.223555) (xy 0.974605 -0.195956) (xy 1.729189 -0.195956) (xy 1.742625 -0.224674)
-				(xy 1.755229 -0.249193) (xy 1.76817 -0.266844) (xy 1.785974 -0.283175) (xy 1.797798 -0.292343) (xy 1.835641 -0.312683)
-				(xy 1.878841 -0.321813) (xy 1.924408 -0.31915) (xy 1.929806 -0.31803) (xy 1.953666 -0.311102) (xy 1.973404 -0.300672)
-				(xy 1.994181 -0.283712) (xy 2.003671 -0.274681) (xy 2.033706 -0.237187) (xy 2.050762 -0.196417)
-				(xy 2.054684 -0.153203) (xy 2.045316 -0.108378) (xy 2.03817 -0.090945) (xy 2.013275 -0.051793) (xy 1.980286 -0.023383)
-				(xy 1.939698 -0.006018) (xy 1.892001 -0.000002) (xy 1.89095 0) (xy 1.843801 -0.005927) (xy 1.803329 -0.023341)
-				(xy 1.770387 -0.051693) (xy 1.745831 -0.090433) (xy 1.744001 -0.09455) (xy 1.729446 -0.128385) (xy 1.067451 -0.128385)
-				(xy 1.071003 0.347991) (xy 1.379035 0.351625) (xy 1.389543 0.326158) (xy 1.413363 0.283978) (xy 1.445099 0.251528)
-				(xy 1.483049 0.229668) (xy 1.52551 0.219259) (xy 1.570779 0.22116) (xy 1.588958 0.225462) (xy 1.632421 0.24443)
-				(xy 1.666238 0.272584) (xy 1.689718 0.308986) (xy 1.702168 0.352697) (xy 1.70406 0.381366) (xy 1.697674 0.428666)
-				(xy 1.679415 0.46971) (xy 1.64976 0.503722) (xy 1.613619 0.527734) (xy 1.579388 0.538684) (xy 1.5397 0.541196)
-				(xy 1.499508 0.535454) (xy 1.464857 0.522242) (xy 1.43564 0.501145) (xy 1.410408 0.473416) (xy 1.392782 0.44341)
-				(xy 1.388244 0.430114) (xy 1.383744 0.412184) (xy 1.000053 0.412184) (xy 1.000053 0.373965) (xy 1.447854 0.373965)
-				(xy 1.450374 0.403932) (xy 1.462193 0.431934) (xy 1.48362 0.455362) (xy 1.503175 0.467053) (xy 1.528327 0.476658)
-				(xy 1.548692 0.478532) (xy 1.570413 0.472582) (xy 1.585383 0.465835) (xy 1.611508 0.446653) (xy 1.630419 0.419828)
-				(xy 1.639937 0.389313) (xy 1.639737 0.367199) (xy 1.628149 0.334621) (xy 1.606644 0.308796) (xy 1.577908 0.291606)
-				(xy 1.544631 0.284933) (xy 1.52458 0.286572) (xy 1.492996 0.298334) (xy 1.469474 0.318558) (xy 1.454324 0.344638)
-				(xy 1.447854 0.373965) (xy 1.000053 0.373965) (xy 1.000053 -0.128385) (xy 0.946119 -0.128385) (xy 0.913077 -0.062503)
-				(xy 0.881735 0.005066) (xy 0.858195 0.066918) (xy 0.843046 0.121406) (xy 0.838814 0.145278) (xy 0.833285 0.185821)
-				(xy 0.805275 0.128385) (xy 0.792399 0.102871) (xy 0.784426 0.089328) (xy 0.781017 0.087275) (xy 0.781523 0.0946)
-				(xy 0.790893 0.132116) (xy 0.805876 0.174973) (xy 0.82513 0.220579) (xy 0.847314 0.266346) (xy 0.871087 0.30968)
-				(xy 0.895107 0.347994) (xy 0.918034 0.378694) (xy 0.938525 0.399192) (xy 0.939667 0.400054) (xy 0.956789 0.415402)
-				(xy 0.962507 0.430161) (xy 0.95786 0.448803) (xy 0.953262 0.458487) (xy 0.946308 0.471059) (xy 0.933404 0.493381)
-				(xy 0.915627 0.523659) (xy 0.89405 0.5601) (xy 0.869748 0.600908) (xy 0.843798 0.64429) (xy 0.817274 0.688451)
-				(xy 0.79125 0.731597) (xy 0.766802 0.771932) (xy 0.745006 0.807664) (xy 0.726936 0.836997) (xy 0.716358 0.853903)
-				(xy 0.686983 0.90033) (xy 0.639115 0.897113) (xy 0.595099 0.892809) (xy 0.559006 0.885451) (xy 0.527192 0.873449)
-				(xy 0.496012 0.855217) (xy 0.461823 0.829166) (xy 0.439557 0.810181) (xy 0.414165 0.788157) (xy 0.392556 0.769754)
-				(xy 0.376675 0.756604) (xy 0.368469 0.750339) (xy 0.367833 0.75004) (xy 0.366487 0.756188) (xy 0.365896 0.772223)
-				(xy 0.366134 0.792272) (xy 0.367384 0.834504) (xy 0.369906 0.79788) (xy 0.372427 0.761256) (xy 0.42947 0.818002)
-				(xy 0.486512 0.874748) (xy 0.486512 1.028839) (xy 0.486247 1.089312) (xy 0.484944 1.137634) (xy 0.481842 1.175166)
-				(xy 0.476181 1.203267) (xy 0.4672 1.2233) (xy 0.454137 1.236623) (xy 0.436233 1.244598) (xy 0.412726 1.248586)
-				(xy 0.382856 1.249946) (xy 0.362798 1.250067) (xy 0.299227 1.250067) (xy 0.290941 1.167292) (xy 0.287619 1.135473)
-				(xy 0.284594 1.108984) (xy 0.282186 1.090475) (xy 0.280718 1.082597) (xy 0.280663 1.082516) (xy 0.278495 1.087177)
-				(xy 0.27566 1.1034) (xy 0.272408 1.129263) (xy 0.268985 1.162844) (xy 0.266262 1.19432) (xy 0.261782 1.250067)
-				(xy 0.123132 1.250067) (xy 0.119317 1.228106) (xy 0.11694 1.210838) (xy 0.114121 1.185121) (xy 0.111402 1.155981)
-				(xy 0.110947 1.150532) (xy 0.108309 1.125542) (xy 0.10523 1.107178) (xy 0.102245 1.098351) (xy 0.101303 1.098064)
-				(xy 0.098523 1.105781) (xy 0.09543 1.123719) (xy 0.092538 1.148614) (xy 0.091501 1.160434) (xy 0.08879 1.196637)
-				(xy 0.086008 1.221567) (xy 0.081027 1.237309) (xy 0.071721 1.245946) (xy 0.055961 1.249562) (xy 0.03162 1.250242)
-				(xy 0 1.250067) (xy -0.034062 1.250247) (xy -0.057596 1.249399) (xy -0.072728 1.245439) (xy -0.081586 1.236282)
-				(xy -0.086298 1.219845) (xy -0.088992 1.194042) (xy -0.091501 1.160434) (xy -0.094154 1.133582)
-				(xy -0.097224 1.112305) (xy -0.100199 1.099869) (xy -0.101304 1.098064) (xy -0.104125 1.102778)
-				(xy -0.107232 1.118069) (xy -0.110089 1.141026) (xy -0.110947 1.150532) (xy -0.113586 1.179754)
-				(xy -0.116428 1.206498) (xy -0.118929 1.225737) (xy -0.119317 1.228106) (xy -0.123132 1.250067)
-				(xy -0.261783 1.250067) (xy -0.266262 1.19432) (xy -0.269642 1.155904) (xy -0.273052 1.123652) (xy -0.276244 1.099487)
-				(xy -0.278969 1.08533) (xy -0.280663 1.082516) (xy -0.28206 1.089613) (xy -0.284416 1.107513) (xy -0.287411 1.133565)
-				(xy -0.290724 1.165118) (xy -0.290942 1.167292) (xy -0.299227 1.250067) (xy -0.364152 1.250041)
-				(xy -0.39763 1.249442) (xy -0.421022 1.247336) (xy -0.437718 1.243215) (xy -0.450155 1.237163) (xy -0.460992 1.229456)
-				(xy -0.469457 1.22001) (xy -0.475836 1.207168) (xy -0.480417 1.189273) (xy -0.483487 1.164668) (xy -0.485335 1.131697)
-				(xy -0.486247 1.088701) (xy -0.486511 1.034024) (xy -0.486513 1.027613) (xy -0.486513 0.911768)
-				(xy -0.146259 0.911768) (xy -0.145719 0.912211) (xy -0.138295 0.909516) (xy -0.121375 0.90223) (xy -0.097674 0.891547)
-				(xy -0.07661 0.881804) (xy -0.048601 0.869203) (xy -0.024268 0.85915) (xy -0.006721 0.852878) (xy 0 0.851397)
-				(xy 0.010639 0.854147) (xy 0.030351 0.861582) (xy 0.056055 0.872476) (xy 0.077452 0.882198) (xy 0.104385 0.89453)
-				(xy 0.126351 0.904108) (xy 0.140776 0.90984) (xy 0.145164 0.910915) (xy 0.142792 0.904444) (xy 0.134743 0.888411)
-				(xy 0.122198 0.864897) (xy 0.106337 0.835985) (xy 0.088342 0.803756) (xy 0.069393 0.770294) (xy 0.050672 0.73768)
-				(xy 0.033359 0.707997) (xy 0.018634 0.683327) (xy 0.007679 0.665752) (xy 0.001675 0.657354) (xy 0.001136 0.656945)
-				(xy -0.004006 0.66188) (xy -0.014401 0.676887) (xy -0.028904 0.700133) (xy -0.046369 0.729786) (xy -0.064292 0.761555)
-				(xy -0.084286 0.797587) (xy -0.102934 0.831002) (xy -0.118883 0.859386) (xy -0.130776 0.880326)
-				(xy -0.136552 0.89025) (xy -0.14402 0.904209) (xy -0.146259 0.911768) (xy -0.486513 0.911768) (xy -0.486513 0.874748)
-				(xy -0.42947 0.818002) (xy -0.372428 0.761256) (xy -0.367384 0.834504) (xy -0.366134 0.792272) (xy -0.365916 0.770397)
-				(xy -0.366584 0.755135) (xy -0.367833 0.75004) (xy -0.373716 0.75424) (xy -0.387782 0.765751) (xy -0.408086 0.782942)
-				(xy -0.432678 0.804178) (xy -0.439557 0.810181) (xy -0.477099 0.841406) (xy -0.50955 0.863906) (xy -0.540555 0.87927)
-				(xy -0.573759 0.889085) (xy -0.612806 0.894938) (xy -0.639115 0.897113) (xy -0.686983 0.90033) (xy -0.716359 0.853903)
-				(xy -0.73088 0.83063) (xy -0.749943 0.799596) (xy -0.772475 0.762594) (xy -0.797399 0.72142) (xy -0.823641 0.677867)
-				(xy -0.850126 0.633729) (xy -0.875778 0.590802) (xy -0.899523 0.550879) (xy -0.920285 0.515755)
-				(xy -0.93699 0.487224) (xy -0.948562 0.467081) (xy -0.953262 0.458487) (xy -0.961814 0.436997) (xy -0.960423 0.421203)
-				(xy -0.948049 0.406633) (xy -0.939667 0.400054) (xy -0.919368 0.380263) (xy -0.896551 0.350111)
-				(xy -0.87256 0.312188) (xy -0.848733 0.269086) (xy -0.826414 0.223394) (xy -0.812955 0.191811) (xy -0.687333 0.191811)
-				(xy -0.687285 0.199601) (xy -0.68425 0.218322) (xy -0.678744 0.245852) (xy -0.671282 0.280072) (xy -0.662379 0.318859)
-				(xy -0.652551 0.360092) (xy -0.642311 0.401649) (xy -0.632176 0.44141) (xy -0.62266 0.477252) (xy -0.614278 0.507056)
-				(xy -0.607547 0.528698) (xy -0.60298 0.540059) (xy -0.602647 0.540569) (xy -0.587415 0.555287) (xy -0.56511 0.569939)
-				(xy -0.540947 0.581668) (xy -0.520142 0.587618) (xy -0.516304 0.587869) (xy -0.506504 0.585669)
-				(xy -0.485649 0.579434) (xy -0.455402 0.569714) (xy -0.41742 0.557057) (xy -0.373365 0.542012) (xy -0.324895 0.525129)
-				(xy -0.299819 0.516274) (xy -0.250263 0.498606) (xy -0.204804 0.482226) (xy -0.165009 0.467714)
-				(xy -0.132447 0.455647) (xy -0.108684 0.446603) (xy -0.095288 0.441162) (xy -0.09294 0.439948) (xy -0.092988 0.439915)
-				(xy 0.092911 0.439915) (xy 0.09294 0.439953) (xy 0.101151 0.443987) (xy 0.120283 0.451663) (xy 0.148447 0.462317)
-				(xy 0.183752 0.475288) (xy 0.224309 0.489913) (xy 0.268229 0.50553) (xy 0.313621 0.521477) (xy 0.358596 0.537092)
-				(xy 0.401264 0.551712) (xy 0.439736 0.564675) (xy 0.472121 0.575319) (xy 0.49653 0.582982) (xy 0.511074 0.587001)
-				(xy 0.513798 0.587443) (xy 0.530043 0.584648) (xy 0.551255 0.57709) (xy 0.560702 0.572666) (xy 0.58122 0.559991)
-				(xy 0.598108 0.545839) (xy 0.602646 0.540569) (xy 0.606956 0.530413) (xy 0.613484 0.509752) (xy 0.621716 0.480707)
-				(xy 0.631137 0.4454) (xy 0.641231 0.405951) (xy 0.651484 0.364483) (xy 0.66138 0.323116) (xy 0.670405 0.283972)
-				(xy 0.678043 0.249173) (xy 0.683778 0.220839) (xy 0.687097 0.201092) (xy 0.687484 0.192053) (xy 0.687333 0.191811)
-				(xy 0.680602 0.193634) (xy 0.662627 0.200178) (xy 0.634633 0.210953) (xy 0.597847 0.225474) (xy 0.553495 0.243251)
-				(xy 0.502801 0.263796) (xy 0.446993 0.286622) (xy 0.387296 0.31124) (xy 0.385915 0.311812) (xy 0.326409 0.336591)
-				(xy 0.271069 0.359903) (xy 0.22108 0.381229) (xy 0.177629 0.40005) (xy 0.1419 0.415848) (xy 0.115081 0.428104)
-				(xy 0.098356 0.436299) (xy 0.092911 0.439915) (xy -0.092988 0.439915) (xy -0.097962 0.436505) (xy -0.114307 0.428464)
-				(xy -0.140788 0.416345) (xy -0.17622 0.400665) (xy -0.219418 0.381943) (xy -0.269195 0.360697) (xy -0.324365 0.337448)
-				(xy -0.383743 0.312712) (xy -0.385915 0.311812) (xy -0.445686 0.287159) (xy -0.501595 0.264288)
-				(xy -0.552417 0.243686) (xy -0.596926 0.225841) (xy -0.633896 0.211241) (xy -0.662102 0.200376)
-				(xy -0.680316 0.193731) (xy -0.687314 0.191797) (xy -0.687333 0.191811) (xy -0.812955 0.191811)
-				(xy -0.806943 0.177703) (xy -0.791661 0.134604) (xy -0.781909 0.096688) (xy -0.781523 0.0946) (xy -0.781195 0.086933)
-				(xy -0.785131 0.09033) (xy -0.79367 0.105274) (xy -0.805276 0.128385) (xy -0.833285 0.185821) (xy -0.838815 0.145278)
-				(xy -0.849567 0.095071) (xy -0.869003 0.036679) (xy -0.896534 -0.02825) (xy -0.913077 -0.062503)
-				(xy -0.94612 -0.128385) (xy -1.000053 -0.128385) (xy -1.000053 0.412184) (xy -1.383744 0.412184)
-				(xy -1.388244 0.430114) (xy -1.401183 0.459709) (xy -1.423385 0.48902) (xy -1.451228 0.513692) (xy -1.464857 0.522242)
-				(xy -1.500837 0.535784) (xy -1.541094 0.541248) (xy -1.580677 0.53845) (xy -1.613619 0.527734) (xy -1.653146 0.500731)
-				(xy -1.681709 0.465998) (xy -1.698829 0.42431) (xy -1.70406 0.381366) (xy -1.702375 0.367199) (xy -1.639737 0.367199)
-				(xy -1.638352 0.397769) (xy -1.626056 0.427644) (xy -1.605039 0.452814) (xy -1.58589 0.465699) (xy -1.562215 0.475953)
-				(xy -1.543434 0.478932) (xy -1.523215 0.47489) (xy -1.506887 0.468851) (xy -1.478256 0.450948) (xy -1.458662 0.425589)
-				(xy -1.448587 0.395699) (xy -1.44851 0.364203) (xy -1.458913 0.334026) (xy -1.480274 0.308094) (xy -1.480459 0.307939)
-				(xy -1.510138 0.290784) (xy -1.542045 0.285209) (xy -1.57348 0.290211) (xy -1.601744 0.304785) (xy -1.624138 0.327926)
-				(xy -1.637964 0.358632) (xy -1.639737 0.367199) (xy -1.702375 0.367199) (xy -1.698404 0.333803)
-				(xy -1.681311 0.292999) (xy -1.653474 0.259893) (xy -1.615586 0.235422) (xy -1.588959 0.225462)
-				(xy -1.543052 0.21849) (xy -1.499285 0.224166) (xy -1.45936 0.24163) (xy -1.42498 0.270023) (xy -1.397848 0.308484)
-				(xy -1.389543 0.326158) (xy -1.379035 0.351625) (xy -1.071003 0.347991) (xy -1.069227 0.109803)
-				(xy -1.067452 -0.128385) (xy -1.729446 -0.128385) (xy -1.744002 -0.09455) (xy -1.767733 -0.054871)
-				(xy -1.799929 -0.025529) (xy -1.839736 -0.007072) (xy -1.8863 -0.000052) (xy -1.89095 0) (xy -1.938788 -0.005779)
-				(xy -1.979528 -0.022914) (xy -2.012677 -0.051101) (xy -2.037743 -0.090034) (xy -2.03817 -0.090945)
-				(xy -2.052673 -0.136168) (xy -2.053442 -0.165475) (xy -1.986592 -0.165475) (xy -1.981118 -0.128162)
-				(xy -1.965456 -0.097798) (xy -1.940752 -0.076099) (xy -1.921437 -0.067762) (xy -1.903045 -0.062854)
-				(xy -1.889377 -0.062029) (xy -1.873046 -0.065268) (xy -1.864462 -0.067599) (xy -1.83464 -0.082634)
-				(xy -1.811919 -0.108624) (xy -1.801104 -0.131997) (xy -1.796032 -0.16557) (xy -1.7962 -0.166217)
-				(xy 1.796668 -0.166217) (xy 1.80018 -0.132771) (xy 1.816343 -0.100954) (xy 1.825162 -0.090432) (xy 1.850288 -0.072865)
-				(xy 1.881284 -0.064659) (xy 1.913884 -0.066239) (xy 1.943823 -0.078028) (xy 1.944683 -0.078574)
-				(xy 1.967253 -0.100711) (xy 1.981793 -0.131228) (xy 1.986567 -0.164122) (xy 1.985325 -0.184571)
-				(xy 1.979906 -0.20009) (xy 1.96783 -0.216368) (xy 1.960048 -0.224936) (xy 1.944415 -0.240804) (xy 1.931791 -0.24931)
-				(xy 1.916749 -0.252743) (xy 1.893865 -0.253391) (xy 1.89259 -0.253392) (xy 1.868814 -0.252699) (xy 1.853145 -0.249286)
-				(xy 1.840195 -0.241147) (xy 1.827453 -0.22917) (xy 1.805771 -0.199085) (xy 1.796668 -0.166217) (xy -1.7962 -0.166217)
-				(xy -1.804332 -0.19754) (xy -1.825925 -0.22762) (xy -1.827453 -0.22917) (xy -1.842289 -0.242835)
-				(xy -1.85531 -0.250091) (xy -1.871905 -0.252939) (xy -1.89259 -0.253392) (xy -1.915945 -0.252813)
-				(xy -1.931218 -0.249551) (xy -1.943835 -0.241317) (xy -1.959221 -0.225822) (xy -1.960049 -0.224936)
-				(xy -1.975824 -0.2064) (xy -1.983796 -0.191041) (xy -1.986455 -0.17328) (xy -1.986592 -0.165475)
-				(xy -2.053442 -0.165475) (xy -2.053826 -0.180098) (xy -2.041786 -0.221902) (xy -2.016707 -0.26075)
-				(xy -2.003672 -0.274681) (xy -1.981094 -0.295005) (xy -1.961565 -0.30762) (xy -1.939925 -0.315553)
-				(xy -1.929807 -0.31803) (xy -1.884157 -0.322124) (xy -1.840522 -0.314356) (xy -1.801891 -0.29531)
-				(xy -1.797798 -0.292343) (xy -1.775976 -0.274639) (xy -1.761226 -0.258326) (xy -1.749022 -0.237854)
-				(xy -1.742625 -0.224674) (xy -1.72919 -0.195956) (xy -0.974606 -0.195956) (xy -0.984114 -0.223555)
-				(xy -0.990282 -0.246455) (xy -0.995643 -0.274795) (xy -0.997801 -0.291126) (xy -1.001979 -0.331099)
-				(xy -1.263367 -0.331099) (xy -1.266959 -0.706119) (xy -1.339183 -0.708032) (xy -1.411407 -0.709946)
-				(xy -1.425699 -0.677625) (xy -1.449279 -0.638082) (xy -1.479271 -0.608615) (xy -1.51385 -0.588869)
-				(xy -1.551191 -0.578489) (xy -1.589468 -0.577121) (xy -1.626856 -0.58441) (xy -1.66153 -0.6) (xy -1.691665 -0.623537)
-				(xy -1.715434 -0.654666) (xy -1.731014 -0.693032) (xy -1.736579 -0.738069) (xy -1.736288 -0.74039)
-				(xy -1.672834 -0.74039) (xy -1.66556 -0.70757) (xy -1.660983 -0.697521) (xy -1.640036 -0.668771)
-				(xy -1.612688 -0.650041) (xy -1.581584 -0.642174) (xy -1.549374 -0.646013) (xy -1.528736 -0.655404)
-				(xy -1.502582 -0.678144) (xy -1.486336 -0.706588) (xy -1.48018 -0.737858) (xy -1.484297 -0.769078)
-				(xy -1.498868 -0.797371) (xy -1.51856 -0.816238) (xy -1.551346 -0.832072) (xy -1.584927 -0.835002)
-				(xy -1.617088 -0.825288) (xy -1.645616 -0.80319) (xy -1.647499 -0.801096) (xy -1.666857 -0.771228)
-				(xy -1.672834 -0.74039) (xy -1.736288 -0.74039) (xy -1.730625 -0.785537) (xy -1.713546 -0.826231)
-				(xy -1.686516 -0.858981) (xy -1.650711 -0.882612) (xy -1.607304 -0.895952) (xy -1.575873 -0.898548)
-				(xy -1.528393 -0.892705) (xy -1.487409 -0.875116) (xy -1.453571 -0.846217) (xy -1.427529 -0.806448)
-				(xy -1.422492 -0.795287) (xy -1.412056 -0.770311) (xy -1.19601 -0.770311) (xy -1.19601 -0.39867)
-				(xy -0.993554 -0.39867) (xy -0.989324 -0.417252) (xy -0.96195 -0.522831) (xy -0.929985 -0.61742)
-				(xy -0.892348 -0.70308) (xy -0.847955 -0.781873) (xy -0.795726 -0.855859) (xy -0.734577 -0.9271)
-				(xy -0.706213 -0.956458) (xy -0.619536 -1.034268) (xy -0.526309 -1.100313) (xy -0.426348 -1.15469)
-				(xy -0.319467 -1.197498) (xy -0.205482 -1.228833) (xy -0.179064 -1.234269) (xy -0.136359 -1.240341)
-				(xy -0.084177 -1.244351) (xy -0.026397 -1.246297)
+				(xy 0.030796 -1.247246) (xy 0.067381 -1.247059) (xy 0.101414 -1.246731) (xy 0.131488 -1.246262)
+				(xy 0.156197 -1.245652) (xy 0.174135 -1.244901) (xy 0.183897 -1.24401) (xy 0.18515 -1.243647) (xy 0.187184 -1.241565)
+				(xy 0.189319 -1.237344) (xy 0.191741 -1.230121) (xy 0.19463 -1.219033) (xy 0.198172 -1.203218) (xy 0.202549 -1.181811)
+				(xy 0.207944 -1.153951) (xy 0.214541 -1.118775) (xy 0.222522 -1.075419) (xy 0.232071 -1.023021)
+				(xy 0.232575 -1.020243) (xy 0.241638 -0.971515) (xy 0.249372 -0.932489) (xy 0.255844 -0.902861)
+				(xy 0.261123 -0.882327) (xy 0.265278 -0.870586) (xy 0.266993 -0.867879) (xy 0.274345 -0.863268)
+				(xy 0.289564 -0.855748) (xy 0.311065 -0.845967) (xy 0.337259 -0.834571) (xy 0.36656 -0.822208) (xy 0.397381 -0.809524)
+				(xy 0.428135 -0.797167) (xy 0.457234 -0.785785) (xy 0.483093 -0.776023) (xy 0.504123 -0.768529)
+				(xy 0.518738 -0.763951) (xy 0.524643 -0.76282) (xy 0.535079 -0.765721) (xy 0.550509 -0.773247) (xy 0.567906 -0.783886)
+				(xy 0.570729 -0.785818) (xy 0.588119 -0.797853) (xy 0.61085 -0.813497) (xy 0.635909 -0.830681) (xy 0.659117 -0.84654)
+				(xy 0.685448 -0.864516) (xy 0.7163 -0.885608) (xy 0.747868 -0.907212) (xy 0.776345 -0.926727) (xy 0.776862 -0.927082)
+				(xy 0.799087 -0.942061) (xy 0.818635 -0.954739) (xy 0.833888 -0.964105) (xy 0.843227 -0.969147)
+				(xy 0.845083 -0.969736) (xy 0.849996 -0.966277) (xy 0.860971 -0.95655) (xy 0.87703 -0.941532) (xy 0.897198 -0.922198)
+				(xy 0.920496 -0.899526) (xy 0.945948 -0.874491) (xy 0.972575 -0.848069) (xy 0.9994 -0.821236) (xy 1.025446 -0.794969)
+				(xy 1.049736 -0.770244) (xy 1.071292 -0.748037) (xy 1.089137 -0.729324) (xy 1.102294 -0.715081)
+				(xy 1.109785 -0.706285) (xy 1.111155 -0.703989) (xy 1.10839 -0.69867) (xy 1.100527 -0.68602) (xy 1.088211 -0.667016)
+				(xy 1.072088 -0.642636) (xy 1.052804 -0.613857) (xy 1.031006 -0.581657) (xy 1.009373 -0.549978)
+				(xy 0.985733 -0.515366) (xy 0.963918 -0.483168) (xy 0.944591 -0.454383) (xy 0.928415 -0.430009)
+				(xy 0.916054 -0.411046) (xy 0.908172 -0.398494) (xy 0.905455 -0.393499) (xy 0.906832 -0.386935)
+				(xy 0.911781 -0.372375) (xy 0.919813 -0.351074) (xy 0.930439 -0.324286) (xy 0.94317 -0.293266) (xy 0.957518 -0.259268)
+				(xy 0.96005 -0.25336) (xy 0.976575 -0.214932) (xy 0.989688 -0.184745) (xy 0.999959 -0.161755) (xy 1.007957 -0.144919)
+				(xy 1.014253 -0.133193) (xy 1.019416 -0.125535) (xy 1.024014 -0.120901) (xy 1.028619 -0.118248)
+				(xy 1.033799 -0.116532) (xy 1.034926 -0.116218) (xy 1.04432 -0.114079) (xy 1.062281 -0.110422) (xy 1.087432 -0.105509)
+				(xy 1.118397 -0.099606) (xy 1.153799 -0.092976) (xy 1.192264 -0.085882) (xy 1.209644 -0.082711)
+				(xy 1.248629 -0.075468) (xy 1.284795 -0.068455) (xy 1.316838 -0.061949) (xy 1.343453 -0.056224)
+				(xy 1.363334 -0.051558) (xy 1.375176 -0.048225) (xy 1.37758 -0.047207) (xy 1.388944 -0.040173) (xy 1.388866 0.140273)
+				(xy 1.388748 0.182132) (xy 1.388445 0.220874) (xy 1.387982 0.25532) (xy 1.387383 0.28429) (xy 1.386671 0.306603)
+				(xy 1.385872 0.321081) (xy 1.385078 0.326467) (xy 1.379012 0.329429) (xy 1.364886 0.333635) (xy 1.344595 0.338597)
+				(xy 1.320031 0.343826) (xy 1.310658 0.345651) (xy 1.282956 0.350923) (xy 1.256793 0.355916) (xy 1.234767 0.360132)
+				(xy 1.219479 0.363075) (xy 1.21722 0.363513) (xy 1.198958 0.36699) (xy 1.176954 0.371075) (xy 1.164187 0.3734)
+				(xy 1.118575 0.381861) (xy 1.082586 0.38908) (xy 1.055834 0.395146) (xy 1.03793 0.40015) (xy 1.028485 0.404181)
+				(xy 1.027357 0.40509) (xy 1.023848 0.411417) (xy 1.017309 0.425699) (xy 1.008331 0.446467) (xy 0.997504 0.472249)
+				(xy 0.98542 0.501573) (xy 0.97267 0.532968) (xy 0.959844 0.564964) (xy 0.947532 0.596088) (xy 0.936326 0.62487)
+				(xy 0.926817 0.649839) (xy 0.919595 0.669522) (xy 0.915251 0.68245) (xy 0.914236 0.686801) (xy 0.917018 0.69298)
+				(xy 0.924795 0.706175) (xy 0.936762 0.725131) (xy 0.952118 0.748593) (xy 0.970059 0.775304) (xy 0.982138 0.792961)
+				(xy 1.003517 0.824003) (xy 1.025012 0.855223) (xy 1.045283 0.884673) (xy 1.062989 0.910407) (xy 1.07679 0.930477)
+				(xy 1.080568 0.935976) (xy 1.093137 0.954807) (xy 1.103201 0.970903) (xy 1.109553 0.982269) (xy 1.111155 0.986519)
+				(xy 1.107697 0.991347) (xy 1.097853 1.002447) (xy 1.08242 1.018988) (xy 1.062193 1.040136) (xy 1.037967 1.065062)
+				(xy 1.010539 1.092932) (xy 0.980705 1.122914) (xy 0.980122 1.123497) (xy 0.945929 1.157617) (xy 0.918105 1.185207)
+				(xy 0.895913 1.206913) (xy 0.878619 1.223384) (xy 0.865483 1.235269) (xy 0.855772 1.243215) (xy 0.848747 1.24787)
+				(xy 0.843673 1.249884) (xy 0.839813 1.249903) (xy 0.83744 1.249078) (xy 0.830453 1.244922) (xy 0.816307 1.23576)
+				(xy 0.796136 1.222351) (xy 0.771072 1.205457) (xy 0.742249 1.185839) (xy 0.7108 1.164258) (xy 0.699522 1.156479)
+				(xy 0.667298 1.134357) (xy 0.637165 1.113933) (xy 0.610285 1.095973) (xy 0.587817 1.081243) (xy 0.570922 1.070508)
+				(xy 0.560759 1.064534) (xy 0.559059 1.06373) (xy 0.553867 1.061857) (xy 0.548873 1.061056) (xy 0.542774 1.061865)
+				(xy 0.534266 1.064822) (xy 0.522048 1.070465) (xy 0.504815 1.079332) (xy 0.481265 1.091962) (xy 0.451341 1.108215)
+				(xy 0.43365 1.117042) (xy 0.418741 1.123041) (xy 0.409227 1.125201) (xy 0.407935 1.125) (xy 0.404232 1.119787)
+				(xy 0.397265 1.106377) (xy 0.387565 1.085932) (xy 0.375665 1.059616) (xy 0.362096 1.028591) (xy 0.347392 0.994021)
+				(xy 0.341135 0.979035) (xy 0.308187 0.899627) (xy 0.278041 0.826825) (xy 0.250813 0.760915) (xy 0.226622 0.702187)
+				(xy 0.205586 0.650927) (xy 0.187822 0.607425) (xy 0.173448 0.571968) (xy 0.162582 0.544843) (xy 0.155342 0.52634)
+				(xy 0.151845 0.516745) (xy 0.151521 0.515455) (xy 0.155397 0.510786) (xy 0.165808 0.501949) (xy 0.180921 0.490438)
+				(xy 0.190664 0.483448) (xy 0.234698 0.450669) (xy 0.270649 0.419556) (xy 0.300002 0.388529) (xy 0.32424 0.356008)
+				(xy 0.344845 0.320412) (xy 0.346213 0.317718) (xy 0.363758 0.278783) (xy 0.37569 0.241564) (xy 0.382744 0.202738)
+				(xy 0.385658 0.158983) (xy 0.385826 0.138894) (xy 0.385491 0.110612) (xy 0.384491 0.089303) (xy 0.382362 0.07184)
+				(xy 0.378642 0.055099) (xy 0.372869 0.035951) (xy 0.368755 0.023572) (xy 0.344285 -0.034072) (xy 0.312181 -0.085891)
+				(xy 0.273284 -0.131343) (xy 0.22843 -0.169887) (xy 0.178458 -0.200979) (xy 0.124208 -0.224078) (xy 0.066518 -0.238642)
+				(xy 0.006227 -0.244127) (xy -0.041669 -0.241798) (xy -0.103135 -0.230192) (xy -0.160598 -0.20961)
+				(xy -0.213351 -0.180625) (xy -0.260689 -0.14381) (xy -0.301906 -0.099737) (xy -0.336296 -0.048978)
+				(xy -0.363154 0.007894) (xy -0.368803 0.023572) (xy -0.375727 0.044711) (xy -0.380444 0.061831)
+				(xy -0.383381 0.07789) (xy -0.384963 0.09585) (xy -0.385617 0.11867) (xy -0.385756 0.14142) (xy -0.384597 0.184569)
+				(xy -0.380412 0.22122) (xy -0.372449 0.25472) (xy -0.359953 0.288412) (xy -0.345859 0.318403) (xy -0.331208 0.345188)
+				(xy -0.314996 0.369656) (xy -0.296045 0.393007) (xy -0.273172 0.416436) (xy -0.245199 0.441143)
+				(xy -0.210944 0.468324) (xy -0.169229 0.499178) (xy -0.164009 0.502937) (xy -0.149406 0.513431)
+				(xy -0.16535 0.553444) (xy -0.16889 0.562287) (xy -0.173081 0.572658) (xy -0.178181 0.585187) (xy -0.184451 0.600505)
+				(xy -0.192151 0.61924) (xy -0.201542 0.642023) (xy -0.212884 0.669483) (xy -0.226436 0.702251) (xy -0.242459 0.740955)
+				(xy -0.261214 0.786227) (xy -0.28296 0.838696) (xy -0.307958 0.898991) (xy -0.336468 0.967742) (xy -0.348476 0.996698)
+				(xy -0.362535 1.030059) (xy -0.375704 1.060293) (xy -0.387402 1.086151) (xy -0.397053 1.106385)
+				(xy -0.404079 1.119746) (xy -0.407897 1.124985) (xy -0.415548 1.124026) (xy -0.429289 1.118956)
+				(xy -0.446502 1.110787) (xy -0.451341 1.108215) (xy -0.48222 1.091446) (xy -0.505525 1.078958) (xy -0.522558 1.070213)
+				(xy -0.534624 1.064674) (xy -0.543024 1.061803) (xy -0.549062 1.06106) (xy -0.554041 1.061908) (xy -0.55906 1.063729)
+				(xy -0.56717 1.068112) (xy -0.58219 1.077399) (xy -0.602757 1.090701) (xy -0.627508 1.107127) (xy -0.655077 1.125789)
+				(xy -0.671744 1.137233) (xy -0.713521 1.166056) (xy -0.747775 1.18965) (xy -0.775288 1.208535) (xy -0.796843 1.223232)
+				(xy -0.813224 1.234259) (xy -0.825212 1.242137) (xy -0.833591 1.247386) (xy -0.839143 1.250527)
+				(xy -0.842651 1.252078) (xy -0.844897 1.25256) (xy -0.845355 1.252575) (xy -0.850128 1.249118) (xy -0.861173 1.239279)
+				(xy -0.877657 1.223858) (xy -0.898746 1.203651) (xy -0.923607 1.179459) (xy -0.951407 1.152078)
+				(xy -0.981136 1.122484) (xy -1.010881 1.092565) (xy -1.038232 1.064749) (xy -1.062392 1.03987) (xy -1.082563 1.018765)
+				(xy -1.097945 1.002268) (xy -1.107742 0.991214) (xy -1.111156 0.986447) (xy -1.108439 0.980049)
+				(xy -1.101092 0.967398) (xy -1.090322 0.950485) (xy -1.080569 0.935976) (xy -1.068516 0.918441)
+				(xy -1.052071 0.894536) (xy -1.032575 0.866208) (xy -1.011369 0.835405) (xy -0.989793 0.804073)
+				(xy -0.982139 0.792961) (xy -0.962998 0.764864) (xy -0.945944 0.739239) (xy -0.931779 0.717339)
+				(xy -0.921307 0.700421) (xy -0.915332 0.689741) (xy -0.914237 0.686801) (xy -0.916072 0.679819)
+				(xy -0.921221 0.664992) (xy -0.929096 0.643792) (xy -0.939103 0.617689) (xy -0.950654 0.588156)
+				(xy -0.963156 0.556664) (xy -0.976019 0.524683) (xy -0.988653 0.493684) (xy -1.000467 0.46514) (xy -1.010869 0.440522)
+				(xy -1.019269 0.4213) (xy -1.025077 0.408945) (xy -1.027358 0.40509) (xy -1.029544 0.40327) (xy -1.033016 0.401427)
+				(xy -1.03856 0.399398) (xy -1.046962 0.397018) (xy -1.059006 0.394123) (xy -1.075479 0.390547) (xy -1.097164 0.386127)
+				(xy -1.124848 0.380699) (xy -1.159316 0.374096) (xy -1.201353 0.366156) (xy -1.251744 0.356714)
+				(xy -1.311275 0.345605) (xy -1.311989 0.345472) (xy -1.340471 0.340017) (xy -1.360515 0.335706)
+				(xy -1.373651 0.332044) (xy -1.381409 0.328535) (xy -1.385319 0.324684) (xy -1.386633 0.321331)
+				(xy -1.387203 0.313897) (xy -1.387651 0.2976) (xy -1.387967 0.273677) (xy -1.388145 0.243365) (xy -1.388176 0.207902)
+				(xy -1.388053 0.168524) (xy -1.387828 0.13391) (xy -1.386419 -0.042798) (xy -1.373792 -0.048737)
+				(xy -1.365813 -0.051088) (xy -1.349205 -0.054929) (xy -1.325285 -0.05999) (xy -1.29537 -0.066005)
+				(xy -1.26078 -0.072704) (xy -1.22283 -0.079821) (xy -1.204594 -0.083163) (xy -1.16537 -0.090365)
+				(xy -1.128738 -0.097213) (xy -1.096046 -0.103447) (xy -1.068646 -0.108804) (xy -1.047885 -0.113024)
+				(xy -1.035115 -0.115843) (xy -1.032345 -0.116582) (xy -1.027555 -0.118511) (xy -1.023045 -0.121776)
+				(xy -1.018266 -0.127421) (xy -1.012665 -0.136488) (xy -1.005692 -0.150022) (xy -0.996795 -0.169065)
+				(xy -0.985422 -0.19466) (xy -0.971022 -0.227852) (xy -0.959995 -0.25349) (xy -0.945429 -0.287859)
+				(xy -0.9324 -0.31947) (xy -0.921397 -0.347067) (xy -0.912908 -0.369392) (xy -0.907422 -0.385189)
+				(xy -0.905429 -0.3932) (xy -0.905469 -0.393684) (xy -0.908752 -0.399659) (xy -0.917108 -0.412925)
+				(xy -0.929864 -0.432466) (xy -0.946347 -0.457268) (xy -0.965881 -0.486313) (xy -0.987794 -0.518588)
+				(xy -1.006813 -0.546384) (xy -1.030203 -0.58056) (xy -1.051819 -0.612346) (xy -1.070975 -0.640723)
+				(xy -1.086991 -0.664669) (xy -1.099182 -0.683165) (xy -1.106865 -0.695191) (xy -1.109312 -0.699479)
+				(xy -1.108434 -0.703656) (xy -1.103463 -0.711318) (xy -1.093904 -0.723005) (xy -1.079264 -0.739259)
+				(xy -1.059046 -0.760621) (xy -1.032758 -0.787631) (xy -0.999904 -0.82083) (xy -0.981867 -0.838913)
+				(xy -0.951876 -0.868761) (xy -0.923982 -0.896217) (xy -0.899017 -0.920484) (xy -0.877814 -0.940765)
+				(xy -0.861205 -0.956266) (xy -0.850024 -0.966188) (xy -0.845103 -0.969735) (xy -0.845084 -0.969736)
+				(xy -0.838984 -0.967005) (xy -0.826232 -0.959488) (xy -0.808445 -0.948197) (xy -0.787241 -0.934143)
+				(xy -0.776863 -0.927082) (xy -0.748488 -0.907636) (xy -0.716945 -0.886048) (xy -0.68604 -0.86492)
+				(xy -0.65958 -0.846856) (xy -0.659117 -0.84654) (xy -0.634637 -0.82981) (xy -0.609623 -0.812654)
+				(xy -0.58709 -0.797142) (xy -0.57073 -0.785818) (xy -0.553364 -0.774846) (xy -0.537457 -0.766709)
+				(xy -0.526037 -0.762922) (xy -0.524756 -0.76282) (xy -0.516194 -0.764688) (xy -0.49999 -0.769968)
+				(xy -0.477731 -0.778013) (xy -0.451002 -0.788178) (xy -0.42139 -0.799817) (xy -0.390479 -0.812285)
+				(xy -0.359856 -0.824936) (xy -0.331107 -0.837124) (xy -0.305817 -0.848203) (xy -0.285572 -0.857528)
+				(xy -0.271958 -0.864454) (xy -0.266958 -0.867781) (xy -0.26235 -0.876914) (xy -0.256902 -0.895373)
+				(xy -0.250802 -0.922431) (xy -0.245171 -0.952058) (xy -0.239504 -0.983597) (xy -0.233515 -1.016396)
+				(xy -0.22785 -1.046956) (xy -0.223153 -1.071776) (xy -0.222376 -1.0758) (xy -0.217307 -1.102002)
+				(xy -0.211273 -1.13332) (xy -0.205201 -1.16495) (xy -0.201963 -1.181865) (xy -0.197125 -1.205033)
+				(xy -0.192289 -1.224481) (xy -0.188035 -1.238088) (xy -0.185083 -1.243659) (xy -0.178687 -1.244602)
+				(xy -0.163597 -1.245404) (xy -0.141219 -1.246064) (xy -0.112957 -1.246583) (xy -0.080219 -1.24696)
+				(xy -0.044411 -1.247197) (xy -0.006937 -1.247292)
 			)
 			(stroke
 				(width 0)
@@ -34864,8 +34864,8 @@
 			(uuid "f99b208f-c648-444c-ac29-190e08550dad")
 		)
 		(fp_rect
-			(start -2.1 -1.3)
-			(end 2.1 1.3)
+			(start -1.45 -1.3)
+			(end 1.45 1.3)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -34882,7 +34882,7 @@
 		(at 144.825 118.3025 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R11"
+		(property "Reference" "R50"
 			(at 1 0 0)
 			(layer "F.SilkS")
 			(uuid "8cdebbac-95a9-48c7-b1f6-2d75df37efbd")
@@ -35037,7 +35037,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D7-K)")
+			(net "Net-(D2-K)")
 			(pintype "passive")
 			(uuid "4bd752f7-7655-48a0-8097-82e88999d4c2")
 		)
@@ -35069,7 +35069,7 @@
 		(at 132.9929 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R82"
+		(property "Reference" "R31"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "67ebcb08-916b-4996-afaa-e1d7e423e956")
@@ -35256,7 +35256,7 @@
 		(at 118.924 103.075 180)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R72"
+		(property "Reference" "R45"
 			(at -0.9 0 0)
 			(layer "F.SilkS")
 			(uuid "ad24b224-f9d7-4fb0-adad-bcac7681f09f")
@@ -35443,7 +35443,7 @@
 		(at 179.376048 82.29)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R30"
+		(property "Reference" "R24"
 			(at -0.9 0 0)
 			(layer "F.SilkS")
 			(uuid "5e800337-c35b-4856-b010-d3a3043b27a1")
@@ -35607,7 +35607,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U7-2A)")
+			(net "Net-(U5-2A)")
 			(pintype "passive")
 			(uuid "380e04e8-d5a0-4078-8868-3662796fc816")
 		)
@@ -35630,7 +35630,7 @@
 		(at 135.5429 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R83"
+		(property "Reference" "R32"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "dcea09f6-2002-41f8-adb2-83dee8390d8a")
@@ -35817,7 +35817,7 @@
 		(at 125.3429 82.6328 -90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R79"
+		(property "Reference" "R28"
 			(at 1.1 0 0)
 			(layer "F.SilkS")
 			(uuid "2df87eb2-4770-4c10-8cf5-4b159150917b")
@@ -36004,22 +36004,22 @@
 		(at 160 83.174 90)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
-		(property "Reference" "Q7"
-			(at 0.9 -0.3 0)
+		(property "Reference" "Q16"
+			(at 0.9 -1.25 0)
 			(layer "F.SilkS")
-			(uuid "368c05cc-a5b6-469f-b60e-f0928925028a")
+			(uuid "a63e9b66-72a1-4a6a-9e11-9a9721d576c5")
 			(effects
 				(font
 					(size 0.62 0.62)
 					(thickness 0.153)
 				)
-				(justify right bottom)
+				(justify bottom)
 			)
 		)
 		(property "Value" "BSS138W"
 			(at 0.05 0 0)
 			(layer "F.Fab")
-			(uuid "cb68f2b8-77da-44d1-8786-13f2d7deba45")
+			(uuid "90b86e01-4050-441a-9f07-4c517ceaa699")
 			(effects
 				(font
 					(size 0.2 0.25)
@@ -36033,7 +36033,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7596dced-1a54-4c22-a1d5-fc5203895e21")
+			(uuid "3050f099-1c74-413a-bc74-7d0215ec570b")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -36045,7 +36045,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1a087139-2cbe-4aef-8d26-da86781357f8")
+			(uuid "c0462fa6-1366-4bb7-b79f-1dfcc17c1c69")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -39138,7 +39138,7 @@
 		(end 114.07 81.308)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(Q2-B)")
+		(net "Net-(Q13-B)")
 		(uuid "f94ad2d0-a9c8-4784-969e-efc677257b09")
 	)
 	(segment
@@ -39346,7 +39346,7 @@
 		(end 115.6525 74.774)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(U3-V^{3})")
+		(net "Net-(U4-V^{3})")
 		(uuid "1fd72506-ed2f-4e21-a937-c603fd44bf0f")
 	)
 	(segment
@@ -39354,7 +39354,7 @@
 		(end 114.131501 74.774)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(U3-V^{3})")
+		(net "Net-(U4-V^{3})")
 		(uuid "225d5dd3-6232-4f31-8354-c39dbe99780a")
 	)
 	(segment
@@ -39362,7 +39362,7 @@
 		(end 113.6225 75.283001)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(U3-V^{3})")
+		(net "Net-(U4-V^{3})")
 		(uuid "eafef2cd-ee44-46af-ad64-351f7260499b")
 	)
 	(segment
@@ -40967,7 +40967,7 @@
 		(end 153.34 118.8125)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(D9-K)")
+		(net "Net-(D5-K)")
 		(uuid "25faa042-52cb-4a49-907c-6136c555e207")
 	)
 	(segment
@@ -41047,7 +41047,7 @@
 		(end 179.886048 81.29)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(U7-1A)")
+		(net "Net-(U5-1A)")
 		(uuid "7c0f2eec-92e9-478f-ab32-3d2d914d3163")
 	)
 	(segment
@@ -41391,7 +41391,7 @@
 		(end 146.66 118.8025)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(D5-K)")
+		(net "Net-(D3-K)")
 		(uuid "ea0a87c7-f217-4621-9b2a-3db0825c156d")
 	)
 	(segment
@@ -42920,7 +42920,7 @@
 		(end 113.05 83.208)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(Q1-B)")
+		(net "Net-(Q12-B)")
 		(uuid "5191a81e-b52e-4519-90cf-4146a4d1e169")
 	)
 	(segment
@@ -42928,7 +42928,7 @@
 		(end 156.68 118.8125)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(D10-K)")
+		(net "Net-(D6-K)")
 		(uuid "6801ad42-c37b-42c5-9d84-0463b4af986d")
 	)
 	(segment
@@ -43216,7 +43216,7 @@
 		(end 150 118.8125)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(D8-K)")
+		(net "Net-(D4-K)")
 		(uuid "48a82da0-817e-4111-96bd-c85ff06a18d1")
 	)
 	(segment
@@ -43488,7 +43488,7 @@
 		(end 179.886048 82.29)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(U7-2A)")
+		(net "Net-(U5-2A)")
 		(uuid "569404db-10dd-4a9c-8566-e59b3fb6f820")
 	)
 	(segment
@@ -43576,7 +43576,7 @@
 		(end 143.32 118.8125)
 		(width 0.15)
 		(layer "F.Cu")
-		(net "Net-(D7-K)")
+		(net "Net-(D2-K)")
 		(uuid "7d45c6cd-8206-4135-86e4-0c739b706fd9")
 	)
 	(zone
@@ -48891,9 +48891,9 @@
 				(xy 158.611447 73.210832) (xy 158.638805 73.126633) (xy 158.675587 73.083566) (xy 158.709183 73.0755)
 				(xy 162.334521 73.0755) (xy 162.386847 73.097174) (xy 164.800138 75.510465) (xy 164.80014 75.510466)
 				(xy 164.800141 75.510467) (xy 164.83591 75.531118) (xy 164.874361 75.553318) (xy 164.957147 75.5755)
-				(xy 165.042853 75.5755) (xy 170.380488 75.5755) (xy 170.420372 75.589037) (xy 170.420937 75.58806)
-				(xy 170.425136 75.590484) (xy 170.425137 75.590485) (xy 170.522163 75.646503) (xy 170.630379 75.675499)
-				(xy 170.63038 75.6755) (xy 170.630382 75.6755) (xy 170.74242 75.6755) (xy 170.74242 75.675499) (xy 170.850637 75.646503)
+				(xy 170.380488 75.5755) (xy 170.420372 75.589037) (xy 170.420937 75.58806) (xy 170.425136 75.590484)
+				(xy 170.425137 75.590485) (xy 170.522163 75.646503) (xy 170.630379 75.675499) (xy 170.63038 75.6755)
+				(xy 170.630382 75.6755) (xy 170.74242 75.6755) (xy 170.74242 75.675499) (xy 170.850637 75.646503)
 				(xy 170.947663 75.590485) (xy 170.947663 75.590484) (xy 170.951863 75.58806) (xy 170.952427 75.589037)
 				(xy 170.992312 75.5755) (xy 174.742851 75.5755) (xy 174.742853 75.5755) (xy 174.825639 75.553318)
 				(xy 174.899862 75.510465) (xy 177.313153 73.097174) (xy 177.365479 73.0755) (xy 180.988617 73.0755)
