@@ -32,7 +32,7 @@ still has to be added to that tree.
 4. Start the board's sdkconfig from `foenix-s3-ml`. It has the same N16R8 flash,
    octal PSRAM and partition settings, and its console is on UART0 (GPIO43/44) at
    2 Mbps, which is where the CH343P is wired. Then turn off its secondary
-   USB-Serial-JTAG console, because GPIO19/20 (the native USB pins) are the IEC ATN
+   USB-Serial-JTAG console, because GPIO19/20 (the native USB pins) are the BUS LED
    output and the card detect on this board:
 
    ```sh
@@ -54,21 +54,21 @@ three changes.
 
 | Function | GPIO | Notes |
 |---|---|---|
-| IEC ATN in / out | 4 / 19 | in via 74LVC3G17 Schmitt buffer, not inverted; out via BSS138W N-MOSFET, **inverted** open-drain |
-| IEC CLK in / out | 5 / 16 | same |
-| IEC DATA in / out | 6 / 17 | same |
-| IEC SRQ in / out | 7 / 46 | same |
-| IEC RESET in / out | 15 / 45 | same |
-| microSD CLK/CMD/D0-D3 | 12/11/13/14/9/10 | 4-bit SDMMC, 10k pull-ups |
+| IEC ATN in / out | 7 / 18 | in via 74LVC3G17 Schmitt buffer, not inverted; out via BSS138W N-MOSFET, **inverted** open-drain |
+| IEC CLK in / out | 4 / 17 | same |
+| IEC DATA in / out | 6 / 16 | same |
+| IEC SRQ in / out | 15 / 45 | same |
+| IEC RESET in / out | 5 / 46 | same |
+| microSD CLK/CMD/D0-D3 | 10/11/9/3/13/12 | 4-bit SDMMC, 10k pull-ups |
 | microSD card detect | 20 | low = card present |
-| Parallel D0-D7 | 1,2,42,41,40,39,38,21 | BSS138W MOSFET shifters to 5V; 10k pull-ups on both sides |
-| Parallel PC2 / PA2 / FLAG2 | 47 / 48 / 3 | BSS138W MOSFET shifters; 10k pull-ups on both sides |
-| LED WiFi / Bus | 18 / 8 | active low |
+| Parallel D0-D7 | 1,2,42,41,40,39,38,48 | BSS138W MOSFET shifters to 5V; 10k pull-ups on both sides |
+| Parallel PC2 / PA2 / FLAG2 | 47 / 14 / 21 | BSS138W MOSFET shifters; 10k pull-ups on both sides |
+| LED WiFi / Bus | 8 / 19 | active low |
 | Button A | 0 | BOOT |
 
 - `IEC_SPLIT_LINES`, `IEC_INVERTED_LINES`, `IEC_SPLIT_ATN`, `IEC_SPLIT_SRQ` and
   `IEC_SPLIT_RESET` must all be set (the pinmap does it).
-- ATN has an output driver (GPIO19, a fifth BSS138W MOSFET), so Meatloaf can act
+- ATN has an output driver (GPIO18, a fifth BSS138W MOSFET), so Meatloaf can act
   as bus controller (IECHost): the console's `iec scan` finds real drives on the
   bus and turns off any virtual drive that uses the same number.
 - The IEC output-driver inputs have 10k pull-downs: while the ESP32 boots or is

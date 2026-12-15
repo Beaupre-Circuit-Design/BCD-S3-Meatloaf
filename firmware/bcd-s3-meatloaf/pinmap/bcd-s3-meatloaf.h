@@ -23,12 +23,12 @@
 #define PIN_CARD_DETECT_FIX     GPIO_NUM_NC
 
 #define SDMMC_HOST_WIDTH        4
-#define PIN_SD_HOST_CLK         GPIO_NUM_12
+#define PIN_SD_HOST_CLK         GPIO_NUM_10
 #define PIN_SD_HOST_CMD         GPIO_NUM_11
-#define PIN_SD_HOST_D0          GPIO_NUM_13
-#define PIN_SD_HOST_D1          GPIO_NUM_14
-#define PIN_SD_HOST_D2          GPIO_NUM_9
-#define PIN_SD_HOST_D3          GPIO_NUM_10
+#define PIN_SD_HOST_D0          GPIO_NUM_9
+#define PIN_SD_HOST_D1          GPIO_NUM_3   // strapping pin (JTAG source, eFuse only): 10k pull-up is harmless
+#define PIN_SD_HOST_D2          GPIO_NUM_13
+#define PIN_SD_HOST_D3          GPIO_NUM_12
 #define PIN_SD_HOST_WP          GPIO_NUM_NC
 
 // SDSPI names are still referenced by the firmware updater (SDMMC not supported there yet)
@@ -51,10 +51,10 @@
 #define PIN_BUTTON_C            GPIO_NUM_NC
 
 /* LEDs (active low) */
-#define PIN_LED_WIFI            GPIO_NUM_18  // led.cpp
-#define PIN_LED_BUS             GPIO_NUM_8
+#define PIN_LED_WIFI            GPIO_NUM_8   // led.cpp
+#define PIN_LED_BUS             GPIO_NUM_19
 #define PIN_LED_BT              GPIO_NUM_NC
-#define PIN_LED_RGB             GPIO_NUM_NC  // no RGB LED: GPIO19 is the IEC ATN output
+#define PIN_LED_RGB             GPIO_NUM_NC  // no RGB LED on this board
 
 /* Audio Output */
 #define PIN_DAC1                GPIO_NUM_NC
@@ -63,8 +63,8 @@
 /* Parallel cable (C64 user port), direct GPIO through 11 BSS138W MOSFET level shifters */
 #ifdef ENABLE_PARALLEL
 #define PIN_PARALLEL_PC2        GPIO_NUM_47  // Handshake: C64 => ESP (BSS138W, 10k pull-ups on both sides)
-#define PIN_PARALLEL_FLAG2      GPIO_NUM_3   // Handshake: ESP => C64 (BSS138W, 10k pull-ups on both sides)
-#define PIN_PARALLEL_PA2        GPIO_NUM_48  // Direction: HIGH = C64 => ESP (BSS138W, 10k pull-ups on both sides)
+#define PIN_PARALLEL_FLAG2      GPIO_NUM_21  // Handshake: ESP => C64 (BSS138W, 10k pull-ups on both sides)
+#define PIN_PARALLEL_PA2        GPIO_NUM_14  // Direction: HIGH = C64 => ESP (BSS138W, 10k pull-ups on both sides)
 #define PIN_PARALLEL_DATA0      GPIO_NUM_1
 #define PIN_PARALLEL_DATA1      GPIO_NUM_2
 #define PIN_PARALLEL_DATA2      GPIO_NUM_42
@@ -72,7 +72,7 @@
 #define PIN_PARALLEL_DATA4      GPIO_NUM_40
 #define PIN_PARALLEL_DATA5      GPIO_NUM_39
 #define PIN_PARALLEL_DATA6      GPIO_NUM_38
-#define PIN_PARALLEL_DATA7      GPIO_NUM_21
+#define PIN_PARALLEL_DATA7      GPIO_NUM_48
 #endif
 
 /* Commodore IEC Pins */
@@ -89,18 +89,18 @@
 #define IEC_SPLIT_RESET
 #define IEC_HAS_RESET
                                                 //  WIRING  DIN6
-#define PIN_IEC_ATN_IN          GPIO_NUM_4      //  ATN     3
-#define PIN_IEC_ATN_OUT         GPIO_NUM_19     //
+#define PIN_IEC_ATN_IN          GPIO_NUM_7      //  ATN     3
+#define PIN_IEC_ATN_OUT         GPIO_NUM_18     //
 #define PIN_IEC_ATN             PIN_IEC_ATN_IN
-#define PIN_IEC_CLK_IN          GPIO_NUM_5      //  CLK     4
-#define PIN_IEC_CLK_OUT         GPIO_NUM_16     //
+#define PIN_IEC_CLK_IN          GPIO_NUM_4      //  CLK     4
+#define PIN_IEC_CLK_OUT         GPIO_NUM_17     //
 #define PIN_IEC_DATA_IN         GPIO_NUM_6      //  DATA    5
-#define PIN_IEC_DATA_OUT        GPIO_NUM_17     //
-#define PIN_IEC_SRQ_IN          GPIO_NUM_7      //  SRQ     1
-#define PIN_IEC_SRQ_OUT         GPIO_NUM_46     //
+#define PIN_IEC_DATA_OUT        GPIO_NUM_16     //
+#define PIN_IEC_SRQ_IN          GPIO_NUM_15     //  SRQ     1
+#define PIN_IEC_SRQ_OUT         GPIO_NUM_45     //
 #define PIN_IEC_SRQ             PIN_IEC_SRQ_IN  //  (PIN_DEBUG default)
-#define PIN_IEC_RESET_IN        GPIO_NUM_15     //  RESET   6
-#define PIN_IEC_RESET_OUT       GPIO_NUM_45     //
+#define PIN_IEC_RESET_IN        GPIO_NUM_5      //  RESET   6
+#define PIN_IEC_RESET_OUT       GPIO_NUM_46     //
 #define PIN_IEC_RESET           PIN_IEC_RESET_IN
                                                 //  GND     2
 

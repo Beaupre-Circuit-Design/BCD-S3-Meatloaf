@@ -1,0 +1,360 @@
+(footprint "DIN-6_Universal_Switchcraft-61PC6F_Lumberg-0105-06_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "DIN 45322 / IEC 60130-9 6-pin 240deg female DIN receptacle, right angle, universal footprint accepting Switchcraft 61PC6F (ground pins 5.0 mm apart) and Lumberg 0105 06 type (ground pins 10.0 mm apart) via slotted ground pads")
+	(tags "DIN DIN-6 DIN45322 IEC CBM serial 61PC6F Switchcraft Lumberg 0105 universal")
+	(property "Reference" "REF**"
+		(at -7 -12.7 0)
+		(layer "F.SilkS")
+		(uuid "a70ceced-18dd-4fe2-9593-bddfa183523a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DIN-6_Universal"
+		(at 0 9 0)
+		(layer "F.Fab")
+		(uuid "572b994a-8523-4378-8723-11b1d6b03664")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "${KIPRJMOD}/Datasheets/61PC6F_CD.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ffb18c8-7654-4fae-a5cf-b47fd0015db3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "6-pin DIN (240deg) female receptacle, right angle, universal (Switchcraft 61PC6F / Lumberg 0105 06)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1aff4745-cee6-4e9a-ab5e-a6cea86c7bc9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -10.61 -11.61)
+		(end -10.61 7.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "89d44714-964b-4b71-b57e-1328a9bddc9e")
+	)
+	(fp_line
+		(start -10.61 7.61)
+		(end 10.61 7.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c471840-86a4-45e4-b9e8-3700d8f3b514")
+	)
+	(fp_line
+		(start 10.61 -11.61)
+		(end -10.61 -11.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc1f6146-4226-4000-bbbd-1ea57a3cb0d4")
+	)
+	(fp_line
+		(start 10.61 7.61)
+		(end 10.61 -11.61)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8d7a2ede-a921-45fe-858a-0791c3c21e9c")
+	)
+	(fp_line
+		(start -11.5 7.5)
+		(end 11.5 7.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "cfad07d9-5800-4e9a-837e-0fdb7a3f969a")
+	)
+	(fp_line
+		(start -10.75 -11.75)
+		(end -10.75 7.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8667068d-1ff6-4a4b-a724-3c9703fa1659")
+	)
+	(fp_line
+		(start -10.75 7.75)
+		(end 10.75 7.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f5f09da9-36c1-4faa-b4e7-13261782247e")
+	)
+	(fp_line
+		(start 10.75 -11.75)
+		(end -10.75 -11.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5bb413c6-8c3e-4c90-bffa-59b7d69a786d")
+	)
+	(fp_line
+		(start 10.75 7.75)
+		(end 10.75 -11.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8953c34c-11d9-472e-ad65-200790a9d4ec")
+	)
+	(fp_line
+		(start -10.5 -11.5)
+		(end -10.5 7.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ff74e8e5-3e71-471a-81e4-fc337ecb02ee")
+	)
+	(fp_line
+		(start -10.5 7.5)
+		(end 10.5 7.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e1a3e0b0-a7c7-4a03-a265-28f37f3c6216")
+	)
+	(fp_line
+		(start -10 -6)
+		(end -10 7.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f90b5066-0556-47f2-96fe-88ba31e979d9")
+	)
+	(fp_line
+		(start -10 7.5)
+		(end 10 7.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "be796e1a-8cf5-4579-810e-d1f7a3c6ca75")
+	)
+	(fp_line
+		(start 10 -6)
+		(end -10 -6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9414f089-a098-48a8-a087-3015d701a377")
+	)
+	(fp_line
+		(start 10 7.5)
+		(end 10 -6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "711e83fa-331b-4785-87ac-a57434f77850")
+	)
+	(fp_line
+		(start 10.5 -11.5)
+		(end -10.5 -11.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "21158bc2-34d4-4522-92d6-cd12a7a93aff")
+	)
+	(fp_line
+		(start 10.5 7.5)
+		(end 10.5 -11.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7cad1738-6aaf-4ba4-9a0a-b17cac4bdb0c")
+	)
+	(fp_text user "GND: 61PC6F inner / 0105 outer"
+		(at 0 3 0)
+		(layer "Cmts.User")
+		(uuid "11d38656-e376-41d1-9827-bd3b87e07659")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(fp_text user "PCB edge (connector face)"
+		(at 0 8.4 0)
+		(layer "Cmts.User")
+		(uuid "6ecca9c7-8313-4e8a-94a2-c7be85689bac")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "495fcd84-b070-4c20-826a-b3652b37e247")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -7.5 0)
+		(size 2.4 2.4)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "e7635efa-f3f6-4043-9929-f90e72705890")
+	)
+	(pad "" np_thru_hole circle
+		(at 7.5 0)
+		(size 2.4 2.4)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "c79cc89c-e871-43b6-b596-8851112bea40")
+	)
+	(pad "1" thru_hole roundrect
+		(at 7.5 -5)
+		(size 2 2)
+		(drill 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(uuid "b845c9f3-90fa-446e-bb1a-02f4d2f7990b")
+	)
+	(pad "2" thru_hole circle
+		(at 5 -7.5)
+		(size 2 2)
+		(drill 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a98a8a97-e217-4c5d-aebd-1231e9304689")
+	)
+	(pad "3" thru_hole circle
+		(at 0 -5)
+		(size 2 2)
+		(drill 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8522440f-ff33-41ea-8805-1f389bc34060")
+	)
+	(pad "4" thru_hole circle
+		(at -5 -7.5)
+		(size 2 2)
+		(drill 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2d6ff557-27c4-4da5-b37d-ac225638d0d7")
+	)
+	(pad "5" thru_hole circle
+		(at -7.5 -5)
+		(size 2 2)
+		(drill 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b26b0c1f-c029-46f8-9485-431c89554d39")
+	)
+	(pad "6" thru_hole circle
+		(at 0 -10)
+		(size 2 2)
+		(drill 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3d1d2056-ae41-41eb-bbf7-afc76dc73d28")
+	)
+	(pad "7" thru_hole oval
+		(at -3.75 5)
+		(size 4.6 2)
+		(drill oval 3.85 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2182ade1-7622-4bcf-93df-ed8447366cb1")
+	)
+	(pad "7" thru_hole oval
+		(at 3.75 5)
+		(size 4.6 2)
+		(drill oval 3.85 1.35)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "144c9427-1726-41af-9aa7-168873147fc0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/DIN_45322.pretty/61PC6F.STEP"
+		(hide yes)
+		(offset
+			(xyz 0 -7.49 10.01)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/DIN_45322.pretty/DIN_45322.step"
+		(offset
+			(xyz 0 -6.25 20)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 180 180)
+		)
+	)
+)
