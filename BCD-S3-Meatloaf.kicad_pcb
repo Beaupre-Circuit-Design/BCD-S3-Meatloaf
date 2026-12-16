@@ -30701,7 +30701,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C89811.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30713,7 +30713,7 @@
 				)
 			)
 		)
-		(property "Description" "Red 0603 LED Indication - Discrete ROHS"
+		(property "Description" "Yellow 0603 LED Indication - Discrete ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30725,7 +30725,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO Elec"
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30737,7 +30737,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "KT-0603R"
+		(property "PartNumber" "NCD0603Y2"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30749,7 +30749,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C2286"
+		(property "JLCPCB" "C89811"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -32146,7 +32146,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C89811.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -32158,7 +32158,7 @@
 				)
 			)
 		)
-		(property "Description" "Red 0603 LED Indication - Discrete ROHS"
+		(property "Description" "Yellow 0603 LED Indication - Discrete ROHS"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -32170,7 +32170,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO Elec"
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -32182,7 +32182,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "KT-0603R"
+		(property "PartNumber" "NCD0603Y2"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -32194,7 +32194,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C2286"
+		(property "JLCPCB" "C89811"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)

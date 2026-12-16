@@ -19790,7 +19790,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C89811.html"
 			(at 149.86 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -19801,7 +19801,7 @@
 				)
 			)
 		)
-		(property "Description" "Red 0603 LED Indication - Discrete ROHS"
+		(property "Description" "Yellow 0603 LED Indication - Discrete ROHS"
 			(at 149.86 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -19812,7 +19812,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO Elec"
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
 			(at 149.86 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -19823,7 +19823,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "KT-0603R"
+		(property "PartNumber" "NCD0603Y2"
 			(at 149.86 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -19834,7 +19834,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C2286"
+		(property "JLCPCB" "C89811"
 			(at 149.86 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -33522,8 +33522,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED_Small")
-		(at 142.24 34.29 90)
-		(mirror x)
+		(at 142.24 34.29 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33533,7 +33532,7 @@
 		(dnp no)
 		(uuid "f6655ace-fbe0-480c-b1eb-80ae30fc1586")
 		(property "Reference" "D6"
-			(at 141.986 33.274 0)
+			(at 142.494 33.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33544,7 +33543,7 @@
 			)
 		)
 		(property "Value" "BUS"
-			(at 142.494 33.274 0)
+			(at 141.986 33.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33565,7 +33564,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231112_Hubei-KENTO-Elec-KT-0603R_C2286.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C89811.html"
 			(at 142.24 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -33576,7 +33575,7 @@
 				)
 			)
 		)
-		(property "Description" "Red 0603 LED Indication - Discrete ROHS"
+		(property "Description" "Yellow 0603 LED Indication - Discrete ROHS"
 			(at 142.24 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -33587,7 +33586,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO Elec"
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
 			(at 142.24 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -33598,7 +33597,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "KT-0603R"
+		(property "PartNumber" "NCD0603Y2"
 			(at 142.24 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -33609,7 +33608,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C2286"
+		(property "JLCPCB" "C89811"
 			(at 142.24 34.29 0)
 			(hide yes)
 			(show_name no)
