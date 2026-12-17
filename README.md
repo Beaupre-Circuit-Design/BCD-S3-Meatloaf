@@ -112,19 +112,29 @@ git clone --recurse-submodules https://github.com/Beaupre-Circuit-Design/BCD-S3-
 ### Assembly
 
 Every SMD part has a JLCPCB/LCSC part number in its `JLCPCB` field, so the
-board can be ordered with assembly. The
-[Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit) plugin
-produces the Gerber, BOM and placement files (settings in
-[fabrication-toolkit-options.json](fabrication-toolkit-options.json)).
+board can be ordered with assembly.
 
-These parts have no LCSC number and are soldered by hand:
+These parts are not assembled by JLCPCB and are soldered by hand:
 
+- U7: ESP32-S3-WROOM-1-N16R8 module. Its hand-solderable footprint has a
+  plated hole beside each pin and a large hole under the ground pad.
 - J2, J3: DIN-6 sockets (Switchcraft 61PC6F or Lumberg 0105-06).
 - J1: 2×6 shrouded header, 2.54 mm.
 
-The ESP32 module uses a hand-solderable footprint (a plated hole beside each
-pin, and a large hole under the ground pad), so it can also be soldered by
-hand.
+### Production files
+
+The [production](production) folder holds the files to order the board from
+JLCPCB:
+
+| File | Use |
+|---|---|
+| [production/gerber/](production/gerber) | Gerber and Excellon drill files (4 layers). Zip the folder and upload it as the PCB. |
+| [BCD-S3-Meatloaf-BOM.csv](production/BCD-S3-Meatloaf-BOM.csv) | Bill of materials for SMT assembly (104 parts, LCSC numbers). |
+| [BCD-S3-Meatloaf-CPL.csv](production/BCD-S3-Meatloaf-CPL.csv) | Pick-and-place file, top side only. |
+
+The BOM and CPL leave out U7, J1, J2 and J3. Before you confirm the order,
+check part orientation in JLCPCB's placement preview, especially U3, U4, U5,
+U6, Q12, Q13, the diodes and the LEDs, and the position of USB1.
 
 ## Repository layout
 
@@ -136,6 +146,7 @@ hand.
 | `firmware/bcd-s3-meatloaf/` | Meatloaf board support |
 | `firmware/meatloaf/` | Meatloaf firmware (submodule) |
 | `Images/` | Board renders |
+| `production/` | JLCPCB Gerber, drill, BOM and placement files |
 
 ## License
 

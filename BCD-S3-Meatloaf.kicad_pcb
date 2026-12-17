@@ -9,7 +9,7 @@
 	(paper "USLetter")
 	(title_block
 		(title "BCD-S3-Meatloaf")
-		(date "2026-12-03")
+		(date "2026-12-16")
 		(rev "2.0")
 		(company "Beaupré Circuit Design")
 		(comment 1 "https://github.com/Beaupre-Circuit-Design")

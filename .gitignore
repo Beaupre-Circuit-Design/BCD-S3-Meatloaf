@@ -36,3 +36,7 @@ fp-info-cache
 # Local editor settings and reference datasheets
 .vscode/
 Datasheets/
+
+# Gerber archive (rebuilt from production/gerber)
+production/*.zip
+!production/*.csv
