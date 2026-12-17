@@ -95,10 +95,6 @@ Meatloaf itself is the [firmware/meatloaf](firmware/meatloaf) submodule:
 git clone --recurse-submodules https://github.com/Beaupre-Circuit-Design/BCD-S3-Meatloaf.git
 ```
 
-> **Note:** building with the parallel cable (`ENABLE_PARALLEL`) needs the fix
-> in [idolpx/meatloaf#90](https://github.com/idolpx/meatloaf/pull/90) until it
-> is merged.
-
 ## PCB
 
 | | |
