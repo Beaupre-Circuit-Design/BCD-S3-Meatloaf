@@ -139,5 +139,12 @@ hand.
 
 ## License
 
-This hardware is released under Creative Commons BY-NC-SA, as marked on the
-board.
+This hardware design is © Beaupré Circuit Design and released under the
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+license (CC BY-NC-SA 4.0). See [LICENSE](LICENSE).
+
+You may share and adapt the design for non-commercial use, as long as you
+credit Beaupré Circuit Design and release your changes under the same
+license. Selling boards made from this design requires permission.
+
+The Meatloaf firmware in `firmware/meatloaf` has its own license (GPL-3.0).
