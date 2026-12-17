@@ -84,10 +84,9 @@ The cable goes to the C64 user port.
 
 ## Firmware
 
-The board needs the Meatloaf firmware with the board support in
-[firmware/bcd-s3-meatloaf](firmware/bcd-s3-meatloaf/README.md): the pinmap,
-the PlatformIO environment and the sdkconfig settings. That README also has
-the full GPIO map.
+The board is officially supported by the Meatloaf firmware: build the
+`bcd-s3-meatloaf` environment. Build steps and the full GPIO map are in
+[firmware/bcd-s3-meatloaf](firmware/bcd-s3-meatloaf/README.md).
 
 Meatloaf itself is the [firmware/meatloaf](firmware/meatloaf) submodule:
 
@@ -139,7 +138,7 @@ U6, Q12, Q13, the diodes and the LEDs, and the position of USB1.
 | `BCD-S3-Meatloaf.kicad_*` | KiCad project, schematic and PCB |
 | `BCD-S3-Meatloaf.pretty/`, `DIN_45322.pretty/` | Project footprints and 3D models |
 | `BCD-S3-Meatloaf.3dshapes/` | 3D models (USB-C, buttons) |
-| `firmware/bcd-s3-meatloaf/` | Meatloaf board support |
+| `firmware/bcd-s3-meatloaf/` | Firmware build notes and GPIO map |
 | `firmware/meatloaf/` | Meatloaf firmware (submodule) |
 | `Images/` | Board renders |
 | `production/` | JLCPCB Gerber, drill, BOM and placement files |
