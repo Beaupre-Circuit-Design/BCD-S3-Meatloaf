@@ -19,6 +19,16 @@ cp platformio.ini.sample platformio.ini   # first time only
 ./build.sh -e bcd-s3-meatloaf -cb
 ```
 
+In `platformio.ini`, uncomment the board's line in the `[meatloaf]` section
+before the first build:
+
+```ini
+environment = bcd-s3-meatloaf
+```
+
+PlatformIO stops with `No option 'environment' in section: 'meatloaf'` if no
+environment is set there, even with `-e bcd-s3-meatloaf`.
+
 Then upload the filesystem once. Flash through the USB-C port (CH343P); the
 board has auto-reset into the bootloader.
 
